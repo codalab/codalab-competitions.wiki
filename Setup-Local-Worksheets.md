@@ -20,7 +20,7 @@ Now let us set up the website.  Install all the required Python packages:
 Next, install the standard configuration file.  Edit DATABASES if want to use MySQL
 instead of SQLite (need to create a MySQL database separately):
 
-    mkdir -p ~/.codalab && cat "{}" > ~/.codalab/website-config.json
+    mkdir -p ~/.codalab && echo "{}" > ~/.codalab/website-config.json
 
 We put a trivial JSON object {} in the file.  
 
