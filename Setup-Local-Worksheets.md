@@ -28,7 +28,6 @@ Update the database schema and generate all the configuration files:
 
     cd $HOME/codalab-worksheets/codalab
     ./manage syncdb --migrate
-    ./manage config_gen
     ./manage set_site your_domain_name.com
 
 If you want to use CodaLab in offline mode, run the following to download
