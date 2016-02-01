@@ -11,11 +11,9 @@ Skip this section if your administrator has already installed CodaLab for you.
         git clone https://github.com/codalab/codalab-cli
         cd codalab-cli
 
-3. Run the setup script (will install things into a Python virtual environment):
+3. Run the setup script to install things into a Python virtual environment (specify server instead of client if you want to run your own instance of CodaLab):
 
         ./setup.sh client
-
-If
 
 4. Set your path to include CodaLab (add this line to your `.bashrc`):
 
