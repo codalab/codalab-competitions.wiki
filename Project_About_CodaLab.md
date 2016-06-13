@@ -18,7 +18,7 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
 
     <tr>
         <td width=200px><img src="images/isabelle.png" alt="" style="max-width:100%;"></td>
-        <td><p><a href="http://www.clopinet.com/isabelle/">Isabelle Guyon</a> is an independent consultant, specializing in statistical data analysis, pattern recognition and machine learning. Isabelle served as an advisor in the development of the CodaLab competition platform and pioneered the implementation of several challenges on Codalab.</p></td>
+        <td><p><a href="http://www.clopinet.com/isabelle/">Isabelle Guyon</a> is full professor at UPSud University Paris-Saclay and president of ChaLearn a non-profit organization dedicated to running machine learning competitions. Her research interested include automatic machine learning, transfer learning, and causal discovery. Isabelle served as an advisor in the development of the CodaLab competition platform and pioneered the implementation of several challenges on Codalab.</p></td>
     </tr>
 
     <tr>
