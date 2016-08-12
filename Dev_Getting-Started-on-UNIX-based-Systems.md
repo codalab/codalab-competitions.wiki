@@ -16,9 +16,13 @@ Assuming a fresh Ubuntu install the following commands should get you started. E
 
    `sudo apt-get install python-pip`
 
+   and then
+
+   `sudo pip install --upgrade pip`
+
 1. Install virtualenv.
 
-   `sudo apt-get install python-virtualenv`
+   `pip install virtualenv`
 
 1. Install [Git](http://git-scm.com/download/linux).
 
