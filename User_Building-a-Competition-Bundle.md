@@ -115,7 +115,7 @@ phases:
 leaderboard:
     # Collections of scores, ways to slice multi-dimensional scores into "groups"
     # This leaderboard has one result, the difference (difference of the submitted number from Pi)
-    groups:
+    leaderboards:
         # The internal key name for the overall results group
         RESULTS: &RESULTS
             # Label for this group
@@ -127,7 +127,7 @@ leaderboard:
         # The internal key for this score
         DIFFERENCE:
             # This is a member of the results group
-            group: *RESULTS
+            leaderboard: *RESULTS
             # The column label for this score
             label: Difference
             # Order of the scores
