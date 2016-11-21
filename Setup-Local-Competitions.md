@@ -25,6 +25,9 @@ git clone https://github.com/<username>/codalab.git
 For more details and recommended practices, see [Developer Guidelines](Dev_Developer-Guidelines).
 
 ## Configure your local environment
+
+### First method (recommended)
+
 In this segment, you will run the dev_setup script. This will install all dependencies and create a new virtual environment (venv) for CodaLab.
 
 1. Run the dev_setup script. 
@@ -56,6 +59,16 @@ In this segment, you will run the dev_setup script. This will install all depend
     ```
     source venv/bin/activate
     ```
+
+### Second method 
+
+Using [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/)
+
+```
+mkvirtualenv -p python2 codalab
+workon codalab
+pip install -r ./codalab/requirements/dev.txt
+```
 
 ## Install app schema and default data
 Now you are ready to install the application schema and default data into the database. 
@@ -115,10 +128,18 @@ Follow these steps to install MySQL Python.
 
     `export DYLD_LIBRARY_PATH=/usr/local/mysql/lib:$DYLD_LIBRARY_PATH`
 
+### Configure docker (optional)
+
+We provide a docker compose file to start MYSQL database. With `docker` installed, run:
+
+```
+docker-compose up
+```
+
 ### Create a local config file
 The local configuration file `local.py` tells CodaLab which type of database you are using, and stores credentials for the database.
 
-1. Follow these instructions to set up Azure bundle storage: [Set Up Data Storage](https://github.com/codalab/codalab/wiki/Dev_Set-up-data-storage).
+1. Follow these instructions to set up Azure bundle storage: [Set Up Data Storage] (https://github.com/codalab/codalab/wiki/Dev_Set-up-data-storage). Should be done before proceeding 
 1. Open `codalab/codalab/settings/local_sample.py`.
 1. Save a copy of `local_sample.py` named `local.py` in the same directory. Naming is important, since CodaLab will recognize `local.py`.
 1. Open `local.py`.
