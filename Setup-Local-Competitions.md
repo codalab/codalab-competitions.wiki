@@ -260,7 +260,7 @@ In order to test competitions and bundles locally, you'll need to run the comput
 
 ### 5. Run the tests
 
-Run tests to verify that everything is working.:
+Run tests to verify that everything is working:
 
 ```
 python manage.py test
