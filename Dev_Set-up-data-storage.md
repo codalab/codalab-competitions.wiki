@@ -80,7 +80,7 @@ or
             shared-access-key-name: "shared access key name" Usually RootManageSharedAccessKey is the name 
             shared-access-key-value: "shared access key value"
             issuer: "owner"
-            listen-to: "name of queue"
+            listen-to: "compute"
         local-root: "D:\\Temp"
     ```
 
