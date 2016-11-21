@@ -1,8 +1,10 @@
-In order to test uploading and running bundles in CodaLab, you will need to have a [Windows Azure storage account](http://www.windowsazure.com/en-us/pricing/details/storage/ "Windows Azure storage account"). Once you have set up your Azure account, log on to the [Azure Portal](https://manage.windowsazure.com/) and follow the steps in this section.
+Codalab relies on Microsoft Azure services to store data, run compute workers and queue tasks.
+
+In order to test uploading and running bundles in CodaLab, you will need to have a [Windows Azure storage account](http://www.windowsazure.com/en-us/pricing/details/storage/ "Windows Azure storage account") and [Azure Service Bus](https://azure.microsoft.com/en-us/services/service-bus/). Once you have set up your Azure account, log on to the [Azure Portal](https://portal.windowsazure.com/) and follow the steps in this section.
 
 ## Create storage containers.
 
-1. Log on to the [Azure Portal](https://manage.windowsazure.com/).
+1. Log on to the [Azure Portal](https://portal.azure.com).
 1. In the left pane, click **Storage**.
 1. Select your storage account.
 1. At the bottom of the dashboard, click **Manage Access Keys**. Copy your access keys, you'll need them later.
@@ -80,42 +82,13 @@ In order to test uploading and running bundles in CodaLab, you will need to have
     ```
 
 ## Enable CORS (Cross-origin resource sharing) on Blob Storage
-In order to work with competitions and bundles in your local development environment, you will need to manually enable Cross-origin resource sharing (CORS). CORS is a mechanism that allows many resources on a web page to be requested from another domain outside the domain the resource originated from. Web Browsers commonly apply same origin restriction policy to network requests. CORS relaxes these restrictions allowing domains to give each other permissions for accessing each other's resources. CORS is supported for Blob, Table and Queue services and can be enabled for each service using [Azure SDK for python](http://azure.microsoft.com/en-us/documentation/articles/python-how-to-install/).
+In order to work with competitions and bundles in your local development environment, you will need to manually enable Cross-origin resource sharing (CORS). CORS is a mechanism that allows many resources on a web page to be requested from another domain outside the domain the resource originated from. Web Browsers commonly apply same origin restriction policy to network requests. CORS relaxes these restrictions allowing domains to give each other permissions for accessing each other's resources.
 
-1. Make sure you have a valid management certificate to connect to the Service Management endpoint. This tutorial explains how to create a certificate and upload it to the Azure management portal: [http://azure.microsoft.com/en-us/documentation/articles/cloud-services-python-how-to-use-service-management/](http://azure.microsoft.com/en-us/documentation/articles/cloud-services-python-how-to-use-service-management/). 
+- Click on your storage account and add the following under `CORS` section:
+ - allowed origin = *
+ - methods = PUT
+ - headers = *
+ - max age = 1800 seconds
 
-1. Open `codalab\scripts\cors-enable.py` in a text editor, and update `account_name` and `account_key` with the account name and key for your blob storage account:
+**Note**: these are policies for a dev env.
 
-    ```
-    import sys
-    import yaml
-    from os.path import dirname, abspath
-    # Add codalabtools to the module search path
-    sys.path.append(dirname(dirname(abspath(__file__))))
-    
-    from codalabtools.azure_extensions import (Cors,CorsRule,set_storage_service_cors_properties)
-    
-    account_name = "<your blob storage account name>"
-    account_key = "<your blob storage account key>"
-    cors_rule = CorsRule()
-    cors_rule.allowed_origins = '*' # this is fine for dev setup
-    cors_rule.allowed_methods = 'PUT'
-    cors_rule.exposed_headers = '*'
-    cors_rule.allowed_headers = '*'
-    cors_rule.max_age_in_seconds = 1800
-    cors_rules = Cors()
-    cors_rules.cors_rule.append(cors_rule)
-    set_storage_service_cors_properties(account_name, account_key, cors_rules)
-    ```
-
-1. Save your changes, activate your virtual environment and run the script:
-    
-    **Windows**
-    ```
-    python scripts\cors-enable.py
-    ```
-
-    **Linux**
-    ```
-    python scripts/cors-enable.py
-    ```
