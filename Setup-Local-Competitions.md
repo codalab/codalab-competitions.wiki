@@ -205,14 +205,14 @@ To initialize the database, you will need to run a few standard [Django commands
 
     **Windows**
     ```        
-    python scripts\users.py
-    python scripts\competitions.py
+    python manage.py create_codalab_user
+    python manage.py create_competition_zip
     ```
     
     **Linux**
     ```        
-    python scripts/users.py
-    python scripts/competitions.py
+    python manage.py create_codalab_user
+    python manage.py create_competition_zip
     ```
 
 ## Start the web server
