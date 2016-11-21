@@ -28,6 +28,8 @@ In this section, we will walk you through installing Python 2.7.x, installing pr
 
 7. Install GCC. XCode Menu > Preferences > Downloads > Install Command Line Tools
 
+8. Install [Docker](https://www.docker.com/) to start mysql quickly. (Optional)
+
 ## Install Compass (optional)
 If you want to make changes to CodaLab's stylesheets via SCSS files, you will need to install [Compass](http://compass-style.org/). Note that this step is only required if you plan to make any changes to stylesheets.
 
