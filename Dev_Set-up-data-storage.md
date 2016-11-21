@@ -61,8 +61,8 @@ or
     SBS_NAMESPACE = '<enter the name of your service bus>'
     SBS_ISSUER = 'owner'
     SBS_ACCOUNT_KEY = '<enter value for 'default key'>'
-    SBS_SHARED_ACCESS_KEY_NAME = 'shared access key name' Note:`RootManageSharedAccessKey` is usually the name 
-    SBS_SHARED_ACCESS_KEY_VALUE = '<the_key>'
+    SBS_SHARED_ACCESS_KEY_NAME = '<shared access key name>' Note:'RootManageSharedAccessKey' is usually the name 
+    SBS_SHARED_ACCESS_KEY_VALUE = '<shared access key value>'
     ```
 
 **Important:** Do not change the values for `DEFAULT_FILE_STORAGE` and `PRIVATE_FILE_STORAGE`, as these parameters contain the name of the Python class which implements the Azure storage back-end for Django.
@@ -82,6 +82,8 @@ or
         azure-service-bus:
             namespace: "your namespace"
             key: "your secret key"
+            shared-access-key-name: "shared access key name" Usually RootManageSharedAccessKey is the name 
+            shared-access-key-value: "shared access key value"
             issuer: "owner"
             listen-to: "name of queue"
         local-root: "D:\\Temp"
