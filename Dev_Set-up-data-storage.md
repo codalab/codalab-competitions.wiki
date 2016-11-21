@@ -17,7 +17,7 @@ In order to test uploading and running bundles in CodaLab, you will need to have
 
 1. Install [azure-cli](https://azure.microsoft.com/en-us/documentation/articles/xplat-cli/)
 1. From azure-cli `sb namespace create <name> <location>` where `<location>` can be "West US"
-1. Log on to the [Azure Portal](https://manage.windowsazure.com/).
+1. Log on to the [Azure Portal](https://portal.azure.com).
 1. In the left pane, click **Service Bus**.
 1. Select the service bus you just created.
 1. At the top of the screen click **Queues**.
@@ -30,6 +30,10 @@ In order to test uploading and running bundles in CodaLab, you will need to have
 1. Copy the following connection information:
     - Namespace name
     - Default issuer
+    - Default key
+or
+    - Shared Access Key Name
+    - Shared Access Key Value
     - Default key
 
 ## Create a local configuration file
@@ -57,6 +61,8 @@ In order to test uploading and running bundles in CodaLab, you will need to have
     SBS_NAMESPACE = '<enter the name of your service bus>'
     SBS_ISSUER = 'owner'
     SBS_ACCOUNT_KEY = '<enter value for 'default key'>'
+    SBS_SHARED_ACCESS_KEY_NAME = 'shared access key name' Note:`RootManageSharedAccessKey` is usually the name 
+    SBS_SHARED_ACCESS_KEY_VALUE = '<the_key>'
     ```
 
 **Important:** Do not change the values for `DEFAULT_FILE_STORAGE` and `PRIVATE_FILE_STORAGE`, as these parameters contain the name of the Python class which implements the Azure storage back-end for Django.
