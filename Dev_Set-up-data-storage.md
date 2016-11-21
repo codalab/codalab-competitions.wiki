@@ -44,16 +44,11 @@ or
     DEFAULT_FILE_STORAGE = 'codalab.azure_storage.AzureStorage'
     AZURE_ACCOUNT_NAME = "<enter name>"
     AZURE_ACCOUNT_KEY = '<enter key>'
-    AZURE_CONTAINER = '<enter container name>'
+    AZURE_CONTAINER = '<public container name>'
     
-    PRIVATE_FILE_STORAGE = 'codalab.azure_storage.AzureStorage'
-    PRIVATE_AZURE_ACCOUNT_NAME = "<enter name>"
-    PRIVATE_AZURE_ACCOUNT_KEY = "<enter key>"
-    PRIVATE_AZURE_CONTAINER = "<enter container name>"
-    
-    BUNDLE_AZURE_CONTAINER = "<enter the name of your bundle container>"
-    BUNDLE_AZURE_ACCOUNT_NAME = PRIVATE_AZURE_ACCOUNT_NAME
-    BUNDLE_AZURE_ACCOUNT_KEY = PRIVATE_AZURE_ACCOUNT_KEY
+    BUNDLE_AZURE_CONTAINER = "<private container name>"
+    BUNDLE_AZURE_ACCOUNT_NAME = AZURE_ACCOUNT_NAME
+    BUNDLE_AZURE_ACCOUNT_KEY = AZURE_ACCOUNT_KEY
     ```
 
 1. In the `Service Bus` section, enter your service bus connection information:
