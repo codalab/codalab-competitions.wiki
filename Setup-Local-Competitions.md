@@ -261,3 +261,22 @@ In order to test competitions and bundles locally, you'll need to run the comput
     cd codalabtools\compute
     python worker.py
     ```
+
+### 5. Run the tests
+
+Check that everything is working by running the tests:
+
+```
+python manage.py test
+```
+
+If you're on master, they should all pass and you'll see something similar to:
+
+```
+.......
+----------------------------------------------------------------------
+Ran 212 tests in 72.022s
+
+OK
+Destroying test database for alias 'default'...
+```
