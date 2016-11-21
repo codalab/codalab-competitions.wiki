@@ -201,10 +201,6 @@ To initialize the database, you will need to run a few standard [Django commands
     python scripts/initialize.py
     ```
 
-1. Run tests to verify that everything is working.
-
-   `python manage.py test`
-
 1. **Optional:** Populate the site with some sample data.
 
     **Windows**
@@ -264,7 +260,7 @@ In order to test competitions and bundles locally, you'll need to run the comput
 
 ### 5. Run the tests
 
-Check that everything is working by running the tests:
+Run tests to verify that everything is working.:
 
 ```
 python manage.py test
