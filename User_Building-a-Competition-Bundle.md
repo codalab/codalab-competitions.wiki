@@ -173,4 +173,4 @@ If you want to share your competition before publishing, you can give users the 
 
 ## Note 
 
-When zipping the file make sure not extra directories are created within the zip bundle. For instance, try using something like: `zip -j name_of_zipe_file.zip file_to_be_zip`. The -j flag will not create extra directories within the zip.
+When zipping the competition bundle, make sure not extra directories are created within the zip. For instance, try using something like: `zip -j name_of_zipe_file.zip file_to_be_zip`. The -j flag will not create extra directories within the zip.
