@@ -132,6 +132,8 @@ leaderboard:
             label: Difference
             # Order of the scores
             rank: 1
+            # Sorting ascending instead of descending
+            sort: asc
 ```
 
 To make this example complete it's important to understand how to build and package the program.zip and reference.zip referred to in the competition.yaml.
