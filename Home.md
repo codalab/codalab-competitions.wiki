@@ -26,6 +26,7 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code)
 * [Set up data storage](Dev_Set-up-data-storage)
 * [E-mail notification](E-mail-notifications)
+* [Hosting your own instance](Hosting-your-own-instance)
 
 ### How you can contribute
 
