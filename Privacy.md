@@ -1,4 +1,4 @@
-##Privacy Policy
+## Privacy Policy
 
 Outercurve Foundation Online Privacy Statement
 
@@ -72,7 +72,7 @@ Contacting Us
 
 Questions about this Privacy Statement can be directed to info@outercurve.org.
 
-##Terms and Conditions
+## Terms and Conditions
 
 Legal Notices. The Outercurve Foundation (Outercurve) Web site codalab.org (the "Web site") is provided by Outercurve as a public service to our users. Please carefully review the following basic rules that govern your use of the Web site. Please note that your use of the Web site constitutes your unconditional agreement to follow and be bound by these Terms and Conditions of Use. If you ("User") do not agree to them, do not use the Web site, provide any materials to the site or download any materials from it. Outercurve reserves the right to update or modify these Terms and Conditions at any time without prior notice to User. Your use of the site following any such change constitutes your unconditional agreement to follow and be bound by these Terms and Conditions as changed. For this reason, we encourage you to review these Terms and Conditions of Use whenever you use this Web site. These Terms and Conditions of Use apply to the use of the Outercurve site and do not extend to any linked third party sites. These Terms and Conditions and our [Privacy Policy](Project_Privacy_Policy), which are hereby incorporated by reference, contain the entire agreement (the "Agreement") between Outercurve and User with respect to this site. Any rights not expressly granted herein are reserved.
 
