@@ -11,6 +11,7 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
 
 ## The CodaLab Team
 <table>
+<td>
     <tr>
         <td width=200px><img src="images/percy.jpeg" alt="" style="max-width:100%;"></td>
         <td><p><a href="http://cs.stanford.edu/%7Epliang/">Percy Liang</a> is an assistant professor of Computer Science at Stanford University. His primary research areas are machine learning and natural language processing.  He leads the development of CodaLab in close collaboration with Microsoft Research and the rest of the community.</p></td>
