@@ -1,11 +1,11 @@
 CodaLab Competitions is a powerful framework for running competitions that involve code submission.  You can either participate in an existing competition or host a new competition.
 
-### For Participants
+### 1) For Participants
 
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition)
 
-### For Organizers using the main Codalab instance
+### 2) For Organizers using the main Codalab instance
 
 * [How to Host a Competition](User_Competition-Roadmap)
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
@@ -16,10 +16,10 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
 * [Sample Competitions](https://github.com/Tivix/competition-examples)
 
-### For Organizers who want to deploy they own Codalab instance
+### 3) For Organizers who want to deploy they own Codalab instance
 * [Hosting your own instance](Hosting-your-own-instance)
 
-### For Developers
+### 4) For Developers
 
 * Getting Started
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
@@ -30,7 +30,7 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * [Set up data storage](Dev_Set-up-data-storage)
 * [E-mail notification](E-mail-notifications)
 
-### How you can contribute
+### 5) How you can contribute
 
 * Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
