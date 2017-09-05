@@ -1,0 +1,13 @@
+## What are worker queues?
+
+As a competition organizer each submission in your competition on Codalab has to be run on some machine. Codalab has many machines already provided on the default queue, but they may not meet certain needs for a competition you are running. Maybe you have a petabyte of data to process, for example, and it's not practical to transmit this for each competition.
+
+You can add a custom queue here, connect your worker to it, and run submissions just for your competition or make your worker queue public so anyone can use it.
+
+## How do I setup a worker to process submissions?
+
+1. Install [docker](https://docs.docker.com/engine/installation/) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+1. `git clone git@github.com:codalab/codalab-competitions.git && cd codalab-competitions`
+1. Edit `.env` to set `BROKER_URL` to the desired URL from the table below
+1. `docker-compose up compute_worker -d`
+1. Make a submission to your competition and check logs with `docker logs -f worker_compute` to confirm it is working
