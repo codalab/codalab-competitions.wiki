@@ -24,6 +24,7 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * Teams
 * Coopetitions
 * [Sample Competitions](https://github.com/Tivix/competition-examples)
+* [Worker Queues](Worker Queues)
 
 ### 3) Organizers who want to use their own servers
 * Understanding the Codalab architecture
