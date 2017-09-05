@@ -15,6 +15,9 @@ CodaLab Competitions is a powerful framework for running competitions that invol
     * [Tracking Competition History](User_Tracking-Competition-History)
 * [Running a Competition](User_Running-a-Competition)
 * [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
+* Forum
+* Teams
+* Coopetitions
 * [Sample Competitions](https://github.com/Tivix/competition-examples)
 
 ### 3) For Organizers who want to use their own servers
