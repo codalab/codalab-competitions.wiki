@@ -7,6 +7,7 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 
 ### 2) For Organizers using the main Codalab instance
 
+* Is Codalab a free service?
 * [How to Host a Competition](User_Competition-Roadmap)
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
     * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
