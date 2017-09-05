@@ -5,7 +5,7 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition)
 
-### For Organizers
+### For Organizers using the main Codalab instance
 
 * [How to Host a Competition](User_Competition-Roadmap)
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
@@ -16,6 +16,8 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
 * [Sample Competitions](https://github.com/Tivix/competition-examples)
 * [Hosting your own instance](Hosting-your-own-instance)
+
+### For Organizers who want to deploy they own Codalab instance
 
 ### For Developers
 
