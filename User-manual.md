@@ -18,6 +18,8 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * [Sample Competitions](https://github.com/Tivix/competition-examples)
 
 ### 3) For Organizers who want to use their own servers
+* Understanding the Codalab architecture
+* Using your own compute workers
 * [Hosting your own instance](Hosting-your-own-instance)
 
 ### 4) For Developers
