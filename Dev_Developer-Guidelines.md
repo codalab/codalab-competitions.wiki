@@ -19,37 +19,6 @@ Follow these instructions to create a local clone of the CodaLab source code.
     git clone https://github.com/<username>/codalab.git
     ```
 
-## Create a 'blessed' Branch
-Follow these optional steps to create a 'blessed' master branch, which is an "untouched" master that can be updated to get the latest changes with `git pull`.
-
-1. Open a command prompt and navigate to the CodaLab folder.
-1. Assign the original repo to a remote called "blessed".
-    ```
-    git remote add blessed https://github.com/codalab/codalab.git
-    ```
-
-1. Get the latest changes from blessed:
-    ```
-    git checkout master
-    git pull blessed master
-    ```
-
-## Use Topic Branches
-Topic branches are typically lightweight branches that you create locally and that have a name that is meaningful for you. They are where you might do work for a bug fix or feature (they're also called feature branches). Follow these steps to create a topic branch:
-
-1. In your GitHub repository, create a [topic branch](http://learn.github.com/p/branching.html). 
-
-    `git checkout -b branch_name`
-    
-    Make all of your changes in the topic branch, and consider the master branch to be  a reference of the latest version.
-
-1. Commit your changes:
-```git commit -a -m "A meaningful description of my commit."```
-
-1. Push your local changes to your fork:
-```git push origin <branch_name>```
-    Now you're ready to make a pull request.
-
 ## Pull Requests
 
 When the code in your GitHub fork is ready to make its way into the master branch of the CodaLab GitHub account, you should [submit a pull request](https://help.github.com/articles/using-pull-requests#initiating-the-pull-request). Be detailed in your description of the changes.
@@ -69,9 +38,8 @@ When you submit a pull request, GitHub will let you know if the request cannot b
 * DO read and follow [the process](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking) for managing tasks and bugs.
 * DO associate your commit with the issue that you are fixing. The mechanism for doing so is explained in this [GitHub Blog entry](https://github.com/blog/831-issues-2-0-the-next-generation) and in this [StackOverflow question](http://stackoverflow.com/questions/1687262/link-to-github-issue-number-with-commit-message).
 * DO ensure that the development environment runs on Windows and Linux. We want contributions from many developers irrespective of their favorite development platform.
-* DO make sure to add unit tests to the `tests.py` file as you add new features.
-* DO make sure to add unit tests to the `tests.py` file as you fix bugs that could have been fixed by unit testing.
-* DO use PyLint (as documented at https://github.com/codalab/codalab/wiki/Dev_Code-checkers) to validate your code matches this project's expectation of coding standards.
+* DO add tests as appropriate
+* DO run `flake8` against your code to make sure we're following the same style guidelines
 
 
 ## Additional Resources
