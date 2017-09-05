@@ -3,6 +3,7 @@ This page describes how to file and track issues for the CodaLab project. All bu
 
 ## Entering bugs:
 * Add a meaningful title.
+* Specify whether the bug happened on a staging server or production, and if staging server which staging server?
 * Add the 'Bug' and 'New' labels, to identify the issue as a bug.
 * Assign the issue to the appropriate person if known, otherwise leave it unassigned.
 * Select the appropriate milestone if known, otherwise leave it unselected.
