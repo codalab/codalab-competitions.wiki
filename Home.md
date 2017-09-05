@@ -2,12 +2,12 @@
 
 CodaLab Competitions is a powerful framework for running competitions that involve code submission.  You can either participate in an existing competition or host a new competition.
 
-### 1) For Participants
+### 1) Participants
 
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition)
 
-### 2) For Organizers using the main Codalab instance
+### 2) Organizers using the main Codalab instance
 
 * Who can host a competition on Codalab?
 * What kind of competitions can Codalab host?
@@ -23,12 +23,12 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 * Coopetitions
 * [Sample Competitions](https://github.com/Tivix/competition-examples)
 
-### 3) For Organizers who want to use their own servers
+### 3) Organizers who want to use their own servers
 * Understanding the Codalab architecture
 * Using your own compute workers
 * [Hosting your own instance](Hosting-your-own-instance)
 
-### 4) For Developers
+### 4) Developers
 
 * Getting Started
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
