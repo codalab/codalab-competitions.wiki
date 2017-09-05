@@ -1,4 +1,3 @@
-![Codalab](https://competitions.codalab.org/static/img/codalab-logo-fullcolor-positive.png)
 # User manual
 
 CodaLab Competitions is a powerful framework for running competitions that involve code submission.  You can either participate in an existing competition or host a new competition.
