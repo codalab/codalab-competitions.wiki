@@ -11,7 +11,9 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 
 * Who can host a competition on Codalab?
 * What kind of competitions can Codalab host?
-* [How to Host a Competition](User_Competition-Roadmap)
+* What does it take to organize a competition?
+* Getting started with the Chalab Wizard
+* [Hosting an Advanced Competition](User_Competition-Roadmap)
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
     * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
 * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
