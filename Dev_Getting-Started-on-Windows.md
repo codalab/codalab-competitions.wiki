@@ -8,7 +8,9 @@ In this section, we will walk you through installing Docker and other prerequisi
 
 Assuming a fresh Windows install the following guide and walk-through should get you started.
 
-### 1. Install [Git for Windows](http://git-scm.com/download/windows). There are several ways to do this on Windows as with Mac. Pick the option best for you:
+### 1. Install [Git for Windows](http://git-scm.com/download/windows).
+
+There are several ways to do this on Windows as with Mac. Pick the option best for you:
 
 [Git Install Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
