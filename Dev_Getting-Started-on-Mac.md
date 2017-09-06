@@ -20,7 +20,7 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
 *If you do not want the entire XCode package due to it's size, you should be able to just download the commmand line tools with:*
 
-        `xcode-select --install`
+- `xcode-select --install`
 
 ##### 3. ( OPTIONAL ) Install [Git](https://git-scm.com/download/mac). There are several ways to do this. Pick the option best for you:
 
@@ -51,7 +51,7 @@ Once Docker has finished installing, it should be visible in the top menu bar as
 
 If Docker is not started, please start it now, and ensure it is working with:
 
-`docker run hello-world`
+- ```docker run hello-world```
 
 If this command returns an error, there is an issue with your setup. If you continue to have problems please create an issue.
 
