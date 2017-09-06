@@ -23,27 +23,29 @@ With the root folder containing a `docker-compose.yaml` file.
 ### 2. Create folders, and update permissions on existing folders:
 
 
-    - Navigate to the root folder of the project. IE: `~/src/codalab-competitions`
+- Navigate to the root folder of the project. IE: `~/src/codalab-competitions`
 
-    Run the following commands:
+Run the following commands:
 
     - mkdir var && sudo chown youruser:youruser -R var
     - mkdir /tmp/codalab && sudo chown youruser:youruser -R /tmp/codalab
-    If you ever encounter any problems with permissions, IE: A `permission denied` error in a traceback, this might fix your issues.
+
+If you ever encounter any problems with permissions, IE: A `permission denied` error in a traceback, this might fix your issues.
+
     - sudo chmod 777 /tmp/codalab
 
 ### 4. Setup environment variables:
 
 *Note: If you do not see the .env files, ensure you can view hidden files and folders on your system.*
 
-    - A sample `.env` file is provided for you with the name `.env_sample`.
-    - Copy this file, but rename it .env
-    - Edit this file as necessary. You will need to provide AWS/Azure info/settings, but the rest of the defaults should be fine.
+- A sample `.env` file is provided for you with the name `.env_sample`.
+- Copy this file, but rename it .env
+- Edit this file as necessary. You will need to provide AWS/Azure info/settings, but the rest of the defaults should be fine.
 
 ### 5. Run Docker:
 
-    - Run `docker-compose up -d` to bring everything to an `up` state if it's not, in detached mode.
-    - Run `docker-compose logs -f` to view the logs and verify everything is working
+- Run `docker-compose up -d` to bring everything to an `up` state if it's not, in detached mode.
+- Run `docker-compose logs -f` to view the logs and verify everything is working
 
 ## Basic Command/Debugging Reference:
 - [ReadTheDocs Debugging](http://codalab-competitions.readthedocs.io/en/latest/Debugging/)
