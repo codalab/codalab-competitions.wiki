@@ -45,12 +45,9 @@ With the root folder containing a `docker-compose.yaml` file.
     - Run `docker-compose up -d` to bring everything to an `up` state if it's not, in detached mode.
     - Run `docker-compose logs -f` to view the logs and verify everything is working
 
-##Basic Command/Debugging Reference:
+## Basic Command/Debugging Reference:
 - [ReadTheDocs Debugging](http://codalab-competitions.readthedocs.io/en/latest/Debugging/)
 
-## Local Codalab Setup
-- [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code)
-
-##Developer Guidelines:
+## Developer Guidelines:
 
 - Review the [Developer Guidelines](Dev_Developer-Guidelines) of the CodaLab team.
