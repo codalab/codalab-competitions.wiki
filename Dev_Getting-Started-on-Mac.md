@@ -8,13 +8,13 @@ In this section, we will walk you through installing Docker and other prerequisi
 
 Assuming a fresh MacOS install the following guide and walk-through should get you started.
 
-1.( OPTIONAL ) If you don't have it already, install brew. It allows you to easily install many apps not offered through Apple.
+##### 1. (OPTIONAL) If you don't have it already, install brew. It allows you to easily install many apps not offered through Apple.
 
     [Brew Page](https://brew.sh/)
 
     `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-2. Install and setup XCode
+###2. Install and setup XCode
 
     [XCode Download](https://developer.apple.com/download/)
 
@@ -22,11 +22,11 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
         `xcode-select --install`
 
-3. ( OPTIONAL ) Install [Git](https://git-scm.com/download/mac). There are several ways to do this. Pick the option best for you:
+#####3. ( OPTIONAL ) Install [Git](https://git-scm.com/download/mac). There are several ways to do this. Pick the option best for you:
+
+*As of writing this Git is included in XCode*
 
 [Git Install Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-*As of writing this git is included in XCode*
 
    - Download and install from Git: [Git Download](https://git-scm.com/downloads)
 
@@ -34,7 +34,7 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
    - Type `git --version` into a CLI to get the install prompt for the apple fork. ( *Note this will be outdated compared to other methods as Apple maintains this fork*)
 
-4. Install Docker-CE for MacOS [Docker Install Page](https://docs.docker.com/docker-for-mac/install/)
+###4. Install Docker-CE for MacOS [Docker Install Page](https://docs.docker.com/docker-for-mac/install/)
 
 Follow the instruction from the link above to install Docker.
 
