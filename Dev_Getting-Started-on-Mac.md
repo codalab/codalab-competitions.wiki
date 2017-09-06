@@ -1,77 +1,52 @@
 If you are a developer and want to help build CodaLab, this page will explain how to to get started.
 
-To use and test the submission process, a queue server will need to be installed. [RabbitMQ](http://www.rabbitmq.com/download.html) installs easily on a Mac and requires no configuration out of the box for testing purposes. A database besides SQLite is recommended. MySQL and Postgres work on Windows, Linux and Mac.
+## Installing Prerequisites for MacOS
 
-## Install Prerequisites
+CodaLab utilizes Docker(CE) with Python version 2.7 and Django version 1.7, which allows for supporting development on local machines with Windows, Linux, Mac and BSD. If something is broken, please [open a new issue](https://github.com/codalab/codalab/issues?state=open).
 
-CodaLab is built with Python, supporting development on local machines with Windows, Linux, Mac and BSD. If something is broken, please [open a new issue](https://github.com/codalab/codalab/issues?state=open).
+In this section, we will walk you through installing Docker and other prerequisites.
 
-In this section, we will walk you through installing Python 2.7.x, installing prerequisites, and running the CodaLab site in a local virtual environment.
+Assuming a fresh MacOS install the following guide and walk-through should get you started.
 
-1. Install [Python 2.7](http://www.python.org/getit/).
+1.( OPTIONAL ) If you don't have it already, install brew. It allows you to easily install many apps not offered through Apple.
 
-2. Install [PIP](https://pypi.python.org/pypi/pip).
+    [Brew Page](https://brew.sh/)
 
-   `sudo easy_install python-pip`
+    `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-3. Install virtualenv.
+2. Install and setup XCode
 
-   `sudo easy_install virtualenv`
+    [XCode Download](https://developer.apple.com/download/)
 
-4. Install [Git](https://code.google.com/p/git-osx-installer/).
+    *If you do not want the entire XCode package due to it's size, you may be able to just download the commmand line tools as well*
 
-5. Install [MySQL](http://dev.mysql.com/downloads/file.php?id=450908)
+        `xcode-select --install`
 
-   `export PATH=$PATH:/usr/local/mysql/bin`
+3. ( OPTIONAL ) Install [Git](https://git-scm.com/download/mac). There are several ways to do this. Pick the option best for you:
 
-6. Install [XCode](https://developer.apple.com/xcode/)
+[Git Install Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-7. Install GCC. XCode Menu > Preferences > Downloads > Install Command Line Tools
+*As of writing this git is included in XCode*
 
-8. Install [Docker](https://www.docker.com/) to start mysql quickly. (Optional)
+   - Download and install from Git: [Git Download](https://git-scm.com/downloads)
 
-## Install Compass (optional)
-If you want to make changes to CodaLab's stylesheets via SCSS files, you will need to install [Compass](http://compass-style.org/). Note that this step is only required if you plan to make any changes to stylesheets.
+   - Install with homebrew: `brew install git`
 
-   - Install Ruby from  [http://rubyinstaller.org/downloads/](http://rubyinstaller.org/downloads/). (Version 1.9.3 is recommended). During installation be sure to select the option to add Ruby to your PATH.
- 
-   - Open a command window and install compass by executing: 
+   - Type `git --version` into a CLI to get the install prompt for the apple fork. ( *Note this will be outdated compared to other methods as Apple maintains this fork*)
 
-     `sudo gem install compass`
+4. Install Docker-CE for MacOS [Docker Install Page](https://docs.docker.com/docker-for-mac/install/)
 
-   Take the following steps to generate the css files after you've made changes to the scss files in the sass folder:
+Follow the instruction from the link above to install Docker.
 
-     `cd codalab/apps/web/static`
+    - Download Docker for Mac
+    - Install and run Docker for Mac
 
-     `compass compile`
+Once Docker has finished installing, it should be visible in the top menu bar as a whale icon.
 
-   Or to start a process which will automatically re-generate the files when changes are made:
+If Docker is not started, please start it now, and ensure it is working with:
 
-     `cd codalab/apps/web/static`
+`docker run hello-world`
 
-     `compass watch .`
+If this command returns an error, there is an issue with your setup. If you continue to have problems please create an issue.
 
-## Install the JavaScript Closure Compiler (optional)
-If you need to modify any JavaScript files, you'll need the [JavaScript Closure Compiler](https://developers.google.com/closure/compiler/). Note that this step is only required if you make changes to JavaScript files.
-
-   - Install Java from  [https://www.java.com/en/download/](https://www.java.com/en/download/).
-  
-   - Add Java bin folder to the PATH environment variable.
-
-   - Download and extract Closure from [http://dl.google.com/closure-compiler/compiler-latest.zip](http://dl.google.com/closure-compiler/compiler-latest.zip).
-
-   Take the following steps to generate the javascript files after you've made changes to the js folder:
-
-     `cd codalab/codalab/apps/web/static`
-
-     `python ../../../../scripts/javascript.py ~/java/compiler.jar`
-
-You can also make this easier by `pip install watchdog` and then:
-
-`cd codalab/codalab/apps/web/static`
-
-`watchmedo shell-command --patterns="*.js" --recursive --command "python ../../../../scripts/javascript.py ~/java/compiler.jar" js/`
-
-## Next steps
-- [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code)
-- Review the [Developer Guidelines](Dev_Developer-Guidelines) of the CodaLab team.
+After following these steps you should be ready to clone the repository locally, setup the environment variables for it, and run codalab locally in development conditions.
