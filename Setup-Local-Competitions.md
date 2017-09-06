@@ -4,7 +4,9 @@
 * [Unix](Dev_Getting-Started-on-UNIX-based-Systems)
 * [Mac](Dev_Getting-Started-on-Mac)
 
-#### 1. Clone the repo locally, or fork it and clone your own copy. You may choose your own structure, but we recommend creating a `src` folder in your local user home folder. IE: `~/src/`
+#### 1. Get the source.
+
+Clone the repo locally, or fork it and clone your own copy. You may choose your own structure, but we recommend creating a `src` folder in your local user home folder. IE: `~/src/`
 
 [Codalab Git URL](git@github.com:codalab/codalab-competitions.git)
 
