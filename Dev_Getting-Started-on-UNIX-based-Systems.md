@@ -18,7 +18,7 @@ Assuming a fresh Linux install the following guide and walk-through should get y
 
 *Note: The Linux installation differs from other installations*
 
-Follow the instruction from the link above to install Docker. It is recommended to install from the repository.
+Follow the instructions from the link above to install Docker. It is recommended to use the `install from the repository` method.
 
 Outline of Docker Install Steps:
 
