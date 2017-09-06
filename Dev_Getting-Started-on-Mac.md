@@ -10,7 +10,7 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
 ##### 1. (OPTIONAL) If you don't have it already, install brew. It allows you to easily install many apps not offered through Apple.
 
-    [Brew Page](https://brew.sh/)
+[Brew Page](https://brew.sh/)
 
     `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
@@ -31,11 +31,11 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
     Option 1:
 
    - Download and install from Git: [Git Download](https://git-scm.com/downloads)
-   
+
     Option 2:
-    
+
    - Install with homebrew: `brew install git`
-   
+
     Option 3:
 
    - Type `git --version` into a CLI to get the install prompt for the apple fork. ( *Note this will be outdated compared to other methods as Apple maintains this fork*)
