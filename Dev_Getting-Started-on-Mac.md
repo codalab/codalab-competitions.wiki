@@ -18,7 +18,7 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
 [XCode Download](https://developer.apple.com/download/)
 
-    *If you do not want the entire XCode package due to it's size, you should be able to just download the commmand line tools with:*
+*If you do not want the entire XCode package due to it's size, you should be able to just download the commmand line tools with:*
 
         `xcode-select --install`
 
