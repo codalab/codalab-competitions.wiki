@@ -16,9 +16,9 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
 ### 2. Install and setup XCode
 
-    [XCode Download](https://developer.apple.com/download/)
+[XCode Download](https://developer.apple.com/download/)
 
-    *If you do not want the entire XCode package due to it's size, you may be able to just download the commmand line tools as well*
+    *If you do not want the entire XCode package due to it's size, you should be able to just download the commmand line tools with:*
 
         `xcode-select --install`
 
@@ -28,9 +28,15 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
 [Git Install Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-   - Download and install from Git: [Git Download](https://git-scm.com/downloads)
+    Option 1:
 
+   - Download and install from Git: [Git Download](https://git-scm.com/downloads)
+   
+    Option 2:
+    
    - Install with homebrew: `brew install git`
+   
+    Option 3:
 
    - Type `git --version` into a CLI to get the install prompt for the apple fork. ( *Note this will be outdated compared to other methods as Apple maintains this fork*)
 
