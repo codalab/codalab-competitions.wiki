@@ -24,7 +24,7 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
 ##### 3. ( OPTIONAL ) Install [Git](https://git-scm.com/download/mac). There are several ways to do this. Pick the option best for you:
 
-*As of writing this Git is included in XCode*
+*As of writing this (September 2017) Git is included in XCode*
 
 [Git Install Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
