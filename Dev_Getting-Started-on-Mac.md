@@ -12,7 +12,7 @@ Assuming a fresh MacOS install the following guide and walk-through should get y
 
 [Brew Page](https://brew.sh/)
 
-    `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 ### 2. Install and setup XCode
 
