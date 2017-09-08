@@ -16,11 +16,7 @@ There are several ways to do this on Windows as with Mac. Pick the option best f
 
 ### 2. Install Docker-CE for Windows [Docker Install Page](https://docs.docker.com/docker-for-windows/install/)
 
-*Note: Docker for Windows has much higher hardware requirements/OS requirements. Please make sure you meet all requirements.*
-
-*The current version of Docker for Windows (as of September 2017) runs on 64bit Windows 10 Pro, Enterprise and Education (1511 November update, Build 10586 or later). In the future Docker will support more versions of Windows 10.*
-
-If your windows system does not meet these requirements, install Docker toolbox instead: [Docker Toolbox Instructions](https://docs.docker.com/toolbox/overview/)
+*Note: Docker for Windows has much higher hardware requirements/OS requirements. Please make sure you meet all requirements. The current version of Docker for Windows (as of September 2017) runs on 64bit Windows 10 Pro, Enterprise and Education (1511 November update, Build 10586 or later). In the future Docker will support more versions of Windows 10. If your windows system does not meet these requirements, install Docker toolbox instead: [Docker Toolbox Instructions](https://docs.docker.com/toolbox/overview/)*
 
 If you do meet the full requirements for Windows, follow the instruction for the link labeled `Docker Install Page` above to install Docker.
 
