@@ -31,7 +31,7 @@ Outline of Docker Install Steps:
 - Install the latest version of Docker CE or a specific version if you desire.
 - Verify that Docker CE is installed
 
-On Ubunutu you also need to follow post install instructions: [Docker Post Install](https://docs.docker.com/engine/installation/linux/linux-postinstall/)
+On Ubuntu you also need to follow post install instructions: [Docker Post Install](https://docs.docker.com/engine/installation/linux/linux-postinstall/)
 
 - Create the docker group.
 - Add your user to the docker group.
