@@ -56,3 +56,5 @@ If Docker is not started, please start it now, and ensure it is working with:
 If this command returns an error, there is an issue with your setup. If you continue to have problems please create an issue.
 
 After following these steps you should be ready to clone the repository locally, setup the environment variables for it, and run codalab locally in development conditions.
+
+- [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code)
