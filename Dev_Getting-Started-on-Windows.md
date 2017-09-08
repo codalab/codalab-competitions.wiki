@@ -18,6 +18,8 @@ There are several ways to do this on Windows as with Mac. Pick the option best f
 
 *Note: Docker for Windows has much higher hardware requirements/OS requirements. Please make sure you meet all requirements. The current version of Docker for Windows (as of September 2017) runs on 64bit Windows 10 Pro, Enterprise and Education (1511 November update, Build 10586 or later). In the future Docker will support more versions of Windows 10. If your windows system does not meet these requirements, install Docker toolbox instead: [Docker Toolbox Instructions](https://docs.docker.com/toolbox/overview/)*
 
+*Docker Toolbox is an installer for quick setup and launch of a Docker environment on older Mac and Windows systems that do not meet the requirements of the new Docker for Mac and Docker for Windows apps.*
+
 If you do meet the full requirements for Windows, follow the instruction for the link labeled `Docker Install Page` above to install Docker.
 
 - Download Docker for Windows
