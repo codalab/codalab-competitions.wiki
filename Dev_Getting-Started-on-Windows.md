@@ -20,11 +20,12 @@ There are several ways to do this on Windows as with Mac. Pick the option best f
 
 *The current version of Docker for Windows (as of September 2017) runs on 64bit Windows 10 Pro, Enterprise and Education (1511 November update, Build 10586 or later). In the future Docker will support more versions of Windows 10.*
 
-Follow the instruction from the link above to install Docker.
+If your windows system does not meet these requirements, install Docker toolbox instead: [Docker Toolbox Instructions](https://docs.docker.com/toolbox/overview/)
+
+If you do meet the full requirements for Windows, follow the instruction for the link labeled `Docker Install Page` above to install Docker.
 
 - Download Docker for Windows
-- *(Optional)* Install Docker Toolbox if needed
-- Install and run Docker for Mac
+- Install and run Docker for Windows
 
 Docker for Windows will not automatically Start. Start it now by searching for Docker in the searchbar.
 The Docker whale icon should not be visible in the notifications area in the bottom right corner. You should also receive a pop-up.
