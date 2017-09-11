@@ -29,7 +29,7 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 
 ### 3) Organizers who want to use their own servers
 * Understanding the Codalab architecture
-* Using your own compute workers
+* [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
 * [Hosting your own instance](Hosting-your-own-instance)
 
 ### 4) Developers
