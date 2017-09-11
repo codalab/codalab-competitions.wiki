@@ -34,7 +34,7 @@ If you ever encounter any problems with permissions, IE: A `permission denied` e
 
     - sudo chmod 777 /tmp/codalab
 
-### 4. Setup environment variables:
+### 3. Setup environment variables:
 
 *Note: If you do not see the .env files, ensure you can view hidden files and folders on your system.*
 
@@ -42,7 +42,7 @@ If you ever encounter any problems with permissions, IE: A `permission denied` e
 - Copy this file, but rename it .env
 - Edit this file as necessary. You will need to provide AWS/Azure info/settings, but the rest of the defaults should be fine.
 
-### 5. Run Docker:
+### 4. Run Docker:
 
 - Run `docker-compose up -d` to bring everything to an `up` state if it's not, in detached mode.
 - Run `docker-compose logs -f` to view the logs and verify everything is working
