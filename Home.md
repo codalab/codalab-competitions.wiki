@@ -6,6 +6,7 @@ CodaLab Competitions is a powerful framework for running competitions that invol
 
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition)
+* [Participant FAQ](https://github.com/codalab/codalab-competitions/wiki/Participant-FAQ)
 
 ### 2) Organizers using the main Codalab instance
 
