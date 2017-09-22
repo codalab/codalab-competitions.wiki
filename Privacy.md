@@ -49,9 +49,7 @@ YOU UNDERSTAND AND AGREE THAT ANY CONTENT DOWNLOADED OR OTHERWISE OBTAINED THROU
 **Termination:**
 These Terms and Conditions of Use are effective until terminated by either party. If User no longer agrees to be bound by these Terms and Conditions, User must cease use of the Codalab competition website. If User is dissatisfied with the Codalab competition website, its content, or any of these terms, conditions, and policies, User's sole legal remedy is to discontinue using this website. Université Paris-Saclay reserves the right to terminate or suspend your access to and use of this website, or parts of this website, without notice, if we believe, in our sole discretion, that such use is (i) in violation of any applicable law; (ii) is harmful to our interests or the interests, including intellectual property or other rights, of another person or entity; or (iii) where Université Paris-Saclay has reason to believe that User is in violation of these Terms and Conditions of Use.
 
-## Changes To This Privacy Policy and Terms of Use
-
-This Privacy Policy and Terms of Use is effective as of September 21, 2017 and will remain in effect
+**Changes To This Privacy Policy and Terms of Use:** This Privacy Policy and Terms of Use is effective as of September 21, 2017 and will remain in effect
 except with respect to any changes in its provisions in the future, which will
 be in effect immediately after being posted on this page.  We reserve the right
 to update or change our Privacy Policy and Terms of Use at any time and you should check this
