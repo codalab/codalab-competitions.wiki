@@ -1,36 +1,14 @@
 # Participating in a Competition
-This document explains how to participate in CodaLab competitions.
 
-## Contents
-
-- [Viewing Current Competitions](#viewing-current-competitions)
-- [Registering for a Competition](#registering-for-a-competition)
-- [Making a Submission](#making-a-submission)
-- [Viewing Competition Results](#viewing-competition-results)
-
-## Viewing Current Competitions
-All of the current competitions are listed on the [CodaLab Competitions Page](https://www.codalab.org/competitions). Click a competition to get more information, including details such as the data formats required by the competition organizer. 
+## Signing up and updating your settings
+When you sign up, you will have to provide your name and a valid email and accept the [Terms and conditions](https://github.com/codalab/codalab-competitions/wiki/Privacy). There is a password recovery system if you forget your password. There is a change-password option you can reach by clicking on your name in the upper right corner. Also clicking on your name you can change your settings. This includes changing **notification preferences** and adding **team members**.
 
 ## Registering for a Competition
-When you register for a competition on CodaLab.org, a request is sent to the competition organizer. You will be notified when the competition organizer has approved your registration request.
-
-**To register for a competition**
-
-1. [Sign in to CodaLab](https://www.codalab.org/accounts/login/). If you do not have an account you will need to [create one](https://www.codalab.org/accounts/signup/).
-1. Visit the [CodaLab Competitions Page](https://www.codalab.org/competitions).
-1. Select the competition you would like to join.
-1. Click the **Participate** tab.
-
-    ![](images/comp-register-1.png)
-
-1. Check the box to accept the terms and conditions, then click **Register** to submit your registration request to the competition organizer. 
-
-    ![](images/comp-register-2.png)
-
-Visit the [CodaLab dashboard](https://www.codalab.org/my/) to check on the status of competitions for which you have registered.
+When you register for a competition, a request may be sent to the competition organizer. You will be notified when the competition organizer has approved your registration request.
+Some competitions allow you to work as a team and may list your team name in the leaderboard when you make submissions. Some competitions require a team registration. Follow the instructions of the organizers.
 
 ## Making a Submission
-In this section you will learn how to make a submission to a CodaLab competition. Essentially this involves uploading a bundle (.zip archive) containing files with your answer, in the format that has been specified by the competition organizer.
+Make a submission to a CodaLab competition involves uploading a bundle (.zip archive) containing files with your answer, in the format that has been specified by the competition organizer. There are two types of submissions: code or results. Code submissions contain a metadata file specifying the command to execute. Result submission contain the solution to the problem (no code executed on the platform).
 
 **To make a submission**
 
