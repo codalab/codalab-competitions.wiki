@@ -1,5 +1,5 @@
 ### What is CodaLab competitions?
-CodaLab competitions is a web-based interactive computing environment that allows researchers to share and interact with code, data, and experiments in the context of online competitions. CodaLab is free and open-source (you can get the source code on [Github](https://github.com/codalab/codalab)). We run a free public instance: [https://competitions.codalab.org/](https://competitions.codalab.org/)
+CodaLab competitions is a web-based interactive computing environment that allows researchers to share and interact with code, data, and experiments in the context of online competitions. CodaLab is free and open-source (you can get the source code on [Github](https://github.com/codalab/codalab)). We run a free public instance: [https://competitions.codalab.org/](https://competitions.codalab.org/).
 
 ### Who is CodaLab competitions for?
 CodaLab competitions is aimed at researchers, scientists, and other professionals who want to further technology in their fields by hosting and/or participating in algorithm competitions.
@@ -11,12 +11,12 @@ A competition consists of data for training and evaluating algorithms, and a pro
 The CodaLab platform is built using [Python](http://python.org/), [Django](https://www.djangoproject.com/) and [Foundation](http://foundation.zurb.com/).
 
 ### Can CodaLab competitions be privately hosted?
-Yes, you can host your own CodaLab instance on a private or hosted server (e.g. Azure or AWS). Some customization is possible as well. For more information, see [Hosting your own instance](https://github.com/codalab/codalab-competitions/wiki/Hosting-your-own-instance).
+Yes, you can host your own CodaLab instance on a private or hosted server (e.g. Azure or AWS). Some customization is possible as well. For more information, see [Hosting your own instance](https://github.com/codalab/codalab-competitions/wiki/Hosting-your-own-instance). However, most competition organizers do NOT need to run their own instance. If you run a computationally demanding competition, you can hook up your own compute workers in the backend very easily. See [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers).
 
 ### How can I find out about all competitions organized with Codalab?
-- To see a current list of competitions hosted on the public instance of Codalab competitions, go to the [competitions page](http://competitions.codalab.org/competitions/). Currently there is no way of tracking competitions hosted on private instances.
+To see a current list of competitions hosted on the public instance of Codalab competitions, go to the [competitions page](http://competitions.codalab.org/competitions/). Currently there is no way of tracking competitions hosted on private instances, but this will come with version 2.
 
 ### Do I need permission to organize a competition with Codalab?
-- No. Anybody can use the public instance of Codalab competitions for free, as long as he/she agrees with the 
+No. Anybody can use the public instance of Codalab competitions for free, as long as he/she agrees with the 
 [Terms and conditions](https://github.com/codalab/codalab-competitions/wiki/Privacy). However, if you run a large competition with code submission, we advise you to first contact us. 
 To find out how to host your own competition, go to the [competition help page](https://github.com/codalab/codalab-competitions/wiki).
