@@ -4,8 +4,7 @@
 When you sign up, you will have to provide your name and a valid email and accept the [Terms and conditions](https://github.com/codalab/codalab-competitions/wiki/Privacy). There is a password recovery system if you forget your password. There is a change-password option you can reach by clicking on your name in the upper right corner. Also clicking on your name you can change your settings. This includes changing **notification preferences** and adding **team members**.
 
 ## Registering for a Competition
-When you register for a competition, a request may be sent to the competition organizer. You will be notified when the competition organizer has approved your registration request.
-Some competitions allow you to work as a team and may list your team name in the leaderboard when you make submissions. Some competitions require a team registration. Follow the instructions of the organizers.
+When you first try to make an entry in a competition (by clicking on the "Participate" tab, you will be prompted to accept the rules and register to that competition. When you register for a competition, a request may be sent to the competition organizer. You will be notified when the competition organizer has approved your registration request. Some competitions allow you to work as a team and may list your team name in the leaderboard when you make submissions. Some competitions require a team registration. Follow the instructions of the organizers.
 
 ## Making a Submission
 Make a submission to a CodaLab competition involves uploading a bundle (.zip archive) containing files with your answer, in the format that has been specified by the competition organizer. There are two types of submissions: code or results. Code submissions contain a metadata file specifying the command to execute. Result submission contain the solution to the problem (no code executed on the platform).
