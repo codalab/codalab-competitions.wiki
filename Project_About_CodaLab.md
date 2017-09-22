@@ -38,6 +38,6 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
 
 CodaLab has received important contributions from many people, and we would like to thank their efforts in making CodaLab what it is today:
 
-Pujun Bhatnagar, Eric Carmichael, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera, Ivan Judson, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski.
+Pujun Bhatnagar, Eric Carmichael, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera, Ivan Judson, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Cedric Vachaudez, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski.
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/logo_collage.png)
