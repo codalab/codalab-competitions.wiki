@@ -1,15 +1,38 @@
 ## Privacy Policy and Terms of Use
 
-This document is based on the the policy of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en/legal-notice-credits) who is presently administering the main instance of Codalab competitions and inspired by the terms of use of the Outercurve foundation.
+This document is based on the policy of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en/legal-notice-credits) who is presently administering the public instance of Codalab competitions and inspired by the terms of use of the Outercurve foundation.
 
-**Publisher:** Isabelle Guyon
+Codalab competitions ("us", "we", or "our") operates the public instance `https://competitions.codalab.org/` (the Codalab competition website); this document only applies to
+this site, not to other instances.
 
-**Webmaster:** Eric Carmichael
-
-**Hosting:** The Codalab competition website https://competitions.codalab.org/ is hosted by Microsoft Azure and administered by CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.   
+**Hosting:** The Codalab competition website is hosted by Microsoft Azure and administered by CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.   
 
 **Privacy Policy:**
 The only information that Université Paris-Saclay obtains about a User to its website is information supplied by the User. Some university programs or services or event may request specific user information, such as name and email address, and the user may decide whether to voluntarily supply that information. According to the law n° 78-17 "Informatique et Libertés/software and freedoms", you have the right to access the information as well as to rectify and delete data that concerns you personally on this site by sending us an email at corrections-web@competitions.codalab.org.
+
+**Information Collection And Use:**
+While using the Codalab competition website, we may ask you to provide us with certain personally
+identifiable information that can be used to contact or identify you.
+Personally identifiable information may include, but is not limited to your
+name and email address. We may use your Personal Information to contact you with newsletters and
+updates about new features of the Codalab competition website.
+
+**Log Data:**
+Like many site operators, we collect information (Log Data) that your browser sends
+whenever you visit the Codalab competition website.  This Log Data may include
+information such as your computer's Internet Protocol address, browser
+type, browser version, the pages that you visit, the time and date
+of your visit, the time spent on those pages and other statistics.  In
+addition, we may use third party services such as Google Analytics that
+collect, monitor and analyze usage.
+
+**Cookies:**
+Cookies are files with small amount of data, which may include an anonymous
+unique identifier.  Cookies are sent to your browser from a web site and stored
+on your computer's hard drive.  Like many sites, we use "cookies" to collect
+information. You can instruct your browser to refuse all cookies or to indicate
+when a cookie is being sent. However, if you do not accept cookies, you may not
+be able to use some portions of the Codalab competition website.
 
 **Credits:**
 Information found on the Codalab competition website may be freely used and copied for educational and other non-commercial purposes, provided that any reproduction of data be accompanied by an acknowledgement of Université Paris-Saclay as the source. This does not apply to the pages and images with explicitly reserved reproduction right : © followed by the right owner. In case of error or forgetting copyrights, please contact us at the following address: corrections-web@competitions.codalab.org. The contents provided in Codalab competitions is the property of the competition organizers. Any reproduction in whole or in part is forbidden without prior consent of its owner.
@@ -43,4 +66,15 @@ YOU UNDERSTAND AND AGREE THAT ANY CONTENT DOWNLOADED OR OTHERWISE OBTAINED THROU
 
 **Termination:**
 These Terms and Conditions of Use are effective until terminated by either party. If User no longer agrees to be bound by these Terms and Conditions, User must cease use of the Codalab competition website. If User is dissatisfied with the Codalab competition website, its content, or any of these terms, conditions, and policies, User's sole legal remedy is to discontinue using this website. Université Paris-Saclay reserves the right to terminate or suspend your access to and use of this website, or parts of this website, without notice, if we believe, in our sole discretion, that such use is (i) in violation of any applicable law; (ii) is harmful to our interests or the interests, including intellectual property or other rights, of another person or entity; or (iii) where Université Paris-Saclay has reason to believe that User is in violation of these Terms and Conditions of Use.
+
+## Changes To This Privacy Policy and Terms of Use
+
+This Privacy Policy and Terms of Use is effective as of September 21, 2017 and will remain in effect
+except with respect to any changes in its provisions in the future, which will
+be in effect immediately after being posted on this page.  We reserve the right
+to update or change our Privacy Policy and Terms of Use at any time and you should check this
+page periodically. Your continued use of the Codalab competition website after we post
+any modifications to the Privacy Policy and Terms of Use on this page will constitute your
+acknowledgment of the modifications and your consent to abide and be bound by
+the modified Privacy Policy and Terms of Use. 
 
