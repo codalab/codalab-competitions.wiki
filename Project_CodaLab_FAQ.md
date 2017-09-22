@@ -18,5 +18,5 @@ To see a current list of competitions hosted on the public instance of Codalab c
 
 ### Do I need permission to organize a competition with Codalab?
 No. Anybody can use the public instance of Codalab competitions for free, as long as he/she agrees with the 
-[Terms and conditions](https://github.com/codalab/codalab-competitions/wiki/Privacy). However, if you run a large competition with code submission, we advise you to first contact us. 
+[Terms and conditions](https://github.com/codalab/codalab-competitions/wiki/Privacy). However, if you run a large competition with code submission, we advise you to first [contact us](mailto:info@codalab.org). 
 To find out how to host your own competition, go to the [competition help page](https://github.com/codalab/codalab-competitions/wiki).
