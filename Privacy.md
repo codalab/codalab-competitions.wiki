@@ -8,31 +8,13 @@ this site, not to other instances.
 **Hosting:** The Codalab competition website is hosted by Microsoft Azure and administered by CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.   
 
 **Privacy Policy:**
-The only information that Université Paris-Saclay obtains about a User to its website is information supplied by the User. Some university programs or services or event may request specific user information, such as name and email address, and the user may decide whether to voluntarily supply that information. According to the law n° 78-17 "Informatique et Libertés/software and freedoms", you have the right to access the information as well as to rectify and delete data that concerns you personally on this site by sending us an email at corrections-web@competitions.codalab.org.
+The only information that Université Paris-Saclay obtains about a User to its website is information supplied by the User. Some university programs or services or event may request specific User Information, such as name and email address, and the user may decide whether to voluntarily supply that information. According to the law n° 78-17 "Informatique et Libertés/software and freedoms", you have the right to access the information as well as to rectify and delete data that concerns you personally on this site by sending us an email at corrections-web@competitions.codalab.org.
 
 **Information Collection And Use:**
-While using the Codalab competition website, we may ask you to provide us with certain personally
-identifiable information that can be used to contact or identify you.
-Personally identifiable information may include, but is not limited to your
-name and email address. We may use your Personal Information to contact you with newsletters and
-updates about new features of the Codalab competition website.
-
-**Log Data:**
-Like many site operators, we collect information (Log Data) that your browser sends
-whenever you visit the Codalab competition website.  This Log Data may include
-information such as your computer's Internet Protocol address, browser
-type, browser version, the pages that you visit, the time and date
-of your visit, the time spent on those pages and other statistics.  In
-addition, we may use third party services such as Google Analytics that
-collect, monitor and analyze usage.
-
-**Cookies:**
-Cookies are files with small amount of data, which may include an anonymous
-unique identifier.  Cookies are sent to your browser from a web site and stored
-on your computer's hard drive.  Like many sites, we use "cookies" to collect
-information. You can instruct your browser to refuse all cookies or to indicate
-when a cookie is being sent. However, if you do not accept cookies, you may not
-be able to use some portions of the Codalab competition website.
+We may use your User Information to contact you with newsletters and updates about new features of the Codalab competition website. Like many site operators, we collect information (Log Data) that your browser sends
+whenever you visit the Codalab competition website.  This Log Data may include information such as your computer's Internet Protocol address, browser type, browser version, the pages that you visit, the time and date
+of your visit, the time spent on those pages and other statistics.  In addition, we may use third party services such as Google Analytics that collect, monitor and analyze usage. Like for many sites, we use "cookies" to collect information. You can instruct your browser to refuse all cookies or to indicate
+when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of the Codalab competition website.
 
 **Credits:**
 Information found on the Codalab competition website may be freely used and copied for educational and other non-commercial purposes, provided that any reproduction of data be accompanied by an acknowledgement of Université Paris-Saclay as the source. This does not apply to the pages and images with explicitly reserved reproduction right : © followed by the right owner. In case of error or forgetting copyrights, please contact us at the following address: corrections-web@competitions.codalab.org. The contents provided in Codalab competitions is the property of the competition organizers. Any reproduction in whole or in part is forbidden without prior consent of its owner.
