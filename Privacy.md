@@ -2,9 +2,11 @@
 
 This document is based on the the policy of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en/legal-notice-credits) who is presently administering the main instance of Codalab competitions and inspired by the terms of use of the Outercurve foundation.
 
-Publisher: Isabelle Guyon
-Webmaster: Eric Carmichael
-The Codalab competition website https://competitions.codalab.org/ is hosted by Microsoft Azure and administered by CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.   
+**Publisher:** Isabelle Guyon
+
+**Webmaster:** Eric Carmichael
+
+**Hosting:** The Codalab competition website https://competitions.codalab.org/ is hosted by Microsoft Azure and administered by CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.   
 
 **Privacy Policy**
 The only information that Université Paris-Saclay obtains about a User to its website is information supplied by the User. Some university programs or services or event may request specific user information, such as name and email address, and the user may decide whether to voluntarily supply that information. According to the law n° 78-17 "Informatique et Libertés/software and freedoms", you have the right to access the information as well as to rectify and delete data that concerns you personally on this site by sending us an email at corrections-web@competitions.codalab.org.
