@@ -4,6 +4,14 @@
 * [Unix](Dev_Getting-Started-on-UNIX-based-Systems)
 * [Mac](Dev_Getting-Started-on-Mac)
 
+----------------------------
+
+Verify `docker-compose is installed`
+
+`docker-compose ps`
+
+If not see [Docker-Compose Install](https://docs.docker.com/compose/install/)
+
 #### 1. Get the source.
 
 Clone the repo locally, or fork it and clone your own copy. You may choose your own structure, but we recommend creating a `src` folder in your local user home folder. IE: `~/src/`
