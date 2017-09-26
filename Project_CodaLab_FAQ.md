@@ -7,6 +7,11 @@ CodaLab competitions is aimed at researchers, scientists, and other professional
 ### What is a competition?
 A competition consists of data for training and evaluating algorithms, and a program to evaluate participant results. CodaLab competitions provide an opportunity for researchers, developers and algorithmists to create solutions for problems across a wide range of domains, and advance the state of the art for their respective areas of interest.
 
+### Do I need permission to organize a competition with Codalab?
+No. Anybody can use the public instance of Codalab competitions for free, as long as he/she agrees with the 
+[Terms and conditions](https://github.com/codalab/codalab-competitions/wiki/Privacy). However, if you run a large competition with code submission, we advise you to first [contact us](mailto:info@codalab.org). 
+To find out how to host your own competition, go to the [competition help page](https://github.com/codalab/codalab-competitions/wiki).
+
 ### Which technologies does CodaLab competitions use?
 The CodaLab platform is built using [Python](http://python.org/), [Django](https://www.djangoproject.com/) and [Foundation](http://foundation.zurb.com/).
 
@@ -15,8 +20,3 @@ Yes, you can host your own CodaLab instance on a private or hosted server (e.g. 
 
 ### How can I find out about all competitions organized with Codalab?
 To see a current list of competitions hosted on the public instance of Codalab competitions, go to the [competitions page](http://competitions.codalab.org/competitions/). Currently there is no way of tracking competitions hosted on private instances, but this will come with version 2.
-
-### Do I need permission to organize a competition with Codalab?
-No. Anybody can use the public instance of Codalab competitions for free, as long as he/she agrees with the 
-[Terms and conditions](https://github.com/codalab/codalab-competitions/wiki/Privacy). However, if you run a large competition with code submission, we advise you to first [contact us](mailto:info@codalab.org). 
-To find out how to host your own competition, go to the [competition help page](https://github.com/codalab/codalab-competitions/wiki).
