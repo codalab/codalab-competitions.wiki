@@ -22,7 +22,7 @@ Competitions consist of a set of files collectively known as a "bundle". Althoug
 - **program files** contain the files that make up the scoring program. This is typically Python (.py) files, but Windows-based binary executables are also supported.
 - **reference data** contains training data for the competition.
 
-This listing gives a general idea of the files which make up a competition, although this can vary depending on the type of competition.
+This listing gives a general idea of the files which make up a competition, although this can vary depending on the type of competition. Beginners may want to use ChaLab, a [wizard](https://chalab.lri.fr/) that guides you step-by-step to build a competition bundle.
 
 ### Types of Competition
 CodaLab competitions can be set up in several different ways. There are four main templates for competitions which we will refer to throughout the documentation. Competition templates are differentiated primarily by the type of data to be evaluated, and the method of evaluation. They are as follows:
