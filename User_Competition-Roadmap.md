@@ -39,14 +39,7 @@ CodaLab competitions can be set up in several different ways. There are four mai
 In this section we'll walk through the major segments of the competition creation process.
 
 ### Planning a Competition
-The very first step in creating a competition is planning. Some questions you will want to ask are:
-- Which competition template will I choose for a starting point?
-- How will I make data securely available to participants?
-- Which steps will I take to secure my data?
-- What type of scoring program will I need to create?
-
-### Making Data Available Securely
-[TBD]
+The very first step in creating a competition is planning. For help, see the (ChaLearn tips)[http://www.chalearn.org/tips.html]. It is advisable to first start preparing data, a scoring program, and a sample solution. This will be the basis for the "starting kit", which you can distribute to participants to get started.
 
 ### Creating a Scoring Program
 The scoring program evaluates the competition submissions for each phase, comparing each submission with a set of reference data, and then passing the scores along to CodaLab for display on the competition leaderboard.
