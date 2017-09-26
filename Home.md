@@ -10,11 +10,10 @@ CodaLab Competitions is a powerful open source framework for **running competiti
 
 ### 2) Organizers using the main Codalab instance
 
-* Who can host a competition on Codalab?
-* What kind of competitions can Codalab host?
-* What does it take to organize a competition?
-* Getting started with the Chalab Wizard
-* [Hosting an Advanced Competition](User_Competition-Roadmap)
+The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto: info@codalab.org): you may have to supplement Codalab with additional computer workers.
+* What does it take to organize a competition? [Check the ChaLearn tips](http://www.chalearn.org/tips.html).
+* Beginners may use the [Chalab Wizard](https://chalab.lri.fr/) to get started [see instructions](https://github.com/codalab/chalab/wiki)
+* Advanced users may directly follow [the Codalab competition roadmap](User_Competition-Roadmap)
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
     * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
 * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
