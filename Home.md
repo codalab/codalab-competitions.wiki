@@ -34,7 +34,7 @@ If your competition needs extra computational power, you can easily add to the b
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
 
-### 2.3) Organizers who want to run their own instance (without any customization)
+### 2.3) Organizers who want to run their own instance (pre-configured server on AWS)
 These pages document new features not released yet (Codalab v1.5)
 
 Before you venture into doing this, check "single competition mode" in section 2.1 and the previous section.
@@ -42,7 +42,7 @@ Before you venture into doing this, check "single competition mode" in section 2
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
-### 2.4) Organizers who want to customize Codalab
+### 2.4) Organizers who want to run their own instance (server configuration)
 * Prerequisites
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
