@@ -25,7 +25,7 @@ The public instance of Codalab may be used to organize research or education com
 * Teams
 * Coopetitions
 * [Sample Competitions](https://github.com/codalab/competition-examples)
-* [Worker Queues](Worker-Queues)
+* Single competition mode
 
 ### 2.2) Organizers who want to use their own servers as "compute workers" (in the backend of the public Codalab instance)
 These pages document new features not released yet (Codalab v1.5)
