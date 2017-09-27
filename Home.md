@@ -9,7 +9,7 @@ CodaLab Competitions is a powerful open source framework for **running competiti
 * [Participant FAQ](https://github.com/codalab/codalab-competitions/wiki/Participant-FAQ)
 
 ## 2) Organizers
-# 2.1) Organizers using the public Codalab instance
+### 2.1) Organizers using the public Codalab instance
 
 The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please contact us at info@codalab.org: you may have to supplement Codalab with additional computer workers.
 * What does it take to organize a competition? [Check the ChaLearn tips](http://www.chalearn.org/tips.html).
@@ -46,12 +46,12 @@ These pages document new features not released yet (Codalab v1.5)
   * [Mac](Dev_Getting-Started-on-Mac)
 * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) 
 
-### 3) Developers
+## 3) Developers
 Developers should first go through section 2.4.
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
 
-### 4) How you can contribute
+## 4) How you can contribute
 
 * Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
