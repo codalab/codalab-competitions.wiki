@@ -30,7 +30,6 @@ The public instance of Codalab may be used to organize research or education com
 These pages document new features not released yet (Codalab v1.5)
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
-# * [Hosting your own instance](Hosting-your-own-instance)
 
 ### 4) Hosting your own instance
 * Getting Started
