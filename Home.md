@@ -34,6 +34,7 @@ These pages document new features not released yet (Codalab v1.5)
 
 ### 4) Hosting your own instance
 * Getting Started
+  * [Ready to use AMI with Docker @ AWS, Ubuntu](Codalab-AMI)
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
   * [Mac](Dev_Getting-Started-on-Mac)
