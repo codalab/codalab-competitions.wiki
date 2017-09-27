@@ -30,21 +30,22 @@ The public instance of Codalab may be used to organize research or education com
 These pages document new features not released yet (Codalab v1.5)
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
-* [Hosting your own instance](Hosting-your-own-instance)
+# * [Hosting your own instance](Hosting-your-own-instance)
 
-### 4) Developers
-
+### 4) Hosting your own instance
 * Getting Started
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
   * [Mac](Dev_Getting-Started-on-Mac)
-* [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
 * [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code)
 * [Set up data storage](Dev_Set-up-data-storage)
 * [E-mail notification](E-mail-notifications)
+
+### 5) Developers
+* [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
 
-### 5) How you can contribute
+### 6) How you can contribute
 
 * Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
