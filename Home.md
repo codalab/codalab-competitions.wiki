@@ -34,7 +34,6 @@ These pages document new features not released yet (Codalab v1.5)
 
 ### 4) Hosting your own instance
 * [Ready to use AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
-(Dev_Set-up-data-storage)) 
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
