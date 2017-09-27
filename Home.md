@@ -39,6 +39,7 @@ These pages document new features not released yet (Codalab v1.5)
   * [Mac](Dev_Getting-Started-on-Mac)
 * [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code)
 * [Set up data storage](Dev_Set-up-data-storage)
+* [Set up part 2](https://github.com/codalab/codalab-competitions/blob/develop/docs/1.%20Setup%20Guide%20-%20Docker.md)
 * [E-mail notification](E-mail-notifications)
 
 ### 5) Developers
