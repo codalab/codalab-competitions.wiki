@@ -38,8 +38,7 @@ These pages document new features not released yet (Codalab v1.5)
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
   * [Mac](Dev_Getting-Started-on-Mac)
-* [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code)
-<!--- # ([Set up data storage](Dev_Set-up-data-storage)) -->
+* [Configure CodaLab for Development](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage](Dev_Set-up-data-storage)) -->
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
