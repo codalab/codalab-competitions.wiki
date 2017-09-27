@@ -28,13 +28,16 @@ The public instance of Codalab may be used to organize research or education com
 * Single competition mode
 
 ### 2.2) Organizers providing custom "compute workers" 
-These pages document new features not released yet (Codalab v1.5)
+These pages document new features not released yet (Codalab v1.5).
+
 If your competition needs extra computational power, you can easily add to the backend of the public Codalab instance your own server(s) to process participant submissions.
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
 
 ### 2.3) Organizers who want to run their own instance (without any customization)
 These pages document new features not released yet (Codalab v1.5)
+
+Before you venture into doing this, check "single competition mode" in section 2.1 and the previous section.
 * [Ready to use AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
