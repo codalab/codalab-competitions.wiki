@@ -36,7 +36,7 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
   <tr>
     <td width="200px"><img src="https://user-images.githubusercontent.com/2185159/30937487-c8f9bde4-a38b-11e7-8575-be638bd1f923.png" alt="" style="max-width:100%;"></td>
     <td><p><a href="http://ericcarmichael.com">Eric Carmichael</a> is a software engineer from Coeur d'Alene,
- Idaho. His focus is on the backend with Python + Django. He is conducting development of Codalab Competitions 2.0 underneath Isabelle Guyon's patient leadership!</p></td>
+ Idaho. His focus is on the backend with Python + Django. He has worked on Codalab since 2014 and is excited to add many new features to the upcoming Codalab v2 release.</p></td>
   </tr>
 
 </table>
