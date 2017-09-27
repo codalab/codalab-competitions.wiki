@@ -33,22 +33,24 @@ These pages document new features not released yet (Codalab v1.5)
 * [Independent competition view](hosting-your-own-instance)
 
 ### 4) Hosting your own instance
+* [Ready to use AMI with Docker @ AWS, Ubuntu](Codalab-AMI)
+(Dev_Set-up-data-storage)) -->
+* [Set up data storage](Storage)
+* [E-mail notification](E-mail-notifications)
 
-  * [Ready to use AMI with Docker @ AWS, Ubuntu](Codalab-AMI)
-  * Manual installation
+
+### 5) Manual installation
     * Getting Started
       * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
       * [Windows](Dev_Getting-Started-on-Windows)
       * [Mac](Dev_Getting-Started-on-Mac)
-    * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage](Dev_Set-up-data-storage)) -->
-* [Set up data storage](Storage)
-* [E-mail notification](E-mail-notifications)
+    * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage]
 
-### 5) Developers
+### 6) Developers
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
 
-### 6) How you can contribute
+### 7) How you can contribute
 
 * Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
