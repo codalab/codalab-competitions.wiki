@@ -24,20 +24,27 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
   </tr>
   
   <tr>
-    <td width="200px"><img src="http://www.maia.ub.es/Fotos/escalera.jpg" alt="" style="max-width:100%;"></td>
-    <td><p><a href="http://sergioescalera.com/">Sergio Escalera</a> leads the Human Analysis group (HuPBA) at the University of Barcelona and the Computer Vision Center. He is one of the directors of ChaLearn. He pioneered the implementation of several Computer Vision challenges on Codalab within the field of Looking at People.</p></td>
-  </tr>
-  
-  <tr>
     <td width="200px"><img src="https://github.com/codalab/codalab-competitions/wiki/images/EvelyneViegas.jpg" alt="" style="max-width:100%;"></td>
     <td><p><a href="http://research.microsoft.com/~evelynev/">Evelyne Viegas</a> is a Director at Microsoft Research responsible for the outreach artificial intelligence program. She leads the CodaLab project working in collaboration with Isabelle Guyon, Percy Liang and the machine learning and artificial intelligence communities.</p></td>
   </tr>
+
+  <tr>
+    <td width="200px"><img src="" alt="" style="max-width:100%;"></td>
+    <td><p><a href="#">Xavier Baró Solé</a> <i>(waiting for bio!)</i></p></td>
+  </tr>
+  
+  <tr>
+    <td width="200px"><img src="https://user-images.githubusercontent.com/2185159/30937487-c8f9bde4-a38b-11e7-8575-be638bd1f923.png" alt="" style="max-width:100%;"></td>
+    <td><p><a href="http://ericcarmichael.com">Eric Carmichael</a> is a software engineer from Coeur d'Alene,
+ Idaho. His focus is on the backend with Python + Django. He is conducting development of Codalab Competitions 2.0 underneath Isabelle Guyon's patient leadership!</p></td>
+  </tr>
+
 </table>
 
 ### Acknowledgments
 
 CodaLab has received important contributions from many people, and we would like to thank their efforts in making CodaLab what it is today:
 
-Pujun Bhatnagar, Eric Carmichael, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera, Ivan Judson, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Cedric Vachaudez, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski.
+Pujun Bhatnagar, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera, Ivan Judson, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Cedric Vachaudez, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski.
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/logo_collage.png)
