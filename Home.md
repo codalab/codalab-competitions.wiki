@@ -42,7 +42,7 @@ Before you venture into doing this, check "single competition mode" in section 2
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
-### 2.4) Organizers who want to run their own instance (server configuration)
+### 2.4) Server configuration
 * Prerequisites
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
