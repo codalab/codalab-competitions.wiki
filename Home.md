@@ -31,7 +31,6 @@ The public instance of Codalab may be used to organize research or education com
 These pages document new features not released yet (Codalab v1.5)
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
-* [Independent competition view](hosting-your-own-instance)
 
 ### 2.3) Organizers who want to run their own instance (without any customization)
 These pages document new features not released yet (Codalab v1.5)
@@ -45,6 +44,7 @@ These pages document new features not released yet (Codalab v1.5)
   * [Windows](Dev_Getting-Started-on-Windows)
   * [Mac](Dev_Getting-Started-on-Mac)
 * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) 
+* [Independent competition view](hosting-your-own-instance)
 
 ## 3) Developers
 Developers should first go through section 2.4.
