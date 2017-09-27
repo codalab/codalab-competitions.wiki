@@ -33,12 +33,13 @@ These pages document new features not released yet (Codalab v1.5)
 * [Independent competition view](hosting-your-own-instance)
 
 ### 4) Hosting your own instance
-* Getting Started
+
   * [Ready to use AMI with Docker @ AWS, Ubuntu](Codalab-AMI)
   * Manual installation
-    * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
-    * [Windows](Dev_Getting-Started-on-Windows)
-    * [Mac](Dev_Getting-Started-on-Mac)
+    * Getting Started
+      * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
+      * [Windows](Dev_Getting-Started-on-Windows)
+      * [Mac](Dev_Getting-Started-on-Mac)
     * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage](Dev_Set-up-data-storage)) -->
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
