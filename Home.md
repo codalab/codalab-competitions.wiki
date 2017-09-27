@@ -8,7 +8,7 @@ CodaLab Competitions is a powerful open source framework for **running competiti
 * [Participating in a Competition](User_Participating-in-a-Competition)
 * [Participant FAQ](https://github.com/codalab/codalab-competitions/wiki/Participant-FAQ)
 
-### 2) Organizers using the main Codalab instance
+### 2) Organizers using the public Codalab instance
 
 The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please contact us at info@codalab.org: you may have to supplement Codalab with additional computer workers.
 * What does it take to organize a competition? [Check the ChaLearn tips](http://www.chalearn.org/tips.html).
@@ -26,13 +26,13 @@ The public instance of Codalab may be used to organize research or education com
 * [Sample Competitions](https://github.com/codalab/competition-examples)
 * [Worker Queues](Worker-Queues)
 
-### 3) Organizers who want to use their own servers
+### 3) Organizers who want to use their own servers as "compute workers" (in the backend of the public Codalab instance)
 These pages document new features not released yet (Codalab v1.5)
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
 * [Independent competition view](hosting-your-own-instance)
 
-### 4) Hosting your own instance
+### 4) Organizers who want to their own instance
 * [Ready to use AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
