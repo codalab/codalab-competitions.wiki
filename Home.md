@@ -34,7 +34,7 @@ These pages document new features not released yet (Codalab v1.5)
 
 ### 4) Hosting your own instance
 * [Ready to use AMI with Docker @ AWS, Ubuntu](Codalab-AMI)
-(Dev_Set-up-data-storage)) -->
+(Dev_Set-up-data-storage)) 
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
@@ -44,7 +44,7 @@ These pages document new features not released yet (Codalab v1.5)
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
   * [Mac](Dev_Getting-Started-on-Mac)
-* [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage]
+* [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage] -->
 
 ### 6) Developers
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
