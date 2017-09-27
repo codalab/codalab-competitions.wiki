@@ -2,13 +2,14 @@
 
 CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on Codalab are **machine learning** (data science) competitions, but Codalab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
 
-### 1) Participants
+## 1) Participants
 
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition)
 * [Participant FAQ](https://github.com/codalab/codalab-competitions/wiki/Participant-FAQ)
 
-### 2) Organizers using the public Codalab instance
+## 2) Organizers
+# 2.1) Organizers using the public Codalab instance
 
 The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please contact us at info@codalab.org: you may have to supplement Codalab with additional computer workers.
 * What does it take to organize a competition? [Check the ChaLearn tips](http://www.chalearn.org/tips.html).
@@ -26,30 +27,31 @@ The public instance of Codalab may be used to organize research or education com
 * [Sample Competitions](https://github.com/codalab/competition-examples)
 * [Worker Queues](Worker-Queues)
 
-### 3) Organizers who want to use their own servers as "compute workers" (in the backend of the public Codalab instance)
+### 2.2) Organizers who want to use their own servers as "compute workers" (in the backend of the public Codalab instance)
 These pages document new features not released yet (Codalab v1.5)
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
 * [Independent competition view](hosting-your-own-instance)
 
-### 4) Organizers who want to their own instance
+### 2.3) Organizers who want to run their own instance (without any customization)
+These pages document new features not released yet (Codalab v1.5)
 * [Ready to use AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
-
-### 5) Manual Docker/Codalab installation
-* Getting Started
+### 2.4) Organizers who want to customize Codalab
+* Prerequisites
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
   * [Mac](Dev_Getting-Started-on-Mac)
 * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) 
 
-### 6) Developers
+### 3) Developers
+Developers should first go through section 2.4.
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
 
-### 7) How you can contribute
+### 4) How you can contribute
 
 * Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
