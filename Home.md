@@ -40,11 +40,11 @@ These pages document new features not released yet (Codalab v1.5)
 
 
 ### 5) Manual installation
-    * Getting Started
+* Getting Started
       * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
       * [Windows](Dev_Getting-Started-on-Windows)
       * [Mac](Dev_Getting-Started-on-Mac)
-    * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage]
+* [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) <!---  ([Set up data storage]
 
 ### 6) Developers
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
