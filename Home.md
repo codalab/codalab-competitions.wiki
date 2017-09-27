@@ -23,7 +23,7 @@ The public instance of Codalab may be used to organize research or education com
 * Forum
 * Teams
 * Coopetitions
-* [Sample Competitions](https://github.com/Tivix/competition-examples)
+* [Sample Competitions](https://github.com/codalab/competition-examples)
 * [Worker Queues](Worker-Queues)
 
 ### 3) Organizers who want to use their own servers
