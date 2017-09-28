@@ -49,4 +49,3 @@ Pujun Bhatnagar, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/logo_collage.png)
 
-![Logo collage](https://www.dropbox.com/s/2ofmg4rac1w1sz7/logo_collage.png?dl=0)
