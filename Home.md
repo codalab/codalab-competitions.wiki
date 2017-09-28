@@ -41,6 +41,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 * [Ready to use AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
+* [Independent competition view](hosting-your-own-instance)
 
 ### 2.4) Full Codalab server configuration (from scratch)
 
@@ -51,7 +52,6 @@ If you really need something special Codalab cannot do for you (yet), this secti
   * [Windows](Dev_Getting-Started-on-Windows)
   * [Mac](Dev_Getting-Started-on-Mac)
 * [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) 
-* [Independent competition view](hosting-your-own-instance)
 
 ## 3) Developers
 Developers should first go through section 2.4.
