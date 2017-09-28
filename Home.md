@@ -44,7 +44,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 
 ### 2.4) Full Codalab server configuration (from scratch)
 
-If you really need something special Codalab cannot do for you (yet), this section explains how to install Codalab on your own machine from scratch.
+If you really need something special Codalab cannot do for you (yet), this section explains how to install Codalab (front-end and back-end) on your own machine from scratch.
 
 * Prerequisites
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
