@@ -42,7 +42,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
-### 2.4) Server configuration
+### 2.4) Full Codalab server configuration (from scratch)
 
 If you really need something special Codalab cannot do for you (yet), this section explains how to install Codalab on your own machine from scratch.
 
