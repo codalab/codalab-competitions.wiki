@@ -59,7 +59,7 @@ Developers should first go through section 2.3.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
 - Submit pull requests on GitHub to implement new features or fix bugs.  Follow the [Developer Guidelines](Dev_Developer-Guidelines).
 - Improve this documentations. 
-Follow [http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html](these instructions) to add images.
+Follow ["http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html"](these instructions) to add images.
 - Let others know about CodaLab!
 
 
