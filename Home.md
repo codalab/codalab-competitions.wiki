@@ -37,12 +37,15 @@ If your competition needs extra computational power, you can easily add to the b
 ### 2.3) Organizers who want to run their own instance (pre-configured server on AWS)
 These pages document new features not released yet (Codalab v1.5)
 
-Before you venture into doing this, check "single competition mode" in section 2.1 and the previous section.
+This section explains how to run your own Codalab instance (front-end and back-end) in AWS by using a virtual machine image already pre-configured. Before you venture into doing this, check "single competition mode" in section 2.1 and the previous section.
 * [Ready to use AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
 
 ### 2.4) Server configuration
+
+If you really need something special Codalab cannot do for you (yet), this section explains how to install Codalab on your own machine from scratch.
+
 * Prerequisites
   * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
   * [Windows](Dev_Getting-Started-on-Windows)
