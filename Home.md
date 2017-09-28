@@ -25,7 +25,7 @@ The public instance of Codalab may be used to organize research or education com
 * Teams
 * Coopetitions
 * [Sample Competitions](https://github.com/codalab/competition-examples)
-* Single competition mode
+* Enable single competition view
 
 ### 2.2) Organizers providing custom "compute workers" 
 These pages document new features not released yet (Codalab v1.5).
@@ -34,27 +34,20 @@ If your competition needs extra computational power, you can easily add to the b
 * [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/Using-your-own-compute-workers)
 
-### 2.3) Organizers who want to run their own instance (pre-configured server on AWS)
+### 2.3) Organizers who want to run their own instance
 These pages document new features not released yet (Codalab v1.5)
 
-This section explains how to run your own Codalab instance (front-end and back-end) in AWS by using a virtual machine image already pre-configured. Before you venture into doing this, check "single competition mode" in section 2.1 and the previous section.
-* [Ready to use AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
+This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "single competition mode" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
+* [Use pre-configured AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
+OR
+* [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
+THEN
 * [Set up data storage](Storage)
 * [E-mail notification](E-mail-notifications)
-* [Independent competition view](hosting-your-own-instance)
-
-### 2.4) Full Codalab server configuration (from scratch)
-
-If you really need something special Codalab cannot do for you (yet), this section explains how to install Codalab (front-end and back-end) on your own machine from scratch.
-
-* Prerequisites
-  * [UNIX](Dev_Getting-Started-on-UNIX-based-Systems)
-  * [Windows](Dev_Getting-Started-on-Windows)
-  * [Mac](Dev_Getting-Started-on-Mac)
-* [Configure CodaLab](Setup-Local-Competitions#user-content-get-the-source-code) 
+* [Configure for single competition (disable hosting other competitions)](hosting-your-own-instance)
 
 ## 3) Developers
-Developers should first go through section 2.4.
+Developers should first go through section 2.3.
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
 
