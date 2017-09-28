@@ -48,3 +48,5 @@ CodaLab has received important contributions from many people, and we would like
 Pujun Bhatnagar, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera, Ivan Judson, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Cedric Vachaudez, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski.
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/logo_collage.png)
+
+![Logo collage](https://www.dropbox.com/s/2ofmg4rac1w1sz7/logo_collage.png?dl=0)
