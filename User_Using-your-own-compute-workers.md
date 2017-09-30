@@ -1,4 +1,4 @@
 
 [Worker queues](Dev-Worker-Queues)
 
-See also [https://competitions.see4c.eu/#learn_the_details-help](the FAQ of See4c) where docker usage is provided.
+See also [the FAQ of See4c](https://competitions.see4c.eu/#learn_the_details-help) where docker usage is provided.
