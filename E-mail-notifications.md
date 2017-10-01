@@ -1,6 +1,6 @@
 The CodaLab web site requires the ability to send e-mails when a user forgets her password and requests a password reset. The functionality is only needed for [future scenarios](https://trello.com/b/vHHqHmCH/codalab-scenarios).
 
-We use the [SendGrid add-on to Windows Azure](http://www.windowsazure.com/en-us/store/service/?id=f131eadb-7aa3-401a-a2fb-1c7e71f45c3c) to send e-mails via SMTP.
+We use the "SendGrid add-on to Windows Azure" to send e-mails via SMTP.
 
 The [SendGrid](http://sendgrid.com) developer's documentation explains [how to integrate the e-mail service in Django](http://sendgrid.com/docs/Integrate/Frameworks/django.html). In addition, the Django project provides comprehensive documentation: https://docs.djangoproject.com/en/dev/topics/email/. Additional notes are collected below.
 
