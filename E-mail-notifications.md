@@ -20,7 +20,7 @@ SERVER_EMAIL = 'info@codalab.org'
 
 ```
 
-The [Site](https://docs.djangoproject.com/en/1.3/ref/contrib/sites/) configuration also plays a role because it defines the domain name associated with the web site. The site domain name and a human-readable name of the web site are defined in the settings by:
+The [Site](https://docs.djangoproject.com/en/1.11/ref/contrib/sites/) configuration also plays a role because it defines the domain name associated with the web site. The site domain name and a human-readable name of the web site are defined in the settings by:
 
 ```
 CODALAB_SITE_DOMAIN = 'codalab.org'
