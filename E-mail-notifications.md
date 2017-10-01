@@ -1,4 +1,4 @@
-The CodaLab web site requires the ability to send e-mails when a user forgets her password and requests a password reset. The functionality is only needed for [future scenarios](https://trello.com/b/vHHqHmCH/codalab-scenarios).
+The CodaLab web site requires the ability to send e-mails when a user forgets her password and requests a password reset. The functionality is only needed for future scenarios.
 
 We use the "SendGrid add-on to Windows Azure" to send e-mails via SMTP.
 
