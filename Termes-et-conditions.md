@@ -1,4 +1,4 @@
-## Confidentialité et Conditions d'Utilisation
+## Confidentialité et Conditions d'Utilisation -- [English Version ](https://github.com/codalab/codalab-competitions/wiki/Privacy)
 
 Ce document est basé sur les directives de l'Université Paris-Saclay qui administre actuellement l'instance publique de Codalab Compétitions. Il s'inspire des conditions d'utilisation de la fondation Outercurve.
 
