@@ -1,8 +1,8 @@
 In these instructions, we guide you step-by-step to create your own **"compute worker"** (a server to which submissions of challenge participants are sent to be executed). 
 ## Contents
-1. [Setting up a server as compute worker](#setting-up-a-server-as-compute-worker)
-1. [Hooking up the server to a queue](#hooking-up-a-server-to-a-queue)
-1. [Assigning a queue to a competition](#assigning-a-queue-to-a-competition)
+- [1. Setting up a server as compute worker](#setting-up-a-server-as-compute-worker)
+- [2. Hooking up the server to a queue](#hooking-up-a-server-to-a-queue)
+- [3. Assigning a queue to a competition](#assigning-a-queue-to-a-competition)
 
 ***
 
