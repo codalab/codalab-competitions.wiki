@@ -35,9 +35,11 @@ Then ssh into your machine and run the following commands:
 
 * Create and edit the configuration file `.env`:
 
- 	`$ cd codalab-competitions`
- 	`$ cp .env_sample .env`
-  	`$ vim .env`
+ 	`$ cd codalab-competitions
+
+ 	$ cp .env_sample .env
+
+  	$ vim .env`
 
 Note: `vim` is an editor coming with Ubuntu. If you rather use emacs, type first `sudo apt-get install emacs`.
 
