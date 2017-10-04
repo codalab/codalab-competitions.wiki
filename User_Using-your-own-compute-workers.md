@@ -58,6 +58,7 @@ To get your key, see next section.
  	`$ docker-compose logs -f`
 
 * Should you need to change the queue that your compute worker listens to, edit again `.env`, then run:
+
  	`$ docker-compose restart worker_compute`
 
 
