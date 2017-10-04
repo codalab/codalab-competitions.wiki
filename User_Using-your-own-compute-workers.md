@@ -59,7 +59,21 @@ To get your key, see next section.
 
 
 ## Hooking up the server to a queue
-[Worker queues](Dev-Worker-Queues)
+Go to "Worker Queue Management":
+[[images/Q1.png]]
+
+Select "Add Queue":
+[[images/Q2.png]]
+
+Give the queue a name. Select whether you want is public or private (public queues can be used by everybody). For private queues, select which users you want to share them with. You can edit these settings later.
+[[images/Q3.png]]
+
+
+[[images/Q4.png]]
+
+[[images/Q5.png]]
+
+[[images/Q6.png]]
 
 ## Assigning a queue to a competition
 
