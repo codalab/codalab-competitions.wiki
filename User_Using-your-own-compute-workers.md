@@ -43,9 +43,9 @@ Then ssh into your machine and run the following commands:
 
 Note: `vim` is an editor coming with Ubuntu. If you rather use emacs, type first `sudo apt-get install emacs`.
 
-* Uncomment `BROKER_URL=` and paste your worker queue key:
+* Uncomment in `.env` the line `BROKER_URL=` and paste your worker queue key:
 
- 	`$ BROKER_URL=pyamqp://61fdd17e-fb04-4296-9d30-6cd3a69c8aa8:8cc2cd6e-ce72-4592-9483-fe6b6c8b2495@13.82.145.119/030e877d-5f61-479c-8c87-7da347828287`
+ 	`BROKER_URL=pyamqp://61fdd17e-fb04-4296-9d30-6cd3a69c8aa8:8cc2cd6e-ce72-4592-9483-fe6b6c8b2495@13.82.145.119/030e877d-5f61-479c-8c87-7da347828287`
 
 To get your key, see next section.
 
@@ -53,7 +53,9 @@ To get your key, see next section.
 
  	`$ docker-compose up -d worker_compute`
 
-<!-- docker-compose logs -f -->
+* Make a submission to your competition and check logs with to confirm it is working:
+
+ 	`$ docker-compose logs -f
 
 
 ## Hooking up the server to a queue
