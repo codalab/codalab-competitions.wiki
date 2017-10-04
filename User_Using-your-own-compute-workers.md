@@ -63,6 +63,12 @@ To get your key, see next section.
 
  	`$ docker-compose up -d worker_compute`
 
+* Should you need to stop your compute worker and re-start it, type:
+
+ 	`$ docker-compose stop worker_compute`
+
+ 	`$ docker-compose start worker_compute`
+
 ## Hooking up a compute worker to a queue
 Go to "Worker Queue Management":
 [[images/Q1.png]]
