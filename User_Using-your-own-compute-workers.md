@@ -55,7 +55,10 @@ To get your key, see next section.
 
 * Make a submission to your competition and check logs with to confirm it is working:
 
- 	`$ docker-compose logs -f
+ 	`$ docker-compose logs -f`
+
+* Should you need to change the queue that your compute worker listens to, edit again `.env`, then run:
+ 	`$ docker-compose restart worker_compute`
 
 
 ## Hooking up a compute worker to a queue
