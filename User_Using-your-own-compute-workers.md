@@ -17,7 +17,7 @@ Then ssh into your machine and run the following commands:
 
  	`$ curl https://get.docker.com | sudo sh`
 
-* Adding yourself to the docker group (so you don't nee to run as root):
+* Add yourself to the docker group (so you don't nee to run as root):
 
  	`$ sudo usermod -aG docker ubuntu` 
 
