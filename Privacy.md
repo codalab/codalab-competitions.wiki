@@ -1,6 +1,6 @@
 ## Privacy Policy and Terms of Use -- [Version Francaise](https://github.com/codalab/codalab-competitions/wiki/Termes-et-conditions)
 
-This document is based on the policy of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en/legal-notice-credits) who is presently administering the public instance of Codalab competitions and inspired by the terms of use of the Outercurve foundation.
+This document is based on the policy of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en/legal-notice-credits) who is presently administering the public instance of Codalab competitions and inspired by the terms of use of the [Outercurve foundation](http://www.outercurve.org/).
 
 Codalab competitions ("us", "we", or "our") operates the public instance `https://competitions.codalab.org/` (the Codalab competition website); this document only applies to
 this site, not to other instances.
