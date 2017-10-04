@@ -11,7 +11,7 @@ CodaLab Competitions is a powerful open source framework for **running competiti
 ## 2) Organizers
 ### 2.1) Organizers using the public Codalab instance
 
-The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please contact us at info@codalab.org: you may have to supplement Codalab with additional computer workers.
+The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:codalab@chalearn.org): you may have to supplement Codalab with additional computer workers.
 * What does it take to organize a competition? [Check the ChaLearn tips](http://www.chalearn.org/tips.html).
 * Beginners may use the [Chalab Wizard](https://chalab.lri.fr/) to get started [see instructions](https://github.com/codalab/chalab/wiki)
 * Advanced users may directly follow [the Codalab competition roadmap](User_Competition-Roadmap)
@@ -62,5 +62,9 @@ Developers should first go through section 2.3.
 - Improve this documentations. 
 Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html) to add images.
 - Let others know about CodaLab!
+
+## 5) How to contact us
+- The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open).
+- In case of emergency, [contact us](mailto:codalab@chalearn.org) directly.
 
 
