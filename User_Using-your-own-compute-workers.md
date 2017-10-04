@@ -58,7 +58,7 @@ To get your key, see next section.
  	`$ docker-compose logs -f
 
 
-## Hooking up the server to a queue
+## Hooking up a compute worker to a queue
 Go to "Worker Queue Management":
 [[images/Q1.png]]
 
