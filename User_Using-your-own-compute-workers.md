@@ -59,8 +59,9 @@ To get your key, see next section.
 
 * Should you need to change the queue that your compute worker listens to, edit again `.env`, then run:
 
- 	`$ docker-compose restart worker_compute`
+ 	`$ docker-compose down worker_compute`
 
+ 	`$ docker-compose up -d worker_compute`
 
 ## Hooking up a compute worker to a queue
 Go to "Worker Queue Management":
