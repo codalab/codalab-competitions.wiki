@@ -4,6 +4,19 @@ In these instructions, we guide you step-by-step to create your own "compute wor
 ### Create an account on [AWS](http://aws.amazon.com) and log into the console. From there click "Launch Instance"
 
 [[images/AWS1.png]]
+
+
+
+[[images/AWS2.png]]
+
+
+[[images/AWS3.png]]
+
+
+[[images/AWS4.png]]
+
+[[images/AWS5.png]]
+
 [Worker queues](Dev-Worker-Queues)
 
 See also [the FAQ of See4c](https://competitions.see4c.eu/#learn_the_details-help) where docker usage is provided.
