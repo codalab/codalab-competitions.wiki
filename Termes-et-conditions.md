@@ -1,6 +1,6 @@
 ## Confidentialité et Conditions d'Utilisation -- [English Version ](https://github.com/codalab/codalab-competitions/wiki/Privacy)
 
-Ce document est basé sur les directives de l'Université Paris-Saclay qui administre actuellement l'instance publique de Codalab Compétitions. Il s'inspire des conditions d'utilisation de la [fondation Outercurve](http://www.outercurve.org/).
+Ce document est basé sur les [mentions légales de l'Université Paris-Saclay](https://www.universite-paris-saclay.fr/fr/legal-notice-credits) qui administre actuellement l'instance publique de Codalab Compétitions. Il s'inspire des conditions d'utilisation de la [fondation Outercurve](http://www.outercurve.org/).
 
 Codalab Compétitions («nous», «nous» ou «notre») exploitent l'instance publique https://competitions.codalab.org/ (le site de Codalab Compétitions); Ce document s'applique uniquement à ce site, et non à d'autres instances.
 
