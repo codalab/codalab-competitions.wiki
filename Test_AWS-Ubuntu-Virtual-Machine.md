@@ -11,7 +11,7 @@
 
 [[images/AWS3.png]]
 
-### Review the instance and launch.
+### Review the instance and launch (this is a shortcut that skips a few steps).
 
 [[images/AWS4.png]]
 
@@ -19,4 +19,11 @@
 
 [[images/AWS5.png]]
 
-[Worker queues](Dev-Worker-Queues)
+### Once your instance starts running, click "Connect".
+
+[[images/AWS6.png]]
+
+### Follow the instructions to login to you instance via ssh using your key.
+
+[[images/AWS7.png]]
+
