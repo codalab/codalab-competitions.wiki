@@ -13,8 +13,11 @@ In these instructions, we guide you step-by-step to create your own "compute wor
 
 [[images/AWS3.png]]
 
+### Review the instance and launch.
 
 [[images/AWS4.png]]
+
+### Select a key pair or create a new one (save the <key>.pem in a safe place or in you key ring).
 
 [[images/AWS5.png]]
 
