@@ -21,7 +21,7 @@ Then ssh into your machine and run the following commands:
 
  	`$ sudo usermod -aG docker ubuntu` 
 
-* Log out of your server and log back in. Then check your installation:
+* **Log out of your server and log back in.** Then check your installation:
 
  	`$ docker run hello-world`
 
