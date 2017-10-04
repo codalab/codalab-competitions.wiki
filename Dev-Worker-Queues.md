@@ -9,5 +9,6 @@ You can add a custom queue here, connect your worker to it, and run submissions 
 1. Install [docker](https://docs.docker.com/engine/installation/) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 1. `git clone git@github.com:codalab/codalab-competitions.git && cd codalab-competitions`
 1. Edit `.env` to set `BROKER_URL` to the desired URL from the table below
+[[images/Q4.png]]
 1. `docker-compose up compute_worker -d`
 1. Make a submission to your competition and check logs with `docker logs -f worker_compute` to confirm it is working
