@@ -1,12 +1,12 @@
 In these instructions, we guide you step-by-step to create your own **"compute worker"** (a server to which submissions of challenge participants are sent to be executed). 
 ## Contents
-- [Setting up a server as compute worker](#setting-up-a-server-as-compute-worker)
-- [Hooking up the server to a queue](#hooking-up-a-server-to-a-queue)
-- [Assigning a queue to a competition](#assigning-a-queue-to-a-competition)
+1. [Setting up a server as compute worker](#setting-up-a-server-as-compute-worker)
+1. [Hooking up the server to a queue](#hooking-up-a-server-to-a-queue)
+1. [Assigning a queue to a competition](#assigning-a-queue-to-a-competition)
 
 ***
 
-## Setting up a server as compute worker
+## 1. Setting up a server as compute worker
 First you need to have access to a server connected to the Internet having an IP address and into which you can remote login via ssh. If you do not have one, you need to create one. We provide instructions for creating Ubuntu Virtual machines (VM):
 - [Creating a Windows Azure Ubuntu VM](https://github.com/codalab/codalab-competitions/wiki/Test_Create-a-Windows-Azure-Ubuntu-Virtual-Machine)
 - [Creating an AWS Ubuntu VM](https://github.com/codalab/codalab-competitions/wiki/Test_AWS-Ubuntu-Virtual-Machine)
@@ -58,7 +58,7 @@ To get your key, see next section.
  	`$ docker-compose logs -f
 
 
-## Hooking up the server to a queue
+## 2. Hooking up the server to a queue
 Go to "Worker Queue Management":
 [[images/Q1.png]]
 
@@ -68,13 +68,15 @@ Select "Add Queue":
 Give the queue a name. Select whether you want is public or private (public queues can be used by everybody). For private queues, select which users you want to share them with. You can edit these settings later.
 [[images/Q3.png]]
 
-
+Get the queue key you needed in Section 1 to put in the `.env` configuration file.
 [[images/Q4.png]]
 
+
+## 3. Assigning a queue to a competition
+Go to your competition page and click "Edit":
 [[images/Q5.png]]
 
+Select the queue that you have created:
 [[images/Q6.png]]
-
-## Assigning a queue to a competition
 
  <!--  See also [the FAQ of See4c](https://competitions.see4c.eu/#learn_the_details-help) where docker usage is provided. -->
