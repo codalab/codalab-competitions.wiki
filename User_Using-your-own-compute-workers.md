@@ -45,7 +45,7 @@ Note: `vim` is an editor coming with Ubuntu. If you rather use emacs, type first
 
 * Uncomment in `.env` the line `BROKER_URL=` and paste your worker queue key:
 
- 	`BROKER_URL=pyamqp://61fdd17e-fb04-4296-9d30-6cd3a69c8aa8:8cc2cd6e-ce72-4592-9483-fe6b6c8b2495@13.82.145.119/030e877d-5f61-479c-8c87-7da347828287`
+ 	`BROKER_URL=pyamqp://6ad9ac58-88e3-4a22-9be7-6ed5126ef388:40546f9d-0f2e-4413-a6b2-a1d86cad2b30@localhost/37324ab2-ee78-4e8d-a6ee-6089a159d253`
 
 To get your key, see next section.
 
