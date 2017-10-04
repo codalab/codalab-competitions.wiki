@@ -5,10 +5,11 @@ In these instructions, we guide you step-by-step to create your own "compute wor
 
 [[images/AWS1.png]]
 
-
+### Choose an Amazon Machine Image. Ubuntu would work.
 
 [[images/AWS2.png]]
 
+### Choose a configuration. The default will work.
 
 [[images/AWS3.png]]
 
