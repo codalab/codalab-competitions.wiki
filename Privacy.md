@@ -58,3 +58,4 @@ any modifications to the Privacy Policy and Terms of Use on this page will const
 acknowledgment of the modifications and your consent to abide and be bound by
 the modified Privacy Policy and Terms of Use. 
 
+**Language of use and jurisdiction:** In case of inconsistency between the English version (this page) and the [French version](https://github.com/codalab/codalab-competitions/wiki/Termes-et-conditions) of the Privacy Policy and Terms of Use, the French version shall prevail. In case of dispute, the French law will apply.
