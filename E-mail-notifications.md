@@ -1,6 +1,6 @@
-The CodaLab web site requires the ability to send e-mails when a user forgets her password and requests a password reset. The functionality is only needed for [future scenarios](https://trello.com/b/vHHqHmCH/codalab-scenarios).
+The CodaLab web site requires the ability to send e-mails when a user forgets her password and requests a password reset.
 
-We use the [SendGrid add-on to Windows Azure](http://www.windowsazure.com/en-us/store/service/?id=f131eadb-7aa3-401a-a2fb-1c7e71f45c3c) to send e-mails via SMTP.
+We use the "SendGrid add-on to Windows Azure" to send e-mails via SMTP.
 
 The [SendGrid](http://sendgrid.com) developer's documentation explains [how to integrate the e-mail service in Django](http://sendgrid.com/docs/Integrate/Frameworks/django.html). In addition, the Django project provides comprehensive documentation: https://docs.djangoproject.com/en/dev/topics/email/. Additional notes are collected below.
 
@@ -20,7 +20,7 @@ SERVER_EMAIL = 'info@codalab.org'
 
 ```
 
-The [Site](https://docs.djangoproject.com/en/1.3/ref/contrib/sites/) configuration also plays a role because it defines the domain name associated with the web site. The site domain name and a human-readable name of the web site are defined in the settings by:
+The [Site](https://docs.djangoproject.com/en/1.11/ref/contrib/sites/) configuration also plays a role because it defines the domain name associated with the web site. The site domain name and a human-readable name of the web site are defined in the settings by:
 
 ```
 CODALAB_SITE_DOMAIN = 'codalab.org'
