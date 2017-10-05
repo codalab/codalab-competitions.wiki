@@ -11,6 +11,8 @@ There are two types of teams in Codalab: **Profile teams** (global to all compet
 
 Login as the organizer of the competition and go into the competition "Edit" mode.
 
+[[images/Edit.png]]
+
 Right above "Web Pages", you will see several team options. Check "Allow teams" and uncheck "Enable Competition level teams" and "Organizers need to approve the new teams". "Submit" your changes to save (bottom of editor page).
 
 [[images/Allow_teams.png]]
