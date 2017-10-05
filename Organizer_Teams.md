@@ -15,7 +15,11 @@ Right above "Web Pages", you will see several team options. Check "Allow teams" 
 
 [[images/Allow_teams.png]]
 
-A User (e.g. "yellow-tester") can now edit his Settings. He must indicate his team name in the field "Team name" (e.g. "YELLOW").
+A User can now edit his Settings. 
+
+[[images/C4C_settings.png]]
+
+He must indicate his team name in the field "Team name" (e.g. "YELLOW").
 He can list below team members in any format (it does not matter, this is not used by the system). What matters is that all users of the YELLOW team edit their profiles and indicate YELLOW in the field "Team name". Don't forget to "Save Changes".
 
 [[images/Yellow_team.png]]
