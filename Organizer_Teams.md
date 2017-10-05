@@ -13,7 +13,7 @@ Login as the organizer of the competition and go into the competition "Edit" mod
 
 Right above "Web Pages", you will see several team options. Check "Allow teams" and uncheck "Enable Competition level teams" and "Organizers need to approve the new teams". "Submit" your changes to save (bottom of editor page).
 
-[[images/Edit.png]]
+[[images/Allow_teams.png]]
 
 A User (e.g. "yellow-tester") can now edit his Settings. He must indicate his team name in the field "Team name" (e.g. "YELLOW").
 He can list below team members in any format (it does not matter, this is not used by the system). What matters is that all users of the YELLOW team edit their profiles and indicate YELLOW in the field "Team name". Don't forget to "Save Changes".
