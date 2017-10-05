@@ -1,16 +1,31 @@
 As an organizer, you may want to enable team submissions.
-There are two types of teams in Codalab: Profile teams (global to all competitions) and Competition teams. Profile teams are not monitored by organizers while competition teams are. Here is how to enable them:
+There are two types of teams in Codalab: **Profile teams** (global to all competitions) and **Competition teams**. Profile teams are not monitored by organizers while competition teams are. Use either one depending on your needs, not both. Here is how to enable them.
 
-## Profile Teams (not monitored)
+## Contents
+- [Profile Teams](#profile-teams)
+- [Competition Teams](#competition-teams)
+
+***
+
+## Profile Teams
 
 Login as the organizer of the competition and go into the competition "Edit" mode.
 
+[[images/Allow_teams.png]]
+
 Right above "Web Pages", you will see several team options. Check "Allow teams" and uncheck "Enable Competition level teams" and "Organizers need to approve the new teams". "Submit" your changes to save (bottom of editor page).
+
+[[images/Edit.png]]
 
 A User (e.g. "yellow-tester") can now edit his Settings. He must indicate his team name in the field "Team name" (e.g. "YELLOW").
 He can list below team members in any format (it does not matter, this is not used by the system). What matters is that all users of the YELLOW team edit their profiles and indicate YELLOW in the field "Team name". Don't forget to "Save Changes".
 
+[[images/Yellow_team.png]]
+
 Now people who use YELLOW as their team name in their profile appear listed as members of that team in the leaderboard.
+
+[[Learderboard_w_global_team.png]]
 
 This is a very simple implementation of teams. There are no checks of any kinds about who joins which team and when.
 
+## Competition Teams
