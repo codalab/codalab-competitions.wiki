@@ -34,13 +34,9 @@ To request to join your team, they need to fill out a little form:
 The request is then pending, and can be canceled:
 [[images/C4C_request_pending.png]]
 
-As a team leader, you can then approve this new member (or not):
+As a team leader, you can then approve this new member (or not). This will appear in your "Teams" tab:
 
 [[images/C4C_leader_approved_participant.png]]
-
-
-
-[[images/C4C_team_management.png]]
 
 Once the new member is approved, his submission will appear in the leaderboard under that team name:
 
