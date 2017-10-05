@@ -1,6 +1,25 @@
-There are two sorts of teams in Codalab: Profile teams (global to all competitions) and Competition teams. 
+There are two sorts of teams in Codalab: Profile teams (global to all competitions) and Competition teams. Some competitions use the former, others the latter, or non at all. Check the rules of the competition.
+
+## Contents
+- [Profile Teams](#profile-teams)
+- [Competition Teams](#competition-teams)
+
+***
+
 
 ## Profile teams
+
+To declare that you belong to a certain team, edit your profile. 
+
+[[images/Yellow_tester_settings.png]]
+
+In this example, the User "yellow-tester" edits his Settings. He must indicate his team name in the field "Team name" (e.g. "YELLOW"). He can list below team members in any format (it does not matter, this is not used by the system). What matters is that all users of the YELLOW team edit their profiles and indicate YELLOW in the field "Team name". Don't forget to "Save Changes".
+
+[[images/Yellow_team.png]]
+
+Now people who use YELLOW as their team name in their profile appear listed as members of that team in the leaderboard.
+
+[[images/Learderboard_w_global_team.png]]
 
 ## Competition teams
 
