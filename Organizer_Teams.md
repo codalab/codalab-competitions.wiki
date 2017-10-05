@@ -24,7 +24,7 @@ He can list below team members in any format (it does not matter, this is not us
 
 Now people who use YELLOW as their team name in their profile appear listed as members of that team in the leaderboard.
 
-[[Learderboard_w_global_team.png]]
+[[images/Learderboard_w_global_team.png]]
 
 This is a very simple implementation of teams. There are no checks of any kinds about who joins which team and when.
 
