@@ -20,3 +20,7 @@ If you want to create a new team, click the "Create new Team" button:
 There will appear a team creation form that you need to fill out. Click the box "Allow requests" to allow team members to request being added to your team. You can later edit your team profile and uncheck that box if you do not want to accept more team members.
 
 [[images/C4C_register_team.png]]
+
+If the organizers want to monitor team creation, you will have to wait until your team is approved before others can join.
+
+
