@@ -27,7 +27,7 @@ To create or join a competition team, you need to first register to a competitio
 
 [[images/C4C_register.png]]
 
-Then there will appear a new tab called "Teams".
+Then there will appear a new tab called "Teams" (ONLY IF THE ORGANIZERS ENABLED COMPETITION TEAMS).
 
 [[images/C4C_team_tab.png]]
 
