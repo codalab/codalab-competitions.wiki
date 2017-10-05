@@ -17,4 +17,4 @@ If you want to create a new team, click the "Create Team" button:
 
 [[images/C4C_create_new_team.png]]
 
- create mode 100755 images/C4C_register_team.png
+[[images/C4C_register_team.png]]
