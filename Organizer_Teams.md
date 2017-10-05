@@ -11,8 +11,6 @@ There are two types of teams in Codalab: **Profile teams** (global to all compet
 
 Login as the organizer of the competition and go into the competition "Edit" mode.
 
-[[images/Edit.png]]
-
 Right above "Web Pages", you will see several team options. Check "Allow teams" and uncheck "Enable Competition level teams" and "Organizers need to approve the new teams". "Submit" your changes to save (bottom of editor page).
 
 [[images/Allow_teams.png]]
@@ -29,3 +27,10 @@ Now people who use YELLOW as their team name in their profile appear listed as m
 This is a very simple implementation of teams. There are no checks of any kinds about who joins which team and when.
 
 ## Competition Teams
+
+Login as the organizer of the competition and go into the competition "Edit" mode.
+
+Right above "Web Pages", you will see several team options. Check "Allow teams" and check "Enable Competition level teams". If you want to be able to pre-approve teams, check also "Organizers need to approve the new teams". "Submit" your changes to save (bottom of editor page).
+
+[[images/C4C_allow_teams.png]]
+
