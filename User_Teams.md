@@ -23,4 +23,22 @@ There will appear a team creation form that you need to fill out. Click the box 
 
 If the organizers want to monitor team creation, you will have to wait until your team is approved before others can join.
 
+[[images/C4C_Team_waiting_approval.png]]
+
+Once your team is approved, other participants will see your team when they click on the "Teams" tab. The can then click on it to request to join your team.
+[[images/C4C_team_approved.png]]
+
+To request to join your team, they need to fill out a little form:
+[[images/C4C_request_join_team.png]]
+
+The request is then pending:
+[[images/C4C_request_pending.png]]
+
+As a team leader, you can then approve this new member (or not):
+
+[[images/C4C_leader_approved_participant.png]]
+
+[[images/C4C_team_management.png]]
+
+
 
