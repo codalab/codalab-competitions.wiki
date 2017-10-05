@@ -1,5 +1,5 @@
-As an organizer, you may want to enable team submissions. If you are a participant [this is how to join teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams).
-There are two types of teams in Codalab: **Profile teams** (global to all competitions) and **Competition teams**. Profile teams are not monitored by organizers while competition teams are. Use either one depending on your needs, not both. Here is how to enable them. 
+As an organizer, you may want to enable team submissions. 
+There are two types of teams in Codalab: **Profile teams** (global to all competitions) and **Competition teams**. Profile teams are not monitored by organizers while competition teams are. Use either one depending on your needs, not both. If you are a participant [this is how to join teams](https://github.com/codalab/codalab-competitions/wiki/User_Teams).
 
 ## Contents
 - [Profile Teams](#profile-teams)
