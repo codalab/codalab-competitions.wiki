@@ -1,4 +1,4 @@
-There are two sorts of teams in Codalab: Profile teams (global to all competitions) and Competition teams. Some competitions use the former, others the latter, or non at all. Check the rules of the competition.
+There are two sorts of teams in Codalab: Profile teams (global to all competitions) and Competition teams. Some competitions use the former, others the latter, or none. Check the rules of the competition.
 
 ## Contents
 - [Profile Teams](#profile-teams)
