@@ -34,3 +34,13 @@ Right above "Web Pages", you will see several team options. Check "Allow teams" 
 
 [[images/C4C_allow_teams.png]]
 
+Now you just have to wait until you receive team approval requests. You will be notified with little signs next to your "Team" tab.
+
+[[images/C4C_organizer_process_request.png]]
+
+[[images/C4C_Organizer_team_approved.png]]
+
+
+
+If you have enabled "Organizers need to approve the new teams" and you get no request, check in the editor that you really requested team approval. Otherwise, help your participants figure out how to create a team or request to join a team by [checking these instructions](https://github.com/codalab/codalab-competitions/wiki/User_Teams).
+
