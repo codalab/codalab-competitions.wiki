@@ -21,7 +21,7 @@ Release notes v1.5:
 
 The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:codalab@chalearn.org): you may have to supplement Codalab with additional computer workers.
 * What does it take to organize a competition? [Check the ChaLearn tips](http://www.chalearn.org/tips.html).
-* Beginners may use the [Chalab Wizard](https://chalab.lri.fr/) to get started [see instructions](https://github.com/codalab/chalab/wiki)
+* Beginners may use the [ChaLab Wizard](https://chalab.lri.fr/) to get started [see instructions](https://github.com/codalab/chalab/wiki). ChaLab is configured for 2-phase competitions with results or code submission, and a single "metric". More flexibility is provided if you use directly Codalab competition bundles. 
 * Advanced users may directly follow [the Codalab competition roadmap](User_Competition-Roadmap)
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
     * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
