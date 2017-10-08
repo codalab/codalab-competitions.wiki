@@ -1,6 +1,6 @@
 # User manual
 
-     *** IMPORTANT: this manual is under revision; some features will be released shortly for V1.5 ***
+*** IMPORTANT: this manual is under revision; some features will be released shortly for V1.5 ***
 
 CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on Codalab are **machine learning** (data science) competitions, but Codalab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
 
@@ -9,7 +9,7 @@ CodaLab Competitions is a powerful open source framework for **running competiti
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition) [some features like dockers will be released soon, with v1.5]
 * [Joining a Team](User_Teams) [Profile teams available now; Competition teams will be released soon, with v1.5]
-* [Participant FAQ](https://github.com/codalab/codalab-competitions/wiki/Participant-FAQ)
+* [Frequently asked questions](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ)
 
 ## 2) Organizers
 ### 2.1) Organizers using the public Codalab instance
