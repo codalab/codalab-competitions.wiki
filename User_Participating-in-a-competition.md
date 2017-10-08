@@ -19,7 +19,7 @@ Make a submission to a CodaLab competition involves uploading a bundle (.zip arc
 1. Click the **Participate** tab. Here, you can access the data that has been provided by the competition organizer.
 1. Click **Submit/View Results**.
 
-    ![](images/submit.png)
+[[images/submit.png]]
 
     On this page you can make new submissions, and see previous submissions for each phase in the competition.
     If the organizers allowed it, you can specify the docker image in which your competition will be run.
@@ -37,8 +37,8 @@ If there is an error with your submission, you can use the standard output and e
 ## Viewing Competition Results
 You can keep up with the progress of competitions you are participating in by clicking on the **Results** tab. This will display the leaderboard.
 
-    ![](images/leaderboard.png)
+[[images/leaderboard.png]]
 
 Public submissions are made available for download by other participants by clicking on the **Public Submissions** tab. This encourages cooperation among participants.
 
-    ![](images/public_submissions.png)
+[[images/public_submissions.png]]
