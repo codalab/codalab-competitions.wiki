@@ -22,7 +22,7 @@ Make a submission to a CodaLab competition involves uploading a bundle (.zip arc
 [[images/submit.png]]
 
 On this page you can make new submissions, and see previous submissions for each phase in the competition.
-If the organizers allowed it, you can specify the docker image in which your competition will be run.
+If the organizers allowed it, you can specify the docker image in which your competition will be run. Search for dockers on [docker hub](https://hub.docker.com/explore/).
 
 1. Click **Submit Results...**. You will be prompted to select a submission bundle (.zip archive). Locate the bundle you want to submit and click **Open** to upload your submission. When uploading is complete the details will be displayed. The detail page for each submission includes links to download the submission bundle, view standard output and error logs, and download evaluation output.
 
