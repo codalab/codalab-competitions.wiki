@@ -14,15 +14,15 @@ Release notes v1.5:
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition) [some features like dockers will be released soon, with v1.5]
 * [Joining a Team](User_Teams) [Profile teams available now; Competition teams will be released soon, with v1.5]
-* [Frequently asked questions](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ)
+* [Frequently Asked Questions (FAQ)](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ)
 
 ## 2) Organizers
 ### 2.1) Organizers using the public Codalab instance
 
 The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:codalab@chalearn.org): you may have to supplement Codalab with additional computer workers.
-* What does it take to organize a competition? [Check the ChaLearn tips](http://www.chalearn.org/tips.html).
-* Beginners may use the [ChaLab Wizard](https://chalab.lri.fr/) to get started [see instructions](https://github.com/codalab/chalab/wiki). ChaLab is configured for 2-phase competitions with results or code submission, and a single "metric". More flexibility is provided if you use directly Codalab competition bundles. 
-* Advanced users may directly follow [the Codalab competition roadmap](User_Competition-Roadmap)
+* [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
+* [ChaLab Wizard](https://chalab.lri.fr/). For standard users only needing 2-phase competitions with results or code submission, and a single "metric", [see instructions](https://github.com/codalab/chalab/wiki). 
+* [Codalab competition roadmap](User_Competition-Roadmap). For advanced users desiring more flexibility, Codalab competition bundles allow arbitrary number of phases and metrics, use of customized ingestion and scoring programs, and more... 
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
     * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
 * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
