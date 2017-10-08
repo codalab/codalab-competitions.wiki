@@ -7,8 +7,11 @@ This document is for potential competition organizers. It provides an overview o
     - [Types of Competition](#types-of-competition)
 - [Competition End to End Process](#competition-end-to-end-process)
     - [Planning a Competition](#planning-a-competition)
-    - [Making Data Available Securely](#making-data-available-securely)
+    - [How submissions are processed](#how-submissions-are-processed)
+    - [Making Data Available](#making-data-available)
+    - [Creating an Ingestion Program](#creating-an-ingestion-program)
     - [Creating a Scoring Program](#creating-a-scoring-program)
+    - [Creating a Starting Kit](#creating-a-starting-kit)
     - [Creating a Competition Bundle](#creating-a-competition-bundle)
     - [Running a Competition](#running-a-competition)
 
@@ -45,6 +48,14 @@ The very first step in creating a competition is planning. For help, see the [Ch
 The diagram below illustrates how submissions made by participants are processed. They are received by and ingestion program, which decides whether to treat them as "result" submission of "code" submission. Result submissions are directly forwarded to the scoring program whereas code submissions are executed on the platform to produce results. The scoring program compares the results with the solution (known only to the organizers).
  
 [[images/process.png]]
+
+### Making Data Available
+There are several kinds of data an organizer can provide in each phase:
+- **Public data**: Data available for download from the competition page. Typically this can be `sample data` in a code submission competition or `labeled training data and unlabeled test data` in a result submission competition.
+- **Input data**: Data used as input to the participants' code, in a code submission competition.
+- **Reference data**: The "solution" of the problem, visible only to the scoring program.
+The data format can freely be chosen by the organizers.
+
 
 ### Creating an Ingestion Program
 The ingestion program receives the submission of participants. You do not necessarily need to write one. Codalab provides a default ingestion program with the following behavior, depending on the type of submission made by the participant:
