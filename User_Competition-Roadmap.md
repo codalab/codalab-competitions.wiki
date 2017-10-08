@@ -27,13 +27,13 @@ This listing gives a general idea of the files which make up a competition, alth
 ### Types of Competition
 CodaLab competitions can be set up in several different ways. We provide several templates, which differ in the type of data and complexity of organization:
 
-- Hello World: The simplest template. Competitors submit an answer which is compared with the known correct answer.
+- **Hello World**: The simplest template. Competitors submit an answer which is compared with the known correct answer.
 
-- Iris: A two-phase competition similar to what the [ChaLab wizard](https://chalab.lri.fr/) can produce.
+- **Iris**: A two-phase competition similar to what the [ChaLab wizard](https://chalab.lri.fr/) can produce.
 
-- AutoML: Similar to Iris, but with multiple datasets.
+- **AutoML**: Similar to Iris, but with multiple datasets.
 
-- Test: A template that goes over all the features so you wan see examples of each of them. This is also useful to developers who want to test all previous features after enabling new ones, to make sure nothing is broken.
+- **Test**: A template that goes over all the features so you wan see examples of each of them. This is also useful to developers who want to test all previous features after enabling new ones, to make sure nothing is broken.
 
 ## Competition End to End Process
 In this section we'll walk through the major segments of the competition creation process.
