@@ -2,7 +2,7 @@ There are two sorts of teams in Codalab: Profile teams (global to all competitio
 
 ## Contents
 - [Profile Teams](#profile-teams)
-- [Competition Teams](#competition-teams)
+- [Competition Teams](#competition-teams) (for v1.5 only)
 
 ***
 
