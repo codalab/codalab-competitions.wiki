@@ -41,4 +41,4 @@ You can keep up with the progress of competitions you are participating in by cl
 
 Public submissions are made available for download by other participants by clicking on the **Public Submissions** tab. This encourages cooperation among participants.
 
-[[images/public_submissions.png]]
+[[images/public_leaderboard.png]]
