@@ -25,12 +25,13 @@ The public instance of Codalab may be used to organize research or education com
 * [Codalab competition roadmap](User_Competition-Roadmap). For advanced users desiring more flexibility, Codalab competition bundles allow arbitrary number of phases and metrics, use of customized ingestion and scoring programs, and more... 
 * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
     * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
+* [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
 * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
     * [Tracking Competition History](User_Tracking-Competition-History)
 * [Running a Competition](User_Running-a-Competition)
 * [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
 * Forum
-* Teams
+* [Enabling Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
 * Coopetitions
 * [Sample Competitions](https://github.com/codalab/competition-examples)
 * Enable single competition view
