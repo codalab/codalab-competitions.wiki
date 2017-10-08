@@ -13,7 +13,7 @@ Make a submission to a CodaLab competition involves uploading a bundle (.zip arc
 
 **To make a submission**
 
-1. [Sign in to CodaLab](https://competitions.codalab.org/accounts/login/). If you do not have an account you will need to [create one](https://competitions.codalab.org/accounts/signup/).
+1. [Sign in to CodaLab](https://competitions.codalab.org). If you do not have an account you will need to create one.
 1. Visit the [CodaLab Competitions Page](https://competitions.codalab.org/competitions).
 1. Select the competition you want to work with.
 1. Click the **Participate** tab. Here, you can access the data that has been provided by the competition organizer.
