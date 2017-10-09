@@ -1,9 +1,9 @@
 ## Hello World competition
 
 This is a very simple example of competition with result submission. 
-[View the competition](https://competitions.codalab.org/competitions/17494)
-[Download the competition bundle](https://github.com/madclam/codalab_examples/blob/master/yellow_world_competition_bundle.zip)
-[Download the sample submission](https://github.com/madclam/codalab_examples/blob/master/yellow_world/yellow_world_sample_submission.zip)
+* [View the competition](https://competitions.codalab.org/competitions/17494)
+* [Download the competition bundle](https://github.com/madclam/codalab_examples/blob/master/yellow_world_competition_bundle.zip)
+* [Download the sample submission](https://github.com/madclam/codalab_examples/blob/master/yellow_world/yellow_world_sample_submission.zip)
 
 The [competition bundle](https://github.com/madclam/codalab_examples/tree/master/yellow_world/yellow_world_competition_bundle) contains the following files:
 ```
@@ -17,8 +17,9 @@ overview.html
 terms_and_conditions.html
 ```
 
-The YAML file is the configuration file. It consist in a number of `attribute: value` pairs. For a full list of attributes, see the [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
+The [YAML file is the configuration file](https://github.com/madclam/codalab_examples/blob/master/yellow_world/yellow_world_competition_bundle/competition.yaml). It consist in a number of `attribute: value` pairs. For a full list of attributes, see the [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
 
+* First section: general settings and HTML pages
 ```
 title: Example Hello World Competition
 description: An example competition where submissions should output "Hello World!"
@@ -29,6 +30,9 @@ html:
     evaluation: evaluation.html
     terms: terms_and_conditions.html
     data: data.html
+```
+* Section section: phases (only 1 phase in this example)
+```
 phases:
     1:
         phasenumber: 1
@@ -37,6 +41,9 @@ phases:
         max_submissions: 100
         scoring_program: scoring_program.zip
         reference_data: reference_data.zip
+```
+* Third section: leaderboard configuration
+```
 leaderboard:
     leaderboards:
         RESULTS: &RESULTS
@@ -49,5 +56,9 @@ leaderboard:
             rank: 1
             numeric_format: 1
 ```
-
+In this case, the scoring program writes a file `scores.txt` containing:
+```
+correct:1
+```
+for the sample submission.
 
