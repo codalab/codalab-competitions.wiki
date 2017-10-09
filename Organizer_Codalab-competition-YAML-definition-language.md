@@ -1,17 +1,16 @@
 This page describes all the attributes in the Codalab YAML definition language. This is used to create configuration files in Codalab competition bundles.
 
 # Section 1: Competition properties:
-```
-**title:** < String between double quotes> 
-**description:** < String between double quotes>  
-**image:** <File name, .jpg or .png; competition logo> **Why is it called logo in the editor?**
-**has_registration:** <True/False. If true, organizer must approve participants>
-**force_submission_to_leaderboard:** <True/False.  If false, participants must submit manually>
-**disallow_leaderboard_modifying:** <True/False.  If true, submissions cannot be changed>
-**enable_detailed_results:** <True/False. True if html file written>
-**end_date:** <YYYY-MM-DD. No end date if left blank>
-**admin_names:** < Comma separated list of Codalab IDs of co-organizers> **Why is it called admins in the editor?**
-**html:** 
+* **title:** < String between double quotes> 
+* **description:** < String between double quotes>  
+* **image:** <File name, .jpg or .png; competition logo> **Why is it called logo in the editor?**
+* **has_registration:** <True/False. If true, organizer must approve participants>
+* **force_submission_to_leaderboard:** <True/False.  If false, participants must submit manually>
+* **disallow_leaderboard_modifying:** <True/False.  If true, submissions cannot be changed>
+* **enable_detailed_results:** <True/False. True if html file written>
+* **end_date:** <YYYY-MM-DD. No end date if left blank>
+* **admin_names:** < Comma separated list of Codalab IDs of co-organizers> **Why is it called admins in the editor?**
+* **html:** 
     overview: overview.html             # Detailed competition description.
     evaluation: evaluation.html         # Instructions and evaluation metrics.
     terms: terms_and_conditions.html    # Rules and prizes.
@@ -19,7 +18,7 @@ This page describes all the attributes in the Codalab YAML definition language. 
     p1: additionalPage1.html
     p2: additionalPage2.html
     p3: additionalPage3.html
-```
+
 Some properties of competitions cannot be specified in the YAML file. However, they are available from the editor:
 ```
 **Queue:** Queue selected to send execution jobs. New in v1.5.
