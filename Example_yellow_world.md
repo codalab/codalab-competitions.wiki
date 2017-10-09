@@ -31,7 +31,7 @@ html:
     terms: terms_and_conditions.html
     data: data.html
 ```
-1. **Section section**: phases (only 1 phase in this example)
+2. **Section section**: phases (only 1 phase in this example)
 ```
 phases:
     1:
@@ -42,7 +42,7 @@ phases:
         scoring_program: scoring_program.zip
         reference_data: reference_data.zip
 ```
-1. **Third section**: leaderboard configuration
+3. **Third section**: leaderboard configuration
 ```
 leaderboard:
     leaderboards:
