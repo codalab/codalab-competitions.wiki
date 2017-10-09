@@ -83,15 +83,15 @@ Alias indicators:
             label: Set 2
             numeric_format: 4
             rank: 3
-        ave_score:               # Ranking by average rank
+        ave_score:                # Ranking by average rank
             leaderboard: *RESULTS
             label: < Rank >      
             numeric_format: 4
             rank: 1
-            computed:            # This column will show the average rank of all score columns.
+            computed:             # This column will show the average rank of all score columns.
                 operation: Avg
                 fields: set1_score, set2_score
-        ExecutionTime:          # This column will show the execution time.
+        ExecutionTime:            # This column will show the execution time.
             leaderboard: *RESULTS
             label: ExecutionTime 
             numeric_format: 2
@@ -102,5 +102,6 @@ When a scoring program runs, it must return a file `scores.txt`. For the example
 ```
 set1_score: 0.1234
 set2_score: -2.4321
-Duration: 0.5
+ExecutionTime: 0.5
 ```
+The scoring program may optionally also return a file scores.html containing detailed results (in free format), which will be linked from the leaderboard in the column "Detailed Results".
