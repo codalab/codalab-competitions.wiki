@@ -19,7 +19,7 @@ terms_and_conditions.html
 
 The [YAML file is the configuration file](https://github.com/madclam/codalab_examples/blob/master/yellow_world/yellow_world_competition_bundle/competition.yaml). It consist in a number of `attribute: value` pairs. For a full list of attributes, see the [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
 
-* First section: general settings and HTML pages
+1. **First section**: general settings and HTML pages
 ```
 title: Example Hello World Competition
 description: An example competition where submissions should output "Hello World!"
@@ -31,7 +31,7 @@ html:
     terms: terms_and_conditions.html
     data: data.html
 ```
-* Section section: phases (only 1 phase in this example)
+1. **Section section**: phases (only 1 phase in this example)
 ```
 phases:
     1:
@@ -42,7 +42,7 @@ phases:
         scoring_program: scoring_program.zip
         reference_data: reference_data.zip
 ```
-* Third section: leaderboard configuration
+1. **Third section**: leaderboard configuration
 ```
 leaderboard:
     leaderboards:
