@@ -1,6 +1,7 @@
 This page describes all the attributes in the Codalab YAML definition language. This is used to create configuration files in Codalab competition bundles.
 
 # Section 1: Competition properties:
+```
 **title:** < String between double quotes> 
 **description:** < String between double quotes>  
 **image:** <File name, .jpg or .png; competition logo> **Why is it called logo in the editor?**
@@ -18,8 +19,9 @@ This page describes all the attributes in the Codalab YAML definition language. 
     p1: additionalPage1.html
     p2: additionalPage2.html
     p3: additionalPage3.html
-
-Some properties of competitions cannot be specified in the YAML file. However, they are available from the leaderboard:
+```
+Some properties of competitions cannot be specified in the YAML file. However, they are available from the editor:
+```
 **Queue:** Queue selected to send execution jobs. New in v1.5.
 **Publicly Available:** Checked if the competition is published.
 **Enable medical image viewer:** No longer in use in v1.5. Only for medical competitions.
@@ -32,8 +34,10 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 **Anonymous leaderboard:** If checked, participants' names will not appear in the leaderboard.
 **Enable Competition level teams:** If checked, per competition team registration will be required for participation. New in v1.5.
 **Organizers need to approve the new team:** If checked, the organizers will need to approve the teams. New in v1.5.
+```
 
 # Section 2: Phase properties
+```
 **phasenumber:** <Phase number>
 **label:** <String. Label used to identify the phase.>
 **description:** <String. Short phase description>
@@ -48,9 +52,10 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 **public_data:** <Zip file. Data downloadable by participants (in Files page)>. New in v1.5.
 **starting_kit:** <Zip file. Sample code downloadable by participants (in Files page)>. New in v1.5.
 **auto_migration:** <True /False. First submission = last one of previous phase.>
+```
 
-Some phase properties cannot be specified in the YAML file. However, they are available from the leaderboard:
-
+Some phase properties cannot be specified in the YAML file. However, they are available from the editor:
+```
 **Leaderboard Mode:** <Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers ("private leaderboard").
 **Phase never ends:** If checked, the phase does not end at the beginning of the next one. 
 **If submission beats old score, put submission on leaderboard:** Show best score instead of last score.
@@ -59,6 +64,7 @@ Some phase properties cannot be specified in the YAML file. However, they are av
 **Disable custom docker image:** Code of participants always run in the default docker.
 **Ingestion program organizer dataset:** Ingestion program.
 **Ingestion program docker image:** We need to clarify that.
+```
       
 # Section 3: Leaderboard properties
 This section allows you to configure the leaderboard.
