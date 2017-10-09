@@ -34,6 +34,7 @@ The public instance of Codalab may be used to organize research or education com
 * [Enabling Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
 * Coopetitions
 * [Sample Competitions](https://github.com/codalab/competition-examples)
+* [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
 * Enable single competition view
 
 ### 2.2) Organizers providing custom "compute workers" 
