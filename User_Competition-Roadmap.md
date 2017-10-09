@@ -30,7 +30,7 @@ This listing gives a general idea of the files which make up a competition, alth
 ### Types of Competition
 CodaLab competitions can be set up in several different ways. We provide several templates, which differ in the type of data and complexity of organization:
 
-- **Yellow World**: The simplest template. Competitors submit an answer which is compared with the known correct answer.
+- **[Yellow World](examples/yellow_world/readme.md)**: The simplest template. Competitors submit an answer which is compared with the known correct answer.
 
 - **Iris**: A two-phase competition similar to what the [ChaLab wizard](https://chalab.lri.fr/) can produce.
 
