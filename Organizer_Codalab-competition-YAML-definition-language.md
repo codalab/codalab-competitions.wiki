@@ -61,12 +61,13 @@ Some phase properties cannot be specified in the YAML file. However, they are av
 - **Ingestion program docker image:** We need to clarify that.
       
 # Section 3: Leaderboard properties
-This section allows you to configure the leaderboard. Don't panic:
+This section allows you to configure the leaderboard. Don't panic! For memory:
 ```
 Alias indicators:
     '&'  : Anchor property.
     '*'  : Alias indicator.
 ```
+This is a rather generic example of leaderboard configuration:
 
     leaderboards:                 # This indicates the beginning of the leaderboard description.
         Results: &RESULTS         # The leaderboard table anchor is &RESULTS.         
