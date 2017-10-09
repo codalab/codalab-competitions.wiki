@@ -15,8 +15,8 @@ This page describes all the attributes in the Codalab YAML definition language. 
     overview: overview.html             # Detailed competition description.
     evaluation: evaluation.html         # Instructions and evaluation metrics.
     terms: terms_and_conditions.html    # Rules and prizes.
-    data: data.html                     # Datasets from phases:datasets are appended here.
-    p1: additionalPage1.html
+    data: data.html                     # Dataset description.
+    p1: additionalPage1.html            # Additional pages (optional).
     p2: additionalPage2.html
     p3: additionalPage3.html
 ```
