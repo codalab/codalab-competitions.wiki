@@ -1,4 +1,4 @@
-This page describes all the attributes in the Codalab YAML definition language. This is used to create configuration files in Codalab competition bundles.
+This page describes all the attributes in the Codalab competition definition language, using [YAML](http://yaml.org/). This is used to create configuration files in Codalab competition bundles. If in doubt about YAML, consult the [reference card](http://www.yaml.org/refcard.html).
 
 # Section 1: Competition properties:
 * **title:** < String between double quotes> 
@@ -61,34 +61,46 @@ Some phase properties cannot be specified in the YAML file. However, they are av
 - **Ingestion program docker image:** We need to clarify that.
       
 # Section 3: Leaderboard properties
-This section allows you to configure the leaderboard.
+This section allows you to configure the leaderboard. Don't panic:
+```
+Alias indicators:
+    '&'  : Anchor property.
+    '*'  : Alias indicator.
+```
 
-    leaderboards:
-        Results: &RESULTS
-            label: RESULTS
+    leaderboards:                 # This indicates the beginning of the leaderboard description.
+        Results: &RESULTS         # The leaderboard table anchor is &RESULTS.         
+            label: RESULTS        # The table is called "RESULT".
             rank: 1
-    columns:
-        set1_score:
-            leaderboard: *RESULTS
-            label: Set 1
-            numeric_format: 4
-            rank: 2
+    columns:                      # Now comes the list of columns:
+        set1_score:               # This column will display the results of set1_score.
+            leaderboard: *RESULTS # It will show up in the table referred to as &RESULTS.
+            label: Set 1          # The column will be named "Set 1" in the leaderboard.
+            numeric_format: 4     # There will be 4 decimals displayed.
+            rank: 2               # This will be the second column
         set2_score:
             leaderboard: *RESULTS
             label: Set 2
             numeric_format: 4
             rank: 3
-        ave_score: # Ranking by average rank
+        ave_score:               # Ranking by average rank
             leaderboard: *RESULTS
-            label: < Rank >
+            label: < Rank >      
             numeric_format: 4
             rank: 1
-            computed:
+            computed:            # This column will show the average rank of all score columns.
                 operation: Avg
                 fields: set1_score, set2_score
-        ExecutionTime:
+        ExecutionTime:          # This column will show the execution time.
             leaderboard: *RESULTS
             label: ExecutionTime 
             numeric_format: 2
             rank: 4
 
+
+When a scoring program runs, it must return a file `scores.txt`. For the example above that file should contain something like:
+```
+set1_score: 0.1234
+set2_score: -2.4321
+Duration: 0.5
+```
