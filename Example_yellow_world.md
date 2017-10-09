@@ -16,7 +16,7 @@ overview.html
 terms_and_conditions.html
 ```
 
-The YAML file is the configuration file. It consist in a number of `attribute: value` pairs. For a full list of attributes, see
+The YAML file is the configuration file. It consist in a number of `attribute: value` pairs. For a full list of attributes, see the [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
 
 ```
 title: Example Hello World Competition
