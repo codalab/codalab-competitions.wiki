@@ -29,7 +29,7 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
   </tr>
 
   <tr>
-    <td width="200px"><img src="" alt="" style="max-width:100%;"></td>
+    <td width="200px"><img src="images/XavierBaro.jpeg" alt="Xavier Baro" style="max-width:100%;"></td>
     <td><p><a href="#">Xavier Baró Solé</a> <i>(waiting for bio!)</i></p></td>
   </tr>
   
