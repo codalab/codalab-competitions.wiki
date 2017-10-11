@@ -1,7 +1,5 @@
 ## Privacy Policy and Terms of Use -- [Version Francaise](https://github.com/codalab/codalab-competitions/wiki/Termes-et-conditions)
 
-This document is based on the policy of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en/legal-notice-credits) who is presently administering the public instance of Codalab competitions and inspired by the terms of use of the [Outercurve foundation](http://www.outercurve.org/).
-
 Codalab competitions ("us", "we", or "our") operates the public instance `https://competitions.codalab.org/` (the Codalab competition website); this document only applies to
 this site, not to other instances.
 
@@ -51,7 +49,7 @@ These Terms and Conditions of Use are effective until terminated by either party
 
 **Changes To This Privacy Policy and Terms of Use:** This Privacy Policy and Terms of Use is effective as of September 21, 2017 and will remain in effect
 except with respect to any changes in its provisions in the future, which will
-be in effect immediately after being posted on this page.  We reserve the right
+be in effect immediately after being posted on this page.  This document is based on the policy of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en/legal-notice-credits) who is presently administering the public instance of Codalab competitions and inspired by the terms of use of the [Outercurve foundation](http://www.outercurve.org/). We reserve the right
 to update or change our Privacy Policy and Terms of Use at any time and you should check this
 page periodically. Your continued use of the Codalab competition website after we post
 any modifications to the Privacy Policy and Terms of Use on this page will constitute your
