@@ -55,6 +55,9 @@ OR
 
 THEN
 * [Set up data storage](Storage)
+
+EXTRAS:
+* [Enable SSL](SSL)
 * [E-mail notification](E-mail-notifications)
 * [Configure for single competition (disable hosting other competitions)](hosting-your-own-instance)
 
