@@ -18,7 +18,7 @@ This page explains how to run an Ubuntu virtual machine on Amazon Web Services (
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS1.png)
 
-### Right-click on 'launch-wizard-XX', and select 'edit inbound rules'
+### Right-click on 'launch-wizard-XX', and select 'edit inbound rules':
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS2.png)
 
