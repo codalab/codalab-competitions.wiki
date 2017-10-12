@@ -4,10 +4,14 @@
 
 ### Run the following AMI: --TODO LINK--
 
+## Contents
+- [Opening ports 80 and 443 to allow access using browser](#Opening-ports-80-and-443-to-allow-access-using-browser)
+- [Editing .env file](#Editing-.env-file)
+
+***
 
 
-
-## You need to open ports 80 and 443 to allow access using browser:
+## Opening ports 80 and 443 to allow access using browser
 
 ### Select your machine, and click the security group 'launch-wizard-XX':
 
