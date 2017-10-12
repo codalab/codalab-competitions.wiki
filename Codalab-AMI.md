@@ -29,12 +29,17 @@
 
 Connect to the server, then:
 ```bash
-cd src...
-ls
+cd src
+cd codalab-competitions
+ls -la
 ```
-
 The .env file contains Codalab configuration.
-You need to edit dns.
+
+Click your instance and copy the address 'Public DNS (IPv4)'
+You need to edit the CODALAB_SITE_DOMAIN and put your DNS, e.g.:
+```bash
+CODALAB_SITE_DOMAIN=ec2-54-153-46-119.us-west-1.compute.amazonaws.com
+```
 
 Then run
 ```bash
