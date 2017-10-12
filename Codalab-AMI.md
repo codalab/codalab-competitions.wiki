@@ -40,12 +40,12 @@ Edit the .env file: go to the CODALAB_SITE_DOMAIN field and put your DNS, e.g.:
 ```bash
 CODALAB_SITE_DOMAIN=ec2-54-153-46-119.us-west-1.compute.amazonaws.com
 ```
-Save the file and exit. Then run
+Save the file and exit. Then run:
 
 ```bash
 docker-compose up -d
 ```
-Every time you edit .env file you must restart the services, i.e. run `docker-compose down` then `docker-compose up -d`
+Every time you edit .env file you must restart the services, i.e. run `docker-compose down` then `docker-compose up -d`.
 
 You should be now able to access the codalab website at your DNS, e.g.:
 http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com
