@@ -19,11 +19,12 @@ Clone the repo locally, or fork it and clone your own copy. You may choose your 
 [Codalab Git URL](git@github.com:codalab/codalab-competitions.git)
 
 *Note: CLI Syntax shown is for Linux/MacOS*
-
-    - `cd ~`
-    - `mkdir src`
-    - `cd src`
-    - `git clone git@github.com:codalab/codalab-competitions.git`
+```bash
+cd ~
+mkdir src
+cd src
+git clone https://github.com/codalab/codalab-competitions.git
+```
 
 You should end up with a file structure like so: `~/src/codalab-competitions/`
 With the root folder containing a `docker-compose.yaml` file.

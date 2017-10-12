@@ -29,8 +29,8 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
   </tr>
 
   <tr>
-    <td width="200px"><img src="" alt="" style="max-width:100%;"></td>
-    <td><p><a href="#">Xavier Baró Solé</a> <i>(waiting for bio!)</i></p></td>
+    <td width="200px"><img src="images/XavierBaro.jpeg" alt="Xavier Baro" style="max-width:100%;"></td>
+    <td><p><a href="#">Xavier Baró Solé</a> is a professor in the Computer Science Department at the Universitat Autònoma de Barcelona (UAB), a Teacher Assistant at the Universitat de Barcelona (UB), and an Associate Professor at the Faculty of Computer Science, Multimedia and Telecommunication in the Universitat Oberta de Catalunya (UOC). His research interests are related to machine learning, evolutionary computation, and statistical pattern recognition.</p></td>
   </tr>
   
   <tr>

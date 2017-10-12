@@ -30,11 +30,13 @@ The public instance of Codalab may be used to organize research or education com
     * [Tracking Competition History](User_Tracking-Competition-History)
 * [Running a Competition](User_Running-a-Competition)
 * [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
-* Forum
-* [Enabling Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
+* Enabling...
+   1. Forum
+   1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
 * Coopetitions
 * [Sample Competitions](https://github.com/codalab/competition-examples)
-* Enable single competition view
+* [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
+* Single competition view [coming soon with v1.5]
 
 ### 2.2) Organizers providing custom "compute workers" 
 These pages document new features not released yet (Codalab v1.5).
@@ -54,6 +56,9 @@ OR
 
 THEN
 * [Set up data storage](Storage)
+
+EXTRAS:
+* [Enable SSL](SSL)
 * [E-mail notification](E-mail-notifications)
 * [Configure for single competition (disable hosting other competitions)](hosting-your-own-instance)
 
