@@ -26,6 +26,7 @@
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS3.png)
 
 ## Editing env file
+
 Connect to the server, then:
 ```bash
 cd src...
