@@ -1,5 +1,5 @@
 
-### First get familiar with AWS (if you are not):
+### First get familiar with AWS (if you are not familiar):
 [Tutorial: starting and connecting to a machine on AWS](Test_AWS-Ubuntu-Virtual-Machine)
 
 ### Run the following AMI: --TODO LINK--
