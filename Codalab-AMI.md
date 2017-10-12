@@ -4,7 +4,7 @@
 
 ### Run the following AMI: --TODO LINK--
 
-## Contents
+### Contents
 - [Opening ports 80 and 443 to allow access using browser](#Opening-ports-80-and-443-to-allow-access-using-browser)
 - [Editing .env file](#Editing-.env-file)
 
@@ -25,7 +25,7 @@
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS3.png)
 
-# Editing .env file
+## Editing .env file
 Connect to the server, then:
 ```bash
 cd src...
