@@ -14,15 +14,15 @@ This page explains how to run an Ubuntu virtual machine on Amazon Web Services (
 
 ## Opening ports 80 and 443 to allow access using browser
 
-### Select your machine, and click the security group 'launch-wizard-XX':
+### Select your machine from your "Instances" menu in the EC2 dashboard, and click the security group 'launch-wizard-XX':
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS1.png)
 
-### Right-click on the rule, and select 'edit inbound rules'
+### Right-click on 'launch-wizard-XX', and select 'edit inbound rules'
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS2.png)
 
-### Click 'Add rule' and select HTTP, then add HTTPS rule, and save.
+### Click 'Add rule' and select HTTP. Then also add similarly an HTTPS rule. Save.
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS3.png)
 
