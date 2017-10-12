@@ -4,6 +4,9 @@
 
 ### Run the following AMI: --TODO LINK--
 
+
+
+
 ## You need to open ports 80 and 443 to allow access using browser:
 
 ### Select your machine, and click the security group 'launch-wizard-XX':
@@ -18,3 +21,18 @@
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS3.png)
 
+# Editing .env file
+Connect to the server, then:
+```bash
+cd src...
+ls
+```
+
+The .env file contains Codalab configuration.
+You need to edit dns.
+
+Then run
+```bash
+docker-compose up -d
+```
+each time you edit .env file to restart the services.
