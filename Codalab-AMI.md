@@ -40,9 +40,8 @@ You need to edit the .env file, go to the CODALAB_SITE_DOMAIN field and put your
 ```bash
 CODALAB_SITE_DOMAIN=ec2-54-153-46-119.us-west-1.compute.amazonaws.com
 ```
-Save the file and exit.
+Save the file and exit. Then run
 
-Then run
 ```bash
 docker-compose up -d
 ```
