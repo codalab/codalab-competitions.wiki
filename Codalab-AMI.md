@@ -7,7 +7,7 @@ You need to open ports 80 and 443 to allow access using browser.
 Select your machine, and click the security group:
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS1.png)
 Edit
-!(https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS2.png)
+![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS2.png)
 Save
-!(https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS3.png)
+![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS3.png)
 how to open port 80 and 443
