@@ -36,10 +36,11 @@ ls -la
 The .env file contains Codalab configuration.
 
 Click your instance and copy the address 'Public DNS (IPv4)'
-You need to edit the CODALAB_SITE_DOMAIN and put your DNS, e.g.:
+You need to edit the .env file, go to the CODALAB_SITE_DOMAIN field and put your DNS, e.g.:
 ```bash
 CODALAB_SITE_DOMAIN=ec2-54-153-46-119.us-west-1.compute.amazonaws.com
 ```
+Save the file and exit.
 
 Then run
 ```bash
