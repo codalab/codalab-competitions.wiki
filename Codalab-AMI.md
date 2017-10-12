@@ -2,7 +2,7 @@
 ### First get familiar with AWS (if you are not familiar):
 [Tutorial: starting and connecting to a machine on AWS](Test_AWS-Ubuntu-Virtual-Machine)
 
-### Run the following AMI: --TODO LINK--
+### Run the following AMI: --TODO LINK PUBLIC [later] OF -- lukasz-codalab-3
 
 ### Contents
 - [Opening ports 80 and 443 to allow access using browser](#Opening-ports-80-and-443-to-allow-access-using-browser)
