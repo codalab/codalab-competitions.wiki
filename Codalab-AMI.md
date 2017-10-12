@@ -46,3 +46,4 @@ Then run
 docker-compose up -d
 ```
 each time you edit .env file to restart the services.
+You should be now able to access the codalab website at your DNS.
