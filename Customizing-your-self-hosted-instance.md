@@ -1,8 +1,4 @@
-# Hosting your own instance
-
-*Note: this section will be flushed out in the future. We're still refining our server provisioning to be more streamlined, i.e. one click deployments to your own instance!*
-
-### Customizing your instance
+### Customizing your self-hosted instance
 
 Go to http://your-instance.com/customizer/
 
