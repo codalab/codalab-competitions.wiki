@@ -64,10 +64,14 @@ EXTRAS:
 
 ## 3) Developers
 Developers should first go through section 2.3.
-* [Codalab development](https://github.com/codalab/codalab-competitions/blob/master/docs/DEV.md)
-* [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
-* [Groups and Permissions](Dev_Groups-and-permissions-discussion)
-* [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
+* [Developer Guidelines](Dev_Developer-Guidelines) +
+* [Executing jobs](Dev_Executing-jobs-on-Windows-and-Linux)
+* [Codalab development](https://github.com/codalab/codalab-competitions/blob/master/docs/DEV.md) ?
+* [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio) ?
+* [Groups and Permissions](Dev_Groups-and-permissions-discussion) ?
+* [Database migration](Dev_Database-Migrations) ?
+* [Code checker](Dev_Code-checkers) ?
+* [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/): work in progress, will be ready for v2.
 
 ## 4) How you can contribute
 
