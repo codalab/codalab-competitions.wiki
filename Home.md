@@ -64,7 +64,7 @@ THEN
 EXTRAS:
 * [Enable SSL](SSL)
 * [E-mail notification](E-mail-notifications)
-* [Configure for single competition (disable hosting other competitions)](hosting-your-own-instance)
+* [Configure for single competition (disable hosting other competitions)](Customizing-your-self-hosted-instance)
 
 ## 3) Developers
 Developers should first go through section 2.3.
