@@ -33,6 +33,7 @@ The public instance of Codalab may be used to organize research or education com
 * Enabling...
    1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
+   1. [Automatic code forward](https://github.com/codalab/codalab-competitions/wiki/User_Enable-Auto-Submit-Phase-Migration): The last submission of one phase becomes the first one of the next phase.
 * Coopetitions
 * [Sample Competitions](https://github.com/codalab/competition-examples)
 * [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
