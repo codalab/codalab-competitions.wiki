@@ -21,7 +21,6 @@ If you don't already have a user (via Identity and Access Management -- IAM), yo
 
 ### Creating buckets
 
-1. You don't have to do this if you've already setup Azure Blob Storage!
 1. Sign into the AWS Management Console and open the Amazon S3 console [here](https://console.aws.amazon.com/console/)
 1. Type `S3` into the Services Search bar, and navigate to the S3 console
 1. Create 2 buckets, one named `"whatever-public"` and another `"whatever-private"`
