@@ -5,8 +5,8 @@ Codalab gives you the option of using AWS or Azure as your storage of choice. De
 The provided AMI is configured for AWS storage.
 
 Contents:
-- [AWS S3](#AWS-S3)
-- [Azure](#Azure-blob-storage)
+- [AWS S3](#aws-s3)
+- [Azure](#azure-blob-storage)
 
 ***
 
