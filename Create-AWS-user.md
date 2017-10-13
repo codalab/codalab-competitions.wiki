@@ -1,6 +1,5 @@
 # Create AWS user
 
-If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create that [here](https://aws.amazon.com/iam/) and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`.
 
 If you're new to IAM you'll need to complete the following steps:
 1. Add User
