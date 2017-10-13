@@ -2,4 +2,4 @@ To enable forums, go into the editor:
 [[images/edit_challenge.png]]
 
 The ckeck the box `Enable forum`:
-[[images/edit_forum.png]]
+[[images/enable_forum.png]]
