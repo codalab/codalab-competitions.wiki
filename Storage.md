@@ -8,7 +8,7 @@ The provided AMI is configured for AWS storage.
 
 Sign in or create an AWS account [here](https://aws.amazon.com/s3/) and then create a private and public bucket.
 
-For the purpose of the configuration we will use a **'whatever'** name for the buckets, and **'orange'** as a username. You may choose other names and replace these in the configuration files.
+For the purpose of the configuration we will use a **'competition'** name for the buckets, and **'orange'** as a username. You may choose other names and replace these in the configuration files.
 
 ### Creating **'orange'** internal AWS username:
 
