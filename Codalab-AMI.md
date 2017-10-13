@@ -54,4 +54,5 @@ http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
 # WARNING: Running a server via HTTP is unsafe. To run HTTPS, you need to enable SSL.
 
 ## Enabling SSL
-To enable SSL, [follow these instructions](SSL).
+1. Get a certificate (for free certificates, type `get free ssl certificate` in Google).
+1. To enable SSL, [follow these instructions](SSL).
