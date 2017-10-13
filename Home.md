@@ -57,9 +57,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 ### a) RUNNING CODALAB INSTANCE
 * [Use pre-configured AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 
-or
-
-* [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
+* (OR) [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
 
 ### b) [Set up data storage](Storage) 
 
