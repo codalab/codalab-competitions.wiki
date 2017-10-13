@@ -51,7 +51,7 @@ In both buckets set CORS as follows:
 
 ![image](https://cloud.githubusercontent.com/assets/2185159/23929367/d406ecaa-08e2-11e7-8ec2-d44a4014ee3b.png)
 
-### Setting Bucket Policies
+### Create AWS user
 
 If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create that [here](https://aws.amazon.com/iam/) and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`.
 
