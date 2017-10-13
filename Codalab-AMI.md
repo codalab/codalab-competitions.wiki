@@ -1,51 +1,58 @@
+This page explains how to run an Ubuntu virtual machine on Amazon Web Services (AWS) already fully pre-configured with Codalab on it. We created for you a virtual machine image (AMI), which can be publicly accessed. Once launched, your virtual machine runs a web server through which you can access your own instance of Codalab. We explain how you can configure it to open the necessary ports for HTTP and HTTPS (i.e. to use SSL for more secure access).
 
-### First get familiar with AWS (if you are not familiar):
+### 1. First get familiar with AWS (if you are not familiar):
 [Tutorial: starting and connecting to a machine on AWS](Test_AWS-Ubuntu-Virtual-Machine)
 
-### Run the following AMI: --TODO LINK PUBLIC [later] OF -- lukasz-codalab-3
+### 2. Run the following AMI: --TODO LINK PUBLIC [later] OF -- lukasz-codalab-3
 
-### Contents
-- [Opening ports 80 and 443 to allow access using browser](#Opening-ports-80-and-443-to-allow-access-using-browser)
-- [Editing .env file](#Editing-env-file)
+### 3. Configure your machine for web access
+- [Opening ports 80 (HTTP) and 443 (HTTPS) to access via a web browser](#opening-ports-80-and-443-to-allow-access-using-browser)
+- [Editing .env file](#editing-env-file)
+- [Enabling SSL](#enabling-ssl)
 
 ***
 
 
 ## Opening ports 80 and 443 to allow access using browser
 
-### Select your machine, and click the security group 'launch-wizard-XX':
+### Select your machine from your "Instances" menu in the EC2 dashboard, and click the security group 'launch-wizard-XX':
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS1.png)
 
-### Right-click on the rule, and select 'edit inbound rules'
+### Right-click on 'launch-wizard-XX', and select 'edit inbound rules':
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS2.png)
 
-### Click 'Add rule' and select HTTP, then add HTTPS rule, and save.
+### Click 'Add rule' and select HTTP. Then also add similarly an HTTPS rule. Save.
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_AWS3.png)
 
-## Editing env file
+## Editing .env file
 
 Connect to the server, then:
 ```bash
-cd src
-cd codalab-competitions
+cd src/codalab-competitions
 ls -la
 ```
-The .env file contains Codalab configuration.
+You should see a .env file, which contains the Codalab configuration. You will need to edit that file with your favorite editor (vim comes with Ubuntu. If you need emacs, use `sudo apt-get install emacs`).
 
-Click your instance and copy the address 'Public DNS (IPv4)'
-You need to edit the .env file, go to the CODALAB_SITE_DOMAIN field and put your DNS, e.g.:
+Select your machine from your "Instances" menu in the EC2 dashboard and copy the DNS address 'Public DNS (IPv4)'. 
+Edit the .env file: go to the CODALAB_SITE_DOMAIN field and put your DNS, e.g.:
 ```bash
 CODALAB_SITE_DOMAIN=ec2-54-153-46-119.us-west-1.compute.amazonaws.com
 ```
-Save the file and exit. Then run
+Save the file and exit. Then run:
 
 ```bash
 docker-compose up -d
 ```
-each time you edit .env file to restart the services.
+Every time you edit .env file you must restart the services, i.e. run `docker-compose down` then `docker-compose up -d`.
 
 You should be now able to access the codalab website at your DNS, e.g.:
-http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com
+http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
+
+# WARNING: Running a server via HTTP is unsafe. To run HTTPS, you need to enable SSL.
+
+## Enabling SSL
+1. Get a certificate (for free certificates, type `get free ssl certificate` in Google).
+1. To enable SSL, [follow these instructions](SSL).
