@@ -54,16 +54,16 @@ These pages document new features not released yet (Codalab v1.5)
 
 This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
 
-1. CREATE CODALAB INSTANCE
+### a) RUNNING CODALAB INSTANCE
 * [Use pre-configured AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 
-OR
+or
 
 * [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
 
-2. [Set up data storage](Storage) 
+### b) [Set up data storage](Storage) 
 
-3. EXTRAS:
+### c) EXTRAS:
 * [Enable SSL](SSL)
 * [E-mail notification](E-mail-notifications)
 * [Configure for single competition (disable hosting other competitions)](Customizing-your-self-hosted-instance)
