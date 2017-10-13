@@ -48,4 +48,6 @@ docker-compose up -d
 Every time you edit .env file you must restart the services, i.e. run `docker-compose down` then `docker-compose up -d`.
 
 You should be now able to access the codalab website at your DNS, e.g.:
-http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com
+http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
+
+To enable SSL, [follow these instructions](SSL).
