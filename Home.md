@@ -31,7 +31,7 @@ The public instance of Codalab may be used to organize research or education com
 * [Running a Competition](User_Running-a-Competition)
 * [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
 * Enabling...
-   1. Forum
+   1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
 * Coopetitions
 * [Sample Competitions](https://github.com/codalab/competition-examples)
