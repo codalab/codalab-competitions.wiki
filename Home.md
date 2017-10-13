@@ -28,7 +28,7 @@ The public instance of Codalab may be used to organize research or education com
    * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
    * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
    * [All Codalab competition attributes](Organizer_Codalab-competition-YAML-definition-language).
-* [Running a Competition](User_Running-a-Competition)
+* [Running a Competition](User_Running-a-Competition).
 * [Managing your datasets and programs](User_Dataset-Management): you can make "hot changes" to datasets and ingestion or scoring programs during the competition!
 * Enabling...
    1. [Forum](Organizer_Forum)
@@ -37,8 +37,9 @@ The public instance of Codalab may be used to organize research or education com
    1. [Detailed results page](User_DetailedResultsPage)
    1. [Coopetitions](User_Tracking-Competition-History)
 * [Contacting your participants](User_Notifications)
-* Single competition view [coming soon with v1.5]
-* [Codalab REST API](User_CompetitionAPI)
+* Customizing your website:
+   * Single competition view [coming soon with v1.5]
+   * [Codalab REST API](User_CompetitionAPI)
 
 
 ### 2.2) Organizers providing custom "compute workers" 
@@ -51,7 +52,7 @@ If your competition needs extra computational power, you can easily add to the b
 ### 2.3) Organizers who want to run their own instance
 These pages document new features not released yet (Codalab v1.5)
 
-This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Enable single competition view" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
+This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
 * [Use pre-configured AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 
 OR
