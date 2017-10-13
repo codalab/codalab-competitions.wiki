@@ -29,14 +29,18 @@ The public instance of Codalab may be used to organize research or education com
 * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
     * [Tracking Competition History](User_Tracking-Competition-History)
 * [Running a Competition](User_Running-a-Competition)
+* [Managing your datasets and programs](User_Dataset-Management): you can make "hot changes" to datasets and ingestion or scoring programs during the competition!
 * Enabling...
    1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
    1. [Automatic code forward](https://github.com/codalab/codalab-competitions/wiki/User_Enable-Auto-Submit-Phase-Migration): The last submission of one phase becomes the first one of the next phase.
-* Coopetitions
+   1. [Detailed results page](User_DetailedResultsPage)
+   1. [Coopetitions](User_Tracking-Competition-History)
+* [Contacting your participants](User_Notifications)
 * [Sample Competitions](https://github.com/codalab/competition-examples)
 * [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
 * Single competition view [coming soon with v1.5]
+* [Codalab REST API](User_CompetitionAPI)
 
 ### 2.2) Organizers providing custom "compute workers" 
 These pages document new features not released yet (Codalab v1.5).
