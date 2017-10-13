@@ -29,7 +29,7 @@ The public instance of Codalab may be used to organize research or education com
 * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
     * [Tracking Competition History](User_Tracking-Competition-History)
 * [Running a Competition](User_Running-a-Competition)
-* [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
+
 * Enabling...
    1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
@@ -67,6 +67,7 @@ EXTRAS:
 Developers should first go through section 2.3.
 * [Codalab development](https://github.com/codalab/codalab-competitions/blob/master/docs/DEV.md)
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
+* [Groups and Permissions](Dev_Groups-and-permissions-discussion)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
 
 ## 4) How you can contribute
