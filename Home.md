@@ -76,14 +76,14 @@ Developers should first go through section 2.3.
 ## 4) How you can contribute
 
 * Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
-- Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
+- Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](Dev_Issue-tracking).
 - Submit pull requests on GitHub to implement new features or fix bugs.  Follow the [Developer Guidelines](Dev_Developer-Guidelines).
 - Improve this documentations. 
 Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html) to add images.
 - Let others know about CodaLab!
 
 ## 5) How to contact us
-- The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open).
+- The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). See [instructions](Dev_Issue-tracking).
 - In case of emergency, [contact us](mailto:codalab@chalearn.org) directly.
 
 
