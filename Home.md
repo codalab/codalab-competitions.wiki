@@ -55,7 +55,7 @@ OR
 * [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
 
 THEN
-* [Set up data storage](Storage)
+* [Set up data storage](Storage) or [Dev Set up data storage](Dev_Set-up-data-storage) ??
 
 EXTRAS:
 * [Enable SSL](SSL)
@@ -65,7 +65,7 @@ EXTRAS:
 ## 3) Developers
 Developers should first go through section 2.3.
 * [Developer Guidelines](Dev_Developer-Guidelines) +
-* [Executing jobs](Dev_Executing-jobs-on-Windows-and-Linux)
+* [Executing jobs](Dev_Executing-jobs-on-Windows-and-Linux) +
 * [Codalab development](https://github.com/codalab/codalab-competitions/blob/master/docs/DEV.md) ?
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio) ?
 * [Groups and Permissions](Dev_Groups-and-permissions-discussion) ?
