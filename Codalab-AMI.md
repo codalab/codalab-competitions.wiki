@@ -8,6 +8,7 @@ This page explains how to run an Ubuntu virtual machine on Amazon Web Services (
 ### 3. Configure your machine for web access
 - [Opening ports 80 (HTTP) and 443 (HTTPS) to access via a web browser](#opening-ports-80-and-443-to-allow-access-using-browser)
 - [Editing .env file](#editing-env-file)
+- [Enabling SSL](#enabling-ssl)
 
 ***
 
@@ -49,5 +50,7 @@ Every time you edit .env file you must restart the services, i.e. run `docker-co
 
 You should be now able to access the codalab website at your DNS, e.g.:
 http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
+
+# WARNING: Running a server via HTTP is unsafe. To run HTTPS, you need to enable SSL.
 
 To enable SSL, [follow these instructions](SSL).
