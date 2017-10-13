@@ -23,11 +23,11 @@ The public instance of Codalab may be used to organize research or education com
 * [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
 * [ChaLab Wizard](https://chalab.lri.fr/). For standard users only needing 2-phase competitions with results or code submission, and a single "metric", [see instructions](https://github.com/codalab/chalab/wiki). 
 * [Codalab competition roadmap](User_Competition-Roadmap). For advanced users desiring more flexibility, Codalab competition bundles allow arbitrary number of phases and metrics, use of customized ingestion and scoring programs, and more... 
-* [Building a Competition Bundle](User_Building-a-Competition-Bundle)
-    * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
-* [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
-* [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
-    * [Tracking Competition History](User_Tracking-Competition-History)
+   * [Sample Competitions](https://github.com/codalab/competition-examples)
+   * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
+   * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
+   * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
+   * [All Codalab competition attributes](Organizer_Codalab-competition-YAML-definition-language).
 * [Running a Competition](User_Running-a-Competition)
 * [Managing your datasets and programs](User_Dataset-Management): you can make "hot changes" to datasets and ingestion or scoring programs during the competition!
 * Enabling...
@@ -37,10 +37,9 @@ The public instance of Codalab may be used to organize research or education com
    1. [Detailed results page](User_DetailedResultsPage)
    1. [Coopetitions](User_Tracking-Competition-History)
 * [Contacting your participants](User_Notifications)
-* [Sample Competitions](https://github.com/codalab/competition-examples)
-* [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
 * Single competition view [coming soon with v1.5]
 * [Codalab REST API](User_CompetitionAPI)
+
 
 ### 2.2) Organizers providing custom "compute workers" 
 These pages document new features not released yet (Codalab v1.5).
