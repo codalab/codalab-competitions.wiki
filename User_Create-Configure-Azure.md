@@ -1,3 +1,5 @@
+*Warning: These instructions may be out of date, please post an issue if you find a problem with them.*
+
 # Create an Azure Account
 Data for all CodaLab competitions and worksheets is stored on Microsoft Azure. Follow these steps to create a Microsoft Azure account. If you already have a Windows Azure account you can skip ahead to [Configure Azure Storage](#configure-azure-storage).
 
