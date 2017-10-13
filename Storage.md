@@ -4,7 +4,12 @@
 Codalab gives you the option of using AWS or Azure as your storage of choice. Depending on vendor you use, **you must comment out the one you are not using in the `.env` file.**
 The provided AMI is configured for AWS storage.
 
-## - AWS S3
+- [A](#AWS-3)
+- [AA](#Azure-blob-storage)
+
+***
+
+## AWS S3
 
 Sign in or create an AWS account [here](https://aws.amazon.com/s3/) and then create a private and public bucket.
 
@@ -152,7 +157,7 @@ END OF AWS STORAGE TUTORIAL. Your Codalab website should now run properly.
 ----
 ---
 
-## - Azure blob storage (Advanced)
+## Azure blob storage 
 
 Once you have set up your Azure account, log on to the [Azure Portal](https://portal.windowsazure.com/) and follow the steps in this section.
 
