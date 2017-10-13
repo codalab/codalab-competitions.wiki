@@ -2,7 +2,7 @@
 # Storage
 
 Codalab gives you the option of using AWS or Azure as your storage of choice. Depending on vendor you use, **you must comment out the one you are not using in the `.env` file.**
-The provided AMI is configured for AWS storage.
+The provided AMI is configured for AWS storage, hence use AWS S3 storage.
 
 Contents:
 - [AWS S3 (Tutorial)](#aws-s3)
