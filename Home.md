@@ -29,7 +29,6 @@ The public instance of Codalab may be used to organize research or education com
 * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
     * [Tracking Competition History](User_Tracking-Competition-History)
 * [Running a Competition](User_Running-a-Competition)
-
 * Enabling...
    1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
