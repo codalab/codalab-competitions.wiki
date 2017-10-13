@@ -179,6 +179,7 @@ The following policy will disallow people from downloading competitions and subm
 
 For more details on Bucket Policy syntax and structure, refer to [this guide](http://docs.aws.amazon.com/AmazonS3/latest/dev/s3-bucket-user-policy-specifying-principal-intro.html).
 
+END OF AWS STORAGE TUTORIAL. Your Codalab website should now run properly.
 
 ----
 ----
