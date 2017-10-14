@@ -153,7 +153,26 @@ The following policy will disallow people from downloading competitions and subm
 
 For more details on Bucket Policy syntax and structure, refer to [this guide](http://docs.aws.amazon.com/AmazonS3/latest/dev/s3-bucket-user-policy-specifying-principal-intro.html).
 
+Now you need to edit .env file. If you already set `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` and followed the instructions you do not need to do other changes. If you chose other names or region, you need to change 'us-west-1' code in two fields.
+
+```bash
+
+DEFAULT_FILE_STORAGE=storages.backends.s3boto.S3BotoStorage
+AWS_ACCESS_KEY_ID=??????????????????????
+AWS_SECRET_ACCESS_KEY=???????????????????????????????????
+AWS_STORAGE_BUCKET_NAME=competition-public
+AWS_STORAGE_PRIVATE_BUCKET_NAME=competition-private
+AWS_S3_CALLING_FORMAT=boto.s3.connection.OrdinaryCallingFormat
+AWS_S3_HOST=s3-us-west-1.amazonaws.com
+AWS_QUERYSTRING_AUTH=False
+S3DIRECT_REGION=us-west-1
+# ^^Set the S3DIRECT_REGION to the AWS region of your storage buckets
+```
+Run again the docker compose command.
 END OF AWS STORAGE TUTORIAL. Your Codalab website should now run properly.
+Try to register and create a competition.
+
+Once all works properly you shall change the default passwords in the .env file.
 
 ----
 ----
