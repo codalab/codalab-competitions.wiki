@@ -16,7 +16,7 @@ Sign in or create an AWS account [here](https://aws.amazon.com/s3/) and then cre
 
 For the purpose of the configuration we will use a **'competition'** name for the buckets, and **'orange'** as a username. You may choose other names and replace these in the configuration files.
 
-### Creating **'orange'** internal AWS username:
+### Creating **'orange'** internal AWS username (and getting all the keys/IDs):
 
 If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create it and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. You also need to note your AWS ACCOUNT ID, eg. 5555-5555-5555. Save your number without hyphens, and replace 555555555555 in the config files.
 
