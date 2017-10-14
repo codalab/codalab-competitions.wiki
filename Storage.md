@@ -20,9 +20,14 @@ For the purpose of the configuration we will use a **'competition'** name for th
 
 If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create it and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. You also need to note your AWS ACCOUNT ID, eg. 5555-5555-5555. Save your number without hyphens, and replace 555555555555 in the config files.
 
+Open the site below, get briefly familiar what IAM is, then click 'Get Started with AWS IAM' button. 
+You can also access it from AWS dashboard > Services > IAM.
+[Information on IAM](https://aws.amazon.com/iam/) 
+
+Now do the following tutorial to create user and get the keys:
 [Tutorial: How to create AWS user](Create-AWS-user)
 
-[More information on IAM (for interested) ](https://aws.amazon.com/iam/) 
+
 
 Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file now.
 
