@@ -70,10 +70,7 @@ In both buckets set CORS as follows (copy and paste):
 </CORSConfiguration>
 ```
 
-![image](https://cloud.githubusercontent.com/assets/2185159/23929355/b0d1ce94-08e2-11e7-90af-02ee57d0fcf0.png)
-
-![image](https://cloud.githubusercontent.com/assets/2185159/23929367/d406ecaa-08e2-11e7-8ec2-d44a4014ee3b.png)
-
+## Remember to click SAVE! Remember to do it for BOTH buckets!
 
 ### Edit Your Bucket Policy
 
@@ -110,8 +107,8 @@ The following policy will allow anyone to download this data, like competition l
             },
             "Action": "s3:*",
             "Resource": [
-                "arn:aws:s3:::competition-public>",
-                "arn:aws:s3:::competition-public>/*"
+                "arn:aws:s3:::competition-public",
+                "arn:aws:s3:::competition-public/*"
             ]
         }
     ]
