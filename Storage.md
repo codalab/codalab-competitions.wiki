@@ -14,7 +14,7 @@ Contents:
 
 Sign in or create an AWS account [here](https://aws.amazon.com/s3/) and then create a private and public bucket.
 
-For the purpose of the configuration we will use a **'competitionXXXX'** name for the buckets (where XXXX is some number so the name is unique on AWS, e.g. 22), and **'orange'** as a username. You need to choose a unique bucket name and replace these in the configuration files.
+For the purpose of the configuration we will use a **'competitionXXXX'** name for the buckets (where XXXX is some number so the name is unique on the whole AWS globally, e.g. 22), and **'orange'** as a username. You need to choose a unique bucket name and replace these in the configuration files.
 
 ### Creating **'orange'** internal AWS username (and getting all the keys/IDs):
 
