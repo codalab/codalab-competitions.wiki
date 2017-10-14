@@ -25,9 +25,7 @@ You can also access it from AWS dashboard > Services > IAM.
 [Information on IAM](https://aws.amazon.com/iam/) 
 
 Now do the following tutorial to create user and get the keys:
-[Tutorial: How to create AWS user](Create-AWS-user)
-
-
+[Tutorial: How to create AWS user](Create-AWS-user) 
 
 Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file now.
 
