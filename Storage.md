@@ -14,7 +14,7 @@ Contents:
 
 Sign in or create an AWS account [here](https://aws.amazon.com/s3/) and then create a private and public bucket.
 
-For the purpose of the configuration we will use a **'competition'** name for the buckets, and **'orange'** as a username. You may choose other names and replace these in the configuration files.
+For the purpose of the configuration we will use a **'competitionXXXX'** name for the buckets (where XXXX is some number so the name is unique on AWS, e.g. 22), and **'orange'** as a username. You need to choose a unique bucket name and replace these in the configuration files.
 
 ### Creating **'orange'** internal AWS username (and getting all the keys/IDs):
 
@@ -37,13 +37,16 @@ Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file
 
 1. Sign into the AWS Management Console and open the Amazon S3 console [here](https://console.aws.amazon.com/console/)
 1. Type `S3` into the Services Search bar, and navigate to the S3 console
-1. Create 2 buckets, one named `"competition-public"` and another `"competition-private"`
+1. Create 2 buckets, one named `"competitionXXXX-public"` and another `"competitionXXXX-private"`
 1. Click **Create Bucket**
-1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competition-public`
+
+![](https://github.com/codalab/codalab-competitions/wiki/images/storage_BUCK1.png)
+
+1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competitionXXXX-public`
 1. In the **Region** box, choose 'US West (N. California)'. The CODE (important) of this region is: 'us-west-1'. For the codes of other regions see [AWS Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
 1. Click **Create**
 1. Create another bucket: Click **Create Bucket**
-1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `competition-private`
+1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `competitionXXXX-private`
 1. Put these bucket names in your `.env` under `AWS_STORAGE_BUCKET_NAME` and `AWS_STORAGE_PRIVATE_BUCKET_NAME`
 1. Make sure the `DEFAULT_FILE_STORAGE` `.env` option is set to `storages.backends.s3boto.S3BotoStorage`
 
@@ -51,7 +54,7 @@ Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file
 
 Click your bucket, click Permissions, click CORS configuration. 
 
-![properties-s3-bucket-perm](https://cloud.githubusercontent.com/assets/13974084/24004263/3808545a-0a3c-11e7-9377-906128e83382.jpg)
+![](https://github.com/codalab/codalab-competitions/wiki/images/storage_BUCK2.png)
 
 
 In both buckets set CORS as follows (copy and paste):
@@ -74,8 +77,8 @@ In both buckets set CORS as follows (copy and paste):
 
 ### Edit Your Bucket Policy
 
-### In the following policies, replace only the ID (555555555555) and competition-public / competition-private / orange names if you used different.
-<img width="446" alt="perms" src="https://cloud.githubusercontent.com/assets/13974084/24005414/58168be2-0a3f-11e7-90ef-61b43b98fa2f.png">
+### In the following policies, replace only the ID (555555555555) and competition-public / competition-private with your competitionXXXX name. Also replace 'orange' names if you used different.
+![](https://github.com/codalab/codalab-competitions/wiki/images/storage_BUCK3.png)
 
 **Public**
 
@@ -160,7 +163,7 @@ The following policy will disallow people from downloading competitions and subm
 
 For more details on Bucket Policy syntax and structure, refer to [this guide](http://docs.aws.amazon.com/AmazonS3/latest/dev/s3-bucket-user-policy-specifying-principal-intro.html).
 
-Now you need to edit .env file. If you already set `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` and followed the instructions you do not need to do other changes. 
+Now you need to edit .env file. If you followed the instructions, you already set `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. Now you only need to replace 'competition' with your competitionXXXX name.
 
 If you chose other names, replace the names accordingly. 
 
@@ -171,8 +174,8 @@ If you chose different region (not `US West (N. California)`), you need to chang
 DEFAULT_FILE_STORAGE=storages.backends.s3boto.S3BotoStorage
 AWS_ACCESS_KEY_ID=??????????????????????
 AWS_SECRET_ACCESS_KEY=???????????????????????????????????
-AWS_STORAGE_BUCKET_NAME=competition-public
-AWS_STORAGE_PRIVATE_BUCKET_NAME=competition-private
+AWS_STORAGE_BUCKET_NAME=competitionXXXX-public
+AWS_STORAGE_PRIVATE_BUCKET_NAME=competitionXXXX-private
 AWS_S3_CALLING_FORMAT=boto.s3.connection.OrdinaryCallingFormat
 AWS_S3_HOST=s3-us-west-1.amazonaws.com
 AWS_QUERYSTRING_AUTH=False
