@@ -23,7 +23,7 @@ If you're new to IAM you'll need to complete the following steps:
 
 6. Copy down your AWS account ID by looking at the ***Finding your AWS account ID*** section from [this guide](http://docs.aws.amazon.com/general/latest/gr/acct-identifiers.html), which has been pasted below:
 
-# Get your AWS account ID
+# Get your AWS account ID (12 digits, e.g. 5555-5555-5555)
 
 **To view your AWS account ID when signed in as a root account user (default)**
 
