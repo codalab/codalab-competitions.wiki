@@ -32,6 +32,11 @@ This page explains how to run an Ubuntu virtual machine on Amazon Web Services (
 Connect to the server, then:
 ```bash
 cd src/codalab-competitions
+git pull
+```
+You should have now the newest version of Codalbab.
+
+```bash
 ls -la
 ```
 You should see a .env file, which contains the Codalab configuration. You will need to edit that file with your favorite editor (vim comes with Ubuntu. If you need emacs, use `sudo apt-get install emacs`).
