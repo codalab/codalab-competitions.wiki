@@ -1,4 +1,4 @@
-Codalab relies on Microsoft Azure services to store data, run compute workers and queue tasks.
+
 
 In order to test uploading and running bundles in CodaLab, you will need to have a [Windows Azure storage account](http://www.windowsazure.com/en-us/pricing/details/storage/ "Windows Azure storage account") and [Azure Service Bus](https://azure.microsoft.com/en-us/services/service-bus/). Once you have set up your Azure account, log on to the [Azure Portal](https://portal.windowsazure.com/) and follow the steps in this section.
 

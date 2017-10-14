@@ -2,35 +2,59 @@
 # Storage
 
 Codalab gives you the option of using AWS or Azure as your storage of choice. Depending on vendor you use, **you must comment out the one you are not using in the `.env` file.**
+The provided AMI is configured for AWS storage, hence use AWS S3 storage.
 
-## - AWS S3
+Contents:
+- [AWS S3 (Tutorial)](#aws-s3)
+- [Azure (Advanced)](#azure-blob-storage)
+
+***
+
+## AWS S3
 
 Sign in or create an AWS account [here](https://aws.amazon.com/s3/) and then create a private and public bucket.
+
+For the purpose of the configuration we will use a **'competition'** name for the buckets, and **'orange'** as a username. You may choose other names and replace these in the configuration files.
+
+### Creating **'orange'** internal AWS username (and getting all the keys/IDs):
+
+If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create it and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. You also need to note your AWS ACCOUNT ID, eg. 5555-5555-5555. Save your number without hyphens, and replace 555555555555 in the config files.
+
+Open the site below, get briefly familiar what IAM is, then click 'Get Started with AWS IAM' button. 
+You can also access it from AWS dashboard > Services > IAM.
+
+[Information on IAM](https://aws.amazon.com/iam/) 
+
+Now do the following tutorial to create user and get the keys:
+
+[Tutorial: How to create AWS user](Create-AWS-user) 
+
+Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file now.
+
 
 
 ### Creating buckets
 
-1. You don't have to do this if you've already setup Azure Blob Storage!
 1. Sign into the AWS Management Console and open the Amazon S3 console [here](https://console.aws.amazon.com/console/)
 1. Type `S3` into the Services Search bar, and navigate to the S3 console
-1. Create 2 buckets, one named `"whatever-public"` and another `"whatever-private"`
+1. Create 2 buckets, one named `"competition-public"` and another `"competition-private"`
 1. Click **Create Bucket**
-1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `whatever-public`
-1. In the **Region** box, select US West 2.
+1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competition-public`
+1. In the **Region** box, choose 'US West (N. California)'. The CODE (important) of this region is: 'us-west-1'. For the codes of other regions see [AWS Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
 1. Click **Create**
 1. Create another bucket: Click **Create Bucket**
-1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `whatever-private`
+1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `competition-private`
 1. Put these bucket names in your `.env` under `AWS_STORAGE_BUCKET_NAME` and `AWS_STORAGE_PRIVATE_BUCKET_NAME`
 1. Make sure the `DEFAULT_FILE_STORAGE` `.env` option is set to `storages.backends.s3boto.S3BotoStorage`
 
 ### Setting CORS
 
-Make sure you have your bucket highlighted, click properties button, then click permissions tab. Now edit CORS.
+Click your bucket, click Permissions, click CORS configuration. 
 
 ![properties-s3-bucket-perm](https://cloud.githubusercontent.com/assets/13974084/24004263/3808545a-0a3c-11e7-9377-906128e83382.jpg)
 
 
-In both buckets set CORS as follows:
+In both buckets set CORS as follows (copy and paste):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -46,63 +70,21 @@ In both buckets set CORS as follows:
 </CORSConfiguration>
 ```
 
-![image](https://cloud.githubusercontent.com/assets/2185159/23929355/b0d1ce94-08e2-11e7-90af-02ee57d0fcf0.png)
-
-![image](https://cloud.githubusercontent.com/assets/2185159/23929367/d406ecaa-08e2-11e7-8ec2-d44a4014ee3b.png)
-
-### Setting Bucket Policies
-
-If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create that [here](https://aws.amazon.com/iam/) and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`.
-
-If you're new to IAM you'll need to complete the following steps:
-1. Add User
-![add user](https://cloud.githubusercontent.com/assets/13974084/24004744/809aaadc-0a3d-11e7-9c2a-df0a0d9c3813.png)
-
-2. Set user to have programmatic access
-![programmatic access](https://cloud.githubusercontent.com/assets/13974084/24004748/866b4a3e-0a3d-11e7-8419-abb9841b5e8a.png)
-
-3. Your permissions don't need to be set. Continue to the next step.
-![scary permissions box](https://cloud.githubusercontent.com/assets/13974084/24004793/aa1fbc58-0a3d-11e7-80ca-5f8ba9d9f668.png)
-
-4. Copy your special `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` for this user.
-![access key and id](https://cloud.githubusercontent.com/assets/13974084/24004836/c6776f5e-0a3d-11e7-88bc-c49f25345907.png)
-
-5. Copy your username, you'll need it for setting up Policies on your `public` and `private` buckets. ![username](https://cloud.githubusercontent.com/assets/13974084/24005099/749f0524-0a3e-11e7-8724-a7776298321b.png)
-
-6. Copy down your AWS account ID by looking at the ***Finding your AWS account ID*** section from [this guide](http://docs.aws.amazon.com/general/latest/gr/acct-identifiers.html), which has been pasted below:
-
-#### Get your AWS account ID
-
-***To view your AWS account ID when signed in as a root account user***
-
-Use your AWS account email address and password to sign in to the AWS Management Console.
-
-If you previously signed in to the console with IAM user credentials, your browser might open your IAM user sign-in page. You can't use the IAM user sign-in page to sign in with your AWS account credentials. Instead, choose Sign-in using root account credentials to go to the AWS account sign-in page.
-
-In the top right of the console, choose your account name or number. Then choose My Security Credentials.
-
-If necessary, in the dialog box, choose Continue to Security Credentials. You can choose the box next to Don’t show me this message again to stop the dialog box from appearing in the future.
-
-Expand the Account Identifiers section to view your AWS account ID.
-
-***To view your AWS account ID when signed in as a federated user***
-
-Sign in to the AWS Management Console as a federated user.
-
-Select Support in the upper right corner of the console and choose Support Center.If necessary, in the dialog box, choose Continue to Security Credentials. You can choose the box next to Don’t show me this message again to stop the dialog box from appearing in the future.
-
-Your AWS account ID appears in the upper right. The account ID for an AWS account is the same for the root account and its IAM users. For more information, see Your AWS Account ID and Its Alias.
+## Remember to click SAVE! Remember to do it for BOTH buckets!
 
 ### Edit Your Bucket Policy
+
+### In the following policies, replace only the ID (555555555555) and competition-public / competition-private / orange names if you used different.
+<img width="446" alt="perms" src="https://cloud.githubusercontent.com/assets/13974084/24005414/58168be2-0a3f-11e7-90ef-61b43b98fa2f.png">
 
 **Public**
 
 
-<img width="446" alt="perms" src="https://cloud.githubusercontent.com/assets/13974084/24005414/58168be2-0a3f-11e7-90ef-61b43b98fa2f.png">
+
 
 The following policy will allow anyone to download this data, like competition logos.
 
-### Replace only the text enclosed in pointed brackets, such as &lt;your-username-here&gt;
+
 
 ```json
 {
@@ -115,18 +97,18 @@ The following policy will allow anyone to download this data, like competition l
                 "AWS": "*"
             },
             "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::<your-bucket-local>/*"
+            "Resource": "arn:aws:s3:::competition-public/*"
         },
         {
             "Sid": "",
             "Effect": "Allow",
             "Principal": {
-                "AWS": "arn:aws:iam::<account-number-without-hyphens>:user/<your-username-here>"
+                "AWS": "arn:aws:iam::555555555555:user/orange"
             },
             "Action": "s3:*",
             "Resource": [
-                "arn:aws:s3:::<your-bucket-local>",
-                "arn:aws:s3:::<your-bucket-local>/*"
+                "arn:aws:s3:::competition-public",
+                "arn:aws:s3:::competition-public/*"
             ]
         }
     ]
@@ -136,7 +118,7 @@ The following policy will allow anyone to download this data, like competition l
 
 **Private**
 
-The following policy will disallow people from downloading competitions and submission data, but will retain your access (`root`) and a separate IAM policy (`user/<username-here>`):
+The following policy will disallow people from downloading competitions and submission data, but will retain your access (`root`) and a separate IAM policy (`user/orange`):
 
 ```json
 {
@@ -147,14 +129,14 @@ The following policy will disallow people from downloading competitions and subm
             "Effect": "Allow",
             "Principal": {
                 "AWS": [
-                    "arn:aws:iam::<account-number-without-hyphens>:user/<your-username-here>",
-                    "arn:aws:iam::<account-number-without-hyphens>:root"
+                    "arn:aws:iam::555555555555:user/orange",
+                    "arn:aws:iam::555555555555:root"
                 ]
             },
             "Action": "s3:*",
             "Resource": [
-                "arn:aws:s3:::<your-bucket-private>",
-                "arn:aws:s3:::<your-bucket-private>/*"
+                "arn:aws:s3:::competition-private",
+                "arn:aws:s3:::competition-private/*"
             ]
         },
         {
@@ -162,14 +144,14 @@ The following policy will disallow people from downloading competitions and subm
             "Effect": "Deny",
             "NotPrincipal": {
                 "AWS": [
-                    "arn:aws:iam::<account-number-without-hyphens>:user/<your-username-here>",
-                    "arn:aws:iam::<account-number-without-hyphens>:root"
+                    "arn:aws:iam::555555555555:user/orange",
+                    "arn:aws:iam::555555555555:root"
                 ]
             },
             "Action": "s3:*",
             "Resource": [
-                "arn:aws:s3:::<your-bucket-private>",
-                "arn:aws:s3:::<your-bucket-private>/*"
+                "arn:aws:s3:::competition-private",
+                "arn:aws:s3:::competition-private/*"
             ]
         }
     ]
@@ -178,9 +160,49 @@ The following policy will disallow people from downloading competitions and subm
 
 For more details on Bucket Policy syntax and structure, refer to [this guide](http://docs.aws.amazon.com/AmazonS3/latest/dev/s3-bucket-user-policy-specifying-principal-intro.html).
 
-## - Azure blob storage
+Now you need to edit .env file. If you already set `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` and followed the instructions you do not need to do other changes. 
 
-In order to test uploading and running bundles in CodaLab, you will need to have a [Windows Azure storage account](http://www.windowsazure.com/en-us/pricing/details/storage/ "Windows Azure storage account") and [Azure Service Bus](https://azure.microsoft.com/en-us/services/service-bus/). Once you have set up your Azure account, log on to the [Azure Portal](https://portal.windowsazure.com/) and follow the steps in this section.
+If you chose other names, replace the names accordingly. 
+
+If you chose different region (not `US West (N. California)`), you need to change 'us-west-1' substring in the values of two fields (see below).
+
+```bash
+
+DEFAULT_FILE_STORAGE=storages.backends.s3boto.S3BotoStorage
+AWS_ACCESS_KEY_ID=??????????????????????
+AWS_SECRET_ACCESS_KEY=???????????????????????????????????
+AWS_STORAGE_BUCKET_NAME=competition-public
+AWS_STORAGE_PRIVATE_BUCKET_NAME=competition-private
+AWS_S3_CALLING_FORMAT=boto.s3.connection.OrdinaryCallingFormat
+AWS_S3_HOST=s3-us-west-1.amazonaws.com
+AWS_QUERYSTRING_AUTH=False
+S3DIRECT_REGION=us-west-1
+# ^^Set the S3DIRECT_REGION to the AWS region of your storage buckets
+```
+Run again the docker compose command.
+
+END OF AWS STORAGE TUTORIAL. Your Codalab website should now run properly.
+
+Try to register and create a competition.
+
+If you could upload a competition bundle then storage works.
+If you got error 'cannot upload the file' there is a problem with storage configuration.
+What to check
+ - Ensure policies/CORS are as provided and were actually SAVED
+ - Check the names used in policies, check if you did not accidentally remove any character such as a colon. Go line by line and verify.
+ - Ensure the names are proper in .env file, and after saving the .env file you each time ran docker-compose command
+
+
+
+Once all works properly you shall change the default passwords in the .env file.
+
+----
+----
+---
+
+## Azure blob storage 
+
+Once you have set up your Azure account, log on to the [Azure Portal](https://portal.windowsazure.com/) and follow the steps in this section.
 
 ## Create storage containers.
 

@@ -23,19 +23,24 @@ The public instance of Codalab may be used to organize research or education com
 * [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
 * [ChaLab Wizard](https://chalab.lri.fr/). For standard users only needing 2-phase competitions with results or code submission, and a single "metric", [see instructions](https://github.com/codalab/chalab/wiki). 
 * [Codalab competition roadmap](User_Competition-Roadmap). For advanced users desiring more flexibility, Codalab competition bundles allow arbitrary number of phases and metrics, use of customized ingestion and scoring programs, and more... 
-* [Building a Competition Bundle](User_Building-a-Competition-Bundle)
-    * [Enabling Automatic Submission and Phase Migration](User_Enable-Auto-Submit-Phase-Migration)
-* [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
-* [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
-    * [Tracking Competition History](User_Tracking-Competition-History)
-* [Running a Competition](User_Running-a-Competition)
-* [Groups and Permissions Discussion](Dev_Groups-and-permissions-discussion)
-* Forum
-* [Enabling Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
-* Coopetitions
-* [Sample Competitions](https://github.com/codalab/competition-examples)
-* [Codalab competition YAML definition language](Organizer_Codalab-competition-YAML-definition-language).
-* Enable single competition view
+   * [Sample Competitions](https://github.com/codalab/competition-examples)
+   * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
+   * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
+   * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
+   * [All Codalab competition attributes](Organizer_Codalab-competition-YAML-definition-language).
+* [Running a Competition](User_Running-a-Competition).
+* [Managing your datasets and programs](User_Dataset-Management): you can make "hot changes" to datasets and ingestion or scoring programs during the competition!
+* Enabling...
+   1. [Forum](Organizer_Forum)
+   1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
+   1. [Automatic code forward](https://github.com/codalab/codalab-competitions/wiki/User_Enable-Auto-Submit-Phase-Migration): The last submission of one phase becomes the first one of the next phase.
+   1. [Detailed results page](User_DetailedResultsPage)
+   1. [Coopetitions](User_Tracking-Competition-History)
+* [Contacting your participants](User_Notifications)
+* Customizing your website:
+   * Single competition view [coming soon with v1.5]
+   * [Codalab REST API](User_CompetitionAPI)
+
 
 ### 2.2) Organizers providing custom "compute workers" 
 These pages document new features not released yet (Codalab v1.5).
@@ -47,37 +52,44 @@ If your competition needs extra computational power, you can easily add to the b
 ### 2.3) Organizers who want to run their own instance
 These pages document new features not released yet (Codalab v1.5)
 
-This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Enable single competition view" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
+This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
+
+### a) RUNNING CODALAB INSTANCE
 * [Use pre-configured AMI with Docker/Codalab @ AWS, Ubuntu](Codalab-AMI)
 
-OR
-* [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
+* (OR, if you do not want to use our AMI) [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
 
-THEN
-* [Set up data storage](Storage)
+### b) [Set up data storage](Storage) 
 
-EXTRAS:
+### c) EXTRAS:
 * [Enable SSL](SSL)
 * [E-mail notification](E-mail-notifications)
-* [Configure for single competition (disable hosting other competitions)](hosting-your-own-instance)
+* [Configure for single competition (disable hosting other competitions)](Customizing-your-self-hosted-instance)
 
 ## 3) Developers
 Developers should first go through section 2.3.
-* [Codalab development](https://github.com/codalab/codalab-competitions/blob/master/docs/DEV.md)
-* [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio)
-* [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/)
+* [Execution environment](Execution_Environment) +
+* [Developer Guidelines](Dev_Developer-Guidelines) +
+* [Executing jobs](Dev_Executing-jobs-on-Windows-and-Linux) +
+* [Codalab development](https://github.com/codalab/codalab-competitions/blob/master/docs/DEV.md) ?
+* [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio) ?
+* [Configure settings](Dev_Settings-and-Configuration)
+* [Groups and Permissions](Dev_Groups-and-permissions-discussion) ?
+* [Database migration](Dev_Database-Migrations) ?
+* [Code checker](Dev_Code-checkers) ?
+* [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/): work in progress, will be ready for v2.
 
 ## 4) How you can contribute
 
 * Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
-- Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](https://github.com/codalab/codalab/wiki/Dev_Issue-tracking).
+- Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](Dev_Issue-tracking).
 - Submit pull requests on GitHub to implement new features or fix bugs.  Follow the [Developer Guidelines](Dev_Developer-Guidelines).
 - Improve this documentations. 
 Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html) to add images.
 - Let others know about CodaLab!
 
 ## 5) How to contact us
-- The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open).
+- The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). See [instructions](Dev_Issue-tracking).
 - In case of emergency, [contact us](mailto:codalab@chalearn.org) directly.
 
 
