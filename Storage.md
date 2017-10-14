@@ -192,6 +192,7 @@ If you could upload a competition bundle then the storage works.
 If you got error 'cannot upload the file' there is a problem with storage configuration.
 What to check if not working?
  - Ensure policies/CORS are as provided and were actually SAVED. Check all four configurations.
+ - Ensure you replaced each occurrence of the ID/competition/orange name.
  - Ensure all the names are proper in the .env file, and after saving the .env file you each time ran docker-compose command
  - Check if no characters are missing, check if there is '=' after each field name, no space before or after it. 
  - Check the names used in policies, check if you did not accidentally remove any character such as a colon. Go line by line and verify.
