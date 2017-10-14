@@ -1,7 +1,9 @@
 # Create AWS user
 
-
 If you're new to IAM you'll need to complete the following steps:
+
+0. Click 'Users' in the IAM menu
+
 1. Add User
 ![add user](https://cloud.githubusercontent.com/assets/13974084/24004744/809aaadc-0a3d-11e7-9c2a-df0a0d9c3813.png)
 
@@ -18,7 +20,7 @@ If you're new to IAM you'll need to complete the following steps:
 
 6. Copy down your AWS account ID by looking at the ***Finding your AWS account ID*** section from [this guide](http://docs.aws.amazon.com/general/latest/gr/acct-identifiers.html), which has been pasted below:
 
-#### Get your AWS account ID
+# Get your AWS account ID
 
 **To view your AWS account ID when signed in as a root account user (default)**
 
