@@ -21,8 +21,14 @@ If you're new to IAM you'll need to complete the following steps:
 
 ![username](https://cloud.githubusercontent.com/assets/13974084/24005099/749f0524-0a3e-11e7-8724-a7776298321b.png)
 
-6. Copy down your AWS account ID by looking at the ***Finding your AWS account ID*** section from [this guide](http://docs.aws.amazon.com/general/latest/gr/acct-identifiers.html), which has been pasted below:
+6. Copy down your AWS account ID (12 digits) from the ARN number:
 
+E.g. for ARN = 
+`arn:aws:iam::555555555555:user/orange`
+the ID is: `555555555555`.
+
+
+<!--- 
 # Get your AWS account ID (12 digits, e.g. 5555-5555-5555)
 
 **To view your AWS account ID when signed in as a root account user (default)**
@@ -44,3 +50,5 @@ Sign in to the AWS Management Console as a federated user.
 Select Support in the upper right corner of the console and choose Support Center.If necessary, in the dialog box, choose Continue to Security Credentials. You can choose the box next to Don’t show me this message again to stop the dialog box from appearing in the future.
 
 Your AWS account ID appears in the upper right. The account ID for an AWS account is the same for the root account and its IAM users. For more information, see Your AWS Account ID and Its Alias.
+
+-->
