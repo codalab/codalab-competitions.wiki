@@ -22,9 +22,11 @@ If you don't already have a user (via Identity and Access Management -- IAM), yo
 
 Open the site below, get briefly familiar what IAM is, then click 'Get Started with AWS IAM' button. 
 You can also access it from AWS dashboard > Services > IAM.
+
 [Information on IAM](https://aws.amazon.com/iam/) 
 
 Now do the following tutorial to create user and get the keys:
+
 [Tutorial: How to create AWS user](Create-AWS-user) 
 
 Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file now.
