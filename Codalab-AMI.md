@@ -32,6 +32,7 @@ This page explains how to run an Ubuntu virtual machine on Amazon Web Services (
 Connect to the server, then:
 ```bash
 cd src/codalab-competitions
+git stash
 git pull
 ```
 You should have now the newest version of Codalbab.
