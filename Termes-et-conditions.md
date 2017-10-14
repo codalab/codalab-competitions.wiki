@@ -2,7 +2,7 @@
 
 Codalab Compétitions («nous», «nous» ou «notre») exploitent l'instance publique https://competitions.codalab.org/ (le site de Codalab Compétitions); Ce document s'applique uniquement à ce site, et non à d'autres instances.
 
-**Hébergement:** Le site de Codalab Compétitions est hébergé par Microsoft Azure et administré par CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.
+**Hébergement:** Le site de Codalab Compétitions est administré par [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en), hébergé par Microsoft Azure et administré par CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.
 
 **Confidentialité:** Les informations que Codalab Compétitions obtient à propos d'un Utilisateur sur son site web sont utilisées a des fins non commerciales ou politiques dans le [cadre defini par la CNIL](https://www.cnil.fr/fr/dispense/di-007-fichiers-de-communication-non-commerciale). Ces informations incluent le nom et l'adresse électronique de l'Utilisateur, que l'Utilisateur peut décider de fournir volontairement. Selon la loi n ° 78-17 "Informatique et Libertés / logiciels et libertés", vous avez le droit d'accéder à l'information ainsi que de rectifier et de supprimer les données qui vous concernent personnellement sur ce site. Pour exercer de droit, [contactez nous](mailto:codalab@chalearn.org).
 
