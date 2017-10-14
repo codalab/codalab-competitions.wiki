@@ -49,12 +49,12 @@ Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file
 
 ### Setting CORS
 
-Make sure you have your bucket highlighted, click properties button, then click permissions tab. Now edit CORS.
+Click your bucket, click Permissions, click CORS configuration. 
 
 ![properties-s3-bucket-perm](https://cloud.githubusercontent.com/assets/13974084/24004263/3808545a-0a3c-11e7-9377-906128e83382.jpg)
 
 
-In both buckets set CORS as follows:
+In both buckets set CORS as follows (copy and paste):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
