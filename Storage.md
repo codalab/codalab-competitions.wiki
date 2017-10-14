@@ -24,6 +24,8 @@ If you don't already have a user (via Identity and Access Management -- IAM), yo
 
 [More information on IAM (for interested) ](https://aws.amazon.com/iam/) 
 
+Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file now.
+
 
 
 ### Creating buckets
@@ -70,14 +72,17 @@ In both buckets set CORS as follows:
 
 ### Edit Your Bucket Policy
 
+### In the following policies, replace only the ID (555555555555) and competition-public / competition-private / orange names if you used different.
+<img width="446" alt="perms" src="https://cloud.githubusercontent.com/assets/13974084/24005414/58168be2-0a3f-11e7-90ef-61b43b98fa2f.png">
+
 **Public**
 
 
-<img width="446" alt="perms" src="https://cloud.githubusercontent.com/assets/13974084/24005414/58168be2-0a3f-11e7-90ef-61b43b98fa2f.png">
+
 
 The following policy will allow anyone to download this data, like competition logos.
 
-### Replace only the ID (555555555555) and competition-public / orange names if you used different:
+
 
 ```json
 {
@@ -153,7 +158,11 @@ The following policy will disallow people from downloading competitions and subm
 
 For more details on Bucket Policy syntax and structure, refer to [this guide](http://docs.aws.amazon.com/AmazonS3/latest/dev/s3-bucket-user-policy-specifying-principal-intro.html).
 
-Now you need to edit .env file. If you already set `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` and followed the instructions you do not need to do other changes. If you chose other names or region, you need to change 'us-west-1' code in two fields.
+Now you need to edit .env file. If you already set `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` and followed the instructions you do not need to do other changes. 
+
+If you chose other names, replace the names accordingly. 
+
+If you chose different region (not `US West (N. California)`), you need to change 'us-west-1' substring in the values of two fields (see below).
 
 ```bash
 
@@ -169,7 +178,9 @@ S3DIRECT_REGION=us-west-1
 # ^^Set the S3DIRECT_REGION to the AWS region of your storage buckets
 ```
 Run again the docker compose command.
+
 END OF AWS STORAGE TUTORIAL. Your Codalab website should now run properly.
+
 Try to register and create a competition.
 
 Once all works properly you shall change the default passwords in the .env file.
