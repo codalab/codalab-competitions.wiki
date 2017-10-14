@@ -2,9 +2,9 @@
 
 If you're new to IAM you'll need to complete the following steps:
 
-0. Click 'Users' in the IAM menu
+0. Open a text editor (Notepad etc.) and save it on your computer as config.txt, so you can easily copy and paste and save all important keys.
 
-1. Add User
+1. Once you have the config.txt file, click 'Users' in the IAM menu. Add User
 ![add user](https://cloud.githubusercontent.com/assets/13974084/24004744/809aaadc-0a3d-11e7-9c2a-df0a0d9c3813.png)
 
 2. Set user to have programmatic access
