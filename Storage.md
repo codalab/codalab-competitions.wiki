@@ -18,24 +18,25 @@ For the purpose of the configuration we will use a **'competition'** name for th
 
 ### Creating **'orange'** internal AWS username:
 
-If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create it and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`:
+If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create it and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. You also need to note your AWS ACCOUNT ID, eg. 5555-5555-5555. Save your number without hyphens, and replace 555555555555 in the config files.
 
 [Tutorial: How to create AWS user](Create-AWS-user)
 
 [More information on IAM (for interested) ](https://aws.amazon.com/iam/) 
 
 
+
 ### Creating buckets
 
 1. Sign into the AWS Management Console and open the Amazon S3 console [here](https://console.aws.amazon.com/console/)
 1. Type `S3` into the Services Search bar, and navigate to the S3 console
-1. Create 2 buckets, one named `"whatever-public"` and another `"whatever-private"`
+1. Create 2 buckets, one named `"competition-public"` and another `"competition-private"`
 1. Click **Create Bucket**
-1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `whatever-public`
+1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competition-public`
 1. In the **Region** box, choose 'US West (N. California)'. The CODE (important) of this region is: 'us-west-1'. For the codes of other regions see [AWS Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
 1. Click **Create**
 1. Create another bucket: Click **Create Bucket**
-1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `whatever-private`
+1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `competition-private`
 1. Put these bucket names in your `.env` under `AWS_STORAGE_BUCKET_NAME` and `AWS_STORAGE_PRIVATE_BUCKET_NAME`
 1. Make sure the `DEFAULT_FILE_STORAGE` `.env` option is set to `storages.backends.s3boto.S3BotoStorage`
 
@@ -76,7 +77,7 @@ In both buckets set CORS as follows:
 
 The following policy will allow anyone to download this data, like competition logos.
 
-### Replace only the text enclosed in pointed brackets, such as &lt;your-username-here&gt;
+### Replace only the ID (555555555555) and competition-public / orange names if you used different:
 
 ```json
 {
@@ -89,18 +90,18 @@ The following policy will allow anyone to download this data, like competition l
                 "AWS": "*"
             },
             "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::<your-bucket-local>/*"
+            "Resource": "arn:aws:s3:::competition-public/*"
         },
         {
             "Sid": "",
             "Effect": "Allow",
             "Principal": {
-                "AWS": "arn:aws:iam::<account-number-without-hyphens>:user/<your-username-here>"
+                "AWS": "arn:aws:iam::555555555555:user/orange"
             },
             "Action": "s3:*",
             "Resource": [
-                "arn:aws:s3:::<your-bucket-local>",
-                "arn:aws:s3:::<your-bucket-local>/*"
+                "arn:aws:s3:::competition-public>",
+                "arn:aws:s3:::competition-public>/*"
             ]
         }
     ]
@@ -110,7 +111,7 @@ The following policy will allow anyone to download this data, like competition l
 
 **Private**
 
-The following policy will disallow people from downloading competitions and submission data, but will retain your access (`root`) and a separate IAM policy (`user/<username-here>`):
+The following policy will disallow people from downloading competitions and submission data, but will retain your access (`root`) and a separate IAM policy (`user/orange`):
 
 ```json
 {
@@ -121,14 +122,14 @@ The following policy will disallow people from downloading competitions and subm
             "Effect": "Allow",
             "Principal": {
                 "AWS": [
-                    "arn:aws:iam::<account-number-without-hyphens>:user/<your-username-here>",
-                    "arn:aws:iam::<account-number-without-hyphens>:root"
+                    "arn:aws:iam::555555555555:user/orange",
+                    "arn:aws:iam::555555555555:root"
                 ]
             },
             "Action": "s3:*",
             "Resource": [
-                "arn:aws:s3:::<your-bucket-private>",
-                "arn:aws:s3:::<your-bucket-private>/*"
+                "arn:aws:s3:::competition-private",
+                "arn:aws:s3:::competition-private/*"
             ]
         },
         {
@@ -136,14 +137,14 @@ The following policy will disallow people from downloading competitions and subm
             "Effect": "Deny",
             "NotPrincipal": {
                 "AWS": [
-                    "arn:aws:iam::<account-number-without-hyphens>:user/<your-username-here>",
-                    "arn:aws:iam::<account-number-without-hyphens>:root"
+                    "arn:aws:iam::555555555555:user/orange",
+                    "arn:aws:iam::555555555555:root"
                 ]
             },
             "Action": "s3:*",
             "Resource": [
-                "arn:aws:s3:::<your-bucket-private>",
-                "arn:aws:s3:::<your-bucket-private>/*"
+                "arn:aws:s3:::competition-private",
+                "arn:aws:s3:::competition-private/*"
             ]
         }
     ]
