@@ -6,6 +6,7 @@ If you're new to IAM you'll need to complete the following steps:
 
 1. Click 'Users' in the IAM menu, then 'Add User':
 ![add user](https://cloud.githubusercontent.com/assets/13974084/24004744/809aaadc-0a3d-11e7-9c2a-df0a0d9c3813.png)
+Choose a name for your user. In this tutorial, we call the user 'orange'.
 
 2. Set user to have programmatic access by checking this box:
 ![programmatic access](https://cloud.githubusercontent.com/assets/13974084/24004748/866b4a3e-0a3d-11e7-8419-abb9841b5e8a.png)
