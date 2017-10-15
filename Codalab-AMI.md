@@ -3,7 +3,7 @@ This page explains how to run an Ubuntu virtual machine on Amazon Web Services (
 ### 1. First get familiar with AWS (if you are not familiar):
 [Tutorial: starting and connecting to a machine on AWS](Test_AWS-Ubuntu-Virtual-Machine)
 
-### 2. Run the following AMI: --TODO LINK PUBLIC [later] OF -- lukasz-codalab-3
+### 2. Run the following AMI: codalab-instance-v1
 
 ### 3. Configure your machine for web access
 - [Opening ports 80 (HTTP) and 443 (HTTPS) to access via a web browser](#opening-ports-80-and-443-to-allow-access-using-browser)
