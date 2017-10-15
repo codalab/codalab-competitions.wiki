@@ -35,7 +35,7 @@ cd src/codalab-competitions
 git stash
 git pull
 ```
-You should have now the newest version of Codalbab.
+You should have now the latest version of Codalab.
 
 ```bash
 ls -la
