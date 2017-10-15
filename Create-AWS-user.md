@@ -12,6 +12,7 @@ If you're new to IAM you'll need to complete the following steps:
 
 3. Your permissions don't need to be set. Continue to the next steps until you reach 'Review':
 ![scary permissions box](https://cloud.githubusercontent.com/assets/13974084/24004793/aa1fbc58-0a3d-11e7-80ca-5f8ba9d9f668.png)
+Click 'Create user'.
 
 4. Copy your special `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` for this user.
 ![access key and id](https://cloud.githubusercontent.com/assets/13974084/24004836/c6776f5e-0a3d-11e7-88bc-c49f25345907.png)
