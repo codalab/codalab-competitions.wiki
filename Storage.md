@@ -197,6 +197,8 @@ http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
 
 **Try to register and create a competition.** If you could upload a competition bundle then the storage works.
 
+Once all works properly you shall change the default passwords in the .env file.
+
 ### Troubleshooting:
 If you got error 'cannot upload the file' there is a problem with storage configuration.
 What to check if not working?
@@ -206,9 +208,6 @@ What to check if not working?
  - Check if no characters are missing, check if there is '=' after each field name, no space before or after it. 
  - Check the names used in policies, check if you did not accidentally remove any character such as a colon. Go line by line and verify.
 
-
-
-Once all works properly you shall change the default passwords in the .env file.
 
 ----
 ----
