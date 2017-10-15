@@ -191,13 +191,13 @@ docker-compose up -d
 
 **END OF AWS STORAGE TUTORIAL.** 
 
-#Testing:
+### Testing:
 Your Codalab website should now run properly. You should be able to access the codalab website at your DNS, e.g.:
 http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
 
 **Try to register and create a competition.** If you could upload a competition bundle then the storage works.
 
-#Troubleshooting:
+### Troubleshooting:
 If you got error 'cannot upload the file' there is a problem with storage configuration.
 What to check if not working?
  - Ensure policies/CORS are as provided and were actually SAVED. Check all four configurations.
