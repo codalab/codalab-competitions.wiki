@@ -34,9 +34,7 @@ Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file
 1. Create 2 buckets, one named `"competitionXXXX-public"` and another `"competitionXXXX-private"`, following the instructions below:
    
    A - `Public bucket`.
-
    1. Click **Create Bucket**
-
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_BUCK1.png)
 
    1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competitionXXXX-public`
