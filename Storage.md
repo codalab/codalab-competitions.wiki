@@ -78,7 +78,7 @@ In both buckets set CORS as follows (copy and paste):
 
 ### Edit Your Bucket Policy
 
-### In the following policies, replace only the ID (555555555555) and competition-public / competition-private with your competitionXXXX name. Also replace 'orange' names if you used different.
+### In the following policies, replace only the ID (555555555555) and competition-public / competition-private with your competitionXXXX name. Also replace the 'orange' username if you used a different username.
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_BUCK3.png)
 
 **Public**
