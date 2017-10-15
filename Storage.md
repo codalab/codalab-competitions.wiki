@@ -29,26 +29,27 @@ Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file
 
 ### Creating buckets
 
-1. Sign into the AWS Management Console and open the [Amazon S3 console](https://console.aws.amazon.com/console/), or
-1. Type `S3` into the Services Search bar, and navigate to the S3 console
+1. Sign into the AWS Management Console and open the [Amazon S3 console](https://console.aws.amazon.com/console/), or type `S3` into the Services Search bar, and navigate to the S3 console.
 1. Create 2 buckets, one named `"competitionXXXX-public"` and another `"competitionXXXX-private"`, following the instructions below:
    
    A - `Public bucket`.
    1. Click **Create Bucket**
 ![](https://github.com/codalab/codalab-competitions/wiki/images/storage_BUCK1.png)
 
-   1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competitionXXXX-public`
+   1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competitionXXXX-public`.
    1. In the **Region** box, choose 'US West (N. California)'. The CODE (important) of this region is: 'us-west-
-   1'. For the codes of other regions see [AWS Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
+   1'. This is the region for the pre-configured AMI. If you use another region, see [the codes of other AWS Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).
    1. Leave all other settings as they are by default and click 'Next' in subsequent screens.
-   1. Click **Create**
+   1. Click **Create**.
 
    B - `Private bucket`
 
    1. Click **Create Bucket**
-   1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `competitionXXXX-private`
-   1. Put these bucket names in your `.env` under `AWS_STORAGE_BUCKET_NAME` and `AWS_STORAGE_PRIVATE_BUCKET_NAME`
-   1. Make sure the `DEFAULT_FILE_STORAGE` `.env` option is set to `storages.backends.s3boto.S3BotoStorage`
+   1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `competitionXXXX-private`.
+   1. Do similarly as for the `competitionXXXX-public` bucket.
+
+1. Put these two bucket names in your `.env` under `AWS_STORAGE_BUCKET_NAME` and `AWS_STORAGE_PRIVATE_BUCKET_NAME`
+1. Make sure the `DEFAULT_FILE_STORAGE` `.env` option is set to `storages.backends.s3boto.S3BotoStorage`
 
 ### Setting CORS
 
