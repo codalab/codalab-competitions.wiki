@@ -1,8 +1,9 @@
-
 # Storage
 
-Codalab gives you the option of using AWS or Azure as your storage of choice. Depending on vendor you use, **you must comment out the one you are not using in the `.env` file.**
-The provided AMI is configured for AWS storage, hence use AWS S3 storage.
+Before configuring storage, you should already have installed and configured a Codalab server, either by running the [AMI we pre-configured for you](https://github.com/codalab/codalab-competitions/wiki/Codalab-AMI) or [starting from scratch](https://github.com/codalab/codalab-competitions/wiki/Setup-Local-Competitions#user-content-get-the-source-code).
+
+At this stage, Codalab gives you the option of using either AWS or Azure as your storage of choice. Depending on the vendor you use, **you must comment out the one you are not using in the `.env` file on your server.**
+The pre-configured AMI is configured for AWS storage, hence use AWS S3 storage.
 
 Contents:
 - [AWS S3 (Tutorial)](#aws-s3)
@@ -12,30 +13,23 @@ Contents:
 
 ## AWS S3
 
-Sign in or create an AWS account [here](https://aws.amazon.com/s3/) and then create a private and public bucket.
+On AWS, storage spaces are called **'buckets'**. In these instructions, to guide you through the configuration we will use **'competitionXXXX-public'** or **'competitionXXXX-private'** for the bucket names (where XXXX is some number so the name is unique on the whole AWS globally, e.g. 22), and **'orange'** as a IAM username (via Identity and Access Management -- IAM). You will need to choose your own unique bucket names and your own IAM username and replace them in the configuration files.
 
-For the purpose of the configuration we will use a **'competitionXXXX'** name for the buckets (where XXXX is some number so the name is unique on the whole AWS globally, e.g. 22), and **'orange'** as a username. You need to choose a unique bucket name and replace these in the configuration files.
+If you don't already have a IAM username, you'll need to create it (see instructions below) and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. You also need to note your AWS ACCOUNT ID, eg. 5555-5555-5555. Save your number without hyphens, and replace 555555555555 in the config files.
 
-### Creating **'orange'** internal AWS username (and getting all the keys/IDs):
+### Creating the **'orange'** IAM username and getting all the keys/IDs:
+Sign in or create an AWS account [here](https://aws.amazon.com/s3/).
+Open [Information on IAM](https://aws.amazon.com/iam/) to get briefly familiar with IAM, then click the 'Get Started with AWS IAM' button. You can also access IAM from AWS dashboard > Services > IAM.
 
-If you don't already have a user (via Identity and Access Management -- IAM), you'll need to create it and put those key/secret values into your `.env` under `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. You also need to note your AWS ACCOUNT ID, eg. 5555-5555-5555. Save your number without hyphens, and replace 555555555555 in the config files.
-
-Open the site below, get briefly familiar what IAM is, then click 'Get Started with AWS IAM' button. 
-You can also access it from AWS dashboard > Services > IAM.
-
-[Information on IAM](https://aws.amazon.com/iam/) 
-
-Now do the following tutorial to create user and get the keys:
+Follow these instructions to create a IAM user and get the keys:
 
 [Tutorial: How to create AWS user](Create-AWS-user) 
 
-Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file now.
-
-
+Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file.
 
 ### Creating buckets
 
-1. Sign into the AWS Management Console and open the Amazon S3 console [here](https://console.aws.amazon.com/console/)
+1. Sign into the AWS Management Console and open the [Amazon S3 console](https://console.aws.amazon.com/console/), or
 1. Type `S3` into the Services Search bar, and navigate to the S3 console
 1. Create 2 buckets, one named `"competitionXXXX-public"` and another `"competitionXXXX-private"`
 1. Click **Create Bucket**
