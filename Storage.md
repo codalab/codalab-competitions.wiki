@@ -23,7 +23,7 @@ Open [Information on IAM](https://aws.amazon.com/iam/) to get briefly familiar w
 
 Follow these instructions to create a IAM user and get the keys:
 
-[Tutorial: How to create AWS user](Create-AWS-user) 
+[Tutorial: How to create the 'orange' AWS user under IAM](Create-AWS-user) 
 
 Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file.
 
