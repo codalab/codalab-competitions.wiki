@@ -44,6 +44,7 @@ Set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` fields in your .env file
 
 1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name. You'll need two buckets, one public and one private. Let's create the public bucket first. Name it `competitionXXXX-public`
 1. In the **Region** box, choose 'US West (N. California)'. The CODE (important) of this region is: 'us-west-1'. For the codes of other regions see [AWS Regions](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
+1. Leave all other settings as they are by default and click 'Next' in subsequent screens.
 1. Click **Create**
 1. Create another bucket: Click **Create Bucket**
 1. In the **Create a Bucket** dialog box, in the **Bucket Name** box, enter a bucket name for your private bucket. Something like `competitionXXXX-private`
