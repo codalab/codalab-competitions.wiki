@@ -1,5 +1,9 @@
+*Note: This is rather old documentation and some attributes may have changed!*
+
 ## Accessing Codalab data remotely
-CodaLab provides an API to access various models using REST framework. 
+CodaLab provides an API to access various models using REST framework.
+
+ 
 ### Accessing a competition
   To access a competition, you need to know the competition ID which can be found on https://www.codalab.org/. 
   The competition ID can be seen by clicking on one of the competitions. The URL of the competition looks like https://www.codalab.org/competitions/1#learn_the_details, and the competition ID here is 1. The competition can be accessed using a “GET” request. 
