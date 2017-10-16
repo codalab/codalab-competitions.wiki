@@ -5,7 +5,7 @@ CodaLab provides an API to access various models using REST framework.
   The competition ID can be seen by clicking on one of the competitions. The URL of the competition looks like https://www.codalab.org/competitions/1#learn_the_details, and the competition ID here is 1. The competition can be accessed using a “GET” request. 
 
   Function to make a GET request which returns JSON data for a competition using java script and Ajax:
-  ```
+  ```html
     GET http://codalabtest.cloudapp.net/api/competition/<Competition ID>/
     <script>
         function getJson(url) {
@@ -23,7 +23,7 @@ CodaLab provides an API to access various models using REST framework.
     </script> 
    ``` 
     Java script to access the JSON data for a competition and then display it on your own website:
-   ```
+   ```html
     <script>	
         // get the competition data using GET ajax call
         var competition = getJson("http://codalabtest.cloudapp.net/api/competition/1/");
@@ -49,7 +49,7 @@ Leaderboard can be accessed for each phase using the following get request which
 ```
 
 Java script snippet to create a leaderboard:
-```
+```html
     <script>
      function buildDataTable() {
         var leaderboard = [];  
@@ -83,7 +83,7 @@ Java script snippet to create a leaderboard:
 ```
 
 HTML body for adding a competition and its leaderboard
-```
+```html
     <html>
         <head>
         {% load staticfiles %}
