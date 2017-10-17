@@ -62,6 +62,7 @@ http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
 ## Enabling SSL
 1. Get a certificate (for free certificates, type `get free ssl certificate` in Google).
 1. To enable SSL, [follow these instructions](SSL).
+1. Make sure that HTTP redirects to HTTPS e.g. http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com redirects to https://ec2-54-193-41-242.us-west-1.compute.amazonaws.com. This should be the default, but double-check.
 
 # YOU ARE NOT DONE!
 Now you need to [configure storage](https://github.com/codalab/codalab-competitions/wiki/Storage). Codalab needs cloud storage on AWS or Azure to properly function. Without it, no data can be uploaded/stored/downloaded.
