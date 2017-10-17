@@ -3,7 +3,7 @@
 Codalab competitions ("us", "we", or "our") operates the public instance `https://competitions.codalab.org/` (the Codalab competition website); this document only applies to
 this site, not to other instances.
 
-**Hosting:** The Codalab competition website is administered by [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en), hosted by Microsoft Azure, and maintained by CK Collab LLC, Sherman Ave, Coeur d'Alene, ID 83814.   
+**Hosting:** The Codalab competition website is administered by [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en), hosted by Microsoft Azure, and maintained by CK Collab LLC, 418 E Lakeside Ave, Coeur d'Alene, ID 83814.   
 
 **Privacy Policy:**
 The information that Codalab Competitions obtains about a User on its website is used for non-commercial or political purposes in the [framework defined by CNIL](https://www.cnil.fr/fr/dispense/di-007-fichiers-de-communication-non-commerciale). Such information includes the name and e-mail address of the User, which the User may voluntarily decide to provide. According to the law n° 78-17 "Informatique et Libertés/software and freedoms", you have the right to access the information as well as to rectify and delete data that concerns you personally on this site. To exercise this right, please [contact us](mailto:codalab@chalearn.org).
