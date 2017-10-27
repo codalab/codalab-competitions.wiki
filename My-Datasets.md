@@ -1,7 +1,7 @@
 Codalab provides you with a means of uploading data (and code) in a "private" repository, then reference such resources from your competitions.
 
 When you are logged into Codalab, go to My Competitions>My Datasets>Create Dataset. Fill out the form:
-
+[[my_datasets.png]]
  
 Upload the file DataName_input_data.zip. After you upload, you should see your dataset in the data table. The KEY can be used to refer to it from the YAML file, both for public_data and input_data.
 input_data: dac49905-dda0-4857-922a-02ca957ec8fd
