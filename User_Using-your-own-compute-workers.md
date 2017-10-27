@@ -7,9 +7,10 @@ In these instructions, we guide you step-by-step to create your own **"compute w
 ***
 
 ## Setting up a server as compute worker
-First you need to have access to a server connected to the Internet having an IP address and into which you can remote login via ssh. If you do not have one, you need to create one. We provide instructions for creating Ubuntu Virtual machines (VM):
+To set up a server as compute worker, we provide instructions for creating Ubuntu Virtual machines (VM), but you may also use your own machine:
 - [Creating a Windows Azure Ubuntu VM](https://github.com/codalab/codalab-competitions/wiki/Test_Create-a-Windows-Azure-Ubuntu-Virtual-Machine)
 - [Creating an AWS Ubuntu VM](https://github.com/codalab/codalab-competitions/wiki/Test_AWS-Ubuntu-Virtual-Machine)
+- Using your own server: you must configure it to have Internet access with a given IP address and allow remote login via ssh. 
 
 Then ssh into your machine and run the following commands:
 
