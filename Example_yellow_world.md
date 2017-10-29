@@ -1,10 +1,10 @@
 ## Hello World competition
 
 This is a very simple example of competition with result submission. 
-* [View the competition](https://competitions.codalab.org/competitions/17494)
-* [View the competition bundle](https://github.com/madclam/codalab_examples/tree/master/yellow_world/yellow_world_competition_bundle)
-* [Download the competition bundle](https://github.com/madclam/codalab_examples/blob/master/yellow_world/yellow_world_competition_bundle.zip?raw=true)
-* [Download the sample submission](https://github.com/madclam/codalab_examples/blob/master/yellow_world/yellow_world_sample_submission.zip)
+* [View the competition](https://competitions.codalab.org/competitions/17557)
+* [View the competition bundle](https://github.com/codalab/competition-examples/tree/master/basic-competition-bundles/Yellow_world)
+* [Download the competition bundle](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Yellow_world/yellow_world_competition_bundle.zip)
+* [Download the sample submission](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Yellow_world/yellow_world_sample_submission.zip)
 
 The competition bundle contains the following files:
 ```
