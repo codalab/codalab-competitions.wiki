@@ -31,6 +31,7 @@ The public instance of Codalab may be used to organize research or education com
 * [Running a Competition](User_Running-a-Competition).
 * [Managing your datasets and programs](User_Dataset-Management): you can make "hot changes" to datasets and ingestion or scoring programs during the competition!
 * Enabling...
+   1. [Large datasets](https://github.com/codalab/codalab-competitions/wiki/My-Datasets)
    1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
    1. [Automatic code forward](https://github.com/codalab/codalab-competitions/wiki/User_Enable-Auto-Submit-Phase-Migration): The last submission of one phase becomes the first one of the next phase.
