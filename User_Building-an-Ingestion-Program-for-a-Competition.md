@@ -37,13 +37,12 @@ The following logic is implemented:
 
 * If participant submission has no "metadata" file:
    * treat the submission as a result submission and forward it to the scoring program
-* else:
-   # treat the submission as a code submission
+* else: # treat the submission as a code submission
    * If the organizers did NOT provide an ingestion program:
-       * execute the code submission of the participants (according to the command in its metadata file)
+       - execute the code submission of the participants (according to the command in its metadata file)
    * else: # organizer-supplied ingestion program
-       * execute the ingestion program (via its metadata command)
-       * execute simultaneously the code submission of the participants (if there is a command in its metadata file)
+       - execute the ingestion program (via its metadata command)
+       - execute simultaneously the code submission of the participants (if there is a command in its metadata file)
 
 If an ingestion program is supplied by the organizers and the code of the participants is executable, this allows both codes to be run simultaneously and exchange data (input data from the ingestion program to the participant's program and results the other way around). This happens via the `$shared` directory.
 
@@ -70,6 +69,7 @@ command: python $ingestion_program/test.py $ingestion_program $input $output $hi
 - $shared: directory shared with the participant's code (which is executed simultaneously).
 - $submission_program: directory of the code submitted by the participants.
 ```
+
 * participant's submission:
 ```
 command: python $program/code.py $program $input $output $hidden $shared $submission_program $ingestion_program
@@ -81,6 +81,7 @@ command: python $program/code.py $program $input $output $hidden $shared $submis
 - $submission_program: directory of the code submitted by the participants.
 - $ingestion_program: directory where the ingestion program is located.
 ```
+
 * scoring program:
 ```
 command: python $program/score.py $input $output
