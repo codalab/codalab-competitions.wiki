@@ -7,6 +7,7 @@
 - [Arguments](#arguments)
 
 [[images/ingestion.png]]
+Left (blue) the organizer. He supplies an ingestion program and a scoring program. Right (red) the participant. He supplies result or code (or even data). For a simple use case, see the [Iris competition](Example_iris).
 
 ## What is an ingestion program?
 
@@ -44,6 +45,18 @@ else:
        execute the ingestion program (via its metadata command)
        execute simultaneously the code submission of the participants (if there is a command in its metadata file)
 ```
+If an ingestion program is supplied by the organizers and the code of the participants is executable, this allows both codes to be run simultaneously and exchange data (input data from the ingestion program to the participant's program and results the other way around). This happens via the `$shared` directory.
+
+[[images/ingestion2.png]]
+
+This feature can help implement competitions in which data is not provided all at once to the code of the participants. This includes implementing:
+* cross-validation
+* time series prediction
+* on-line learning
+* active or query learning
+* iterative experimental design
+* reinforcement learning
+
 ## Arguments
 The following arguments are available to the various programs. All arguments are DIRECTORIES.
 * ingestion program:
@@ -75,6 +88,8 @@ command: python $program/score.py $input $output
 - $program: directory of the scoring program.
 - $input: input data directory. It contains 2 subdirectories `ref/` and `res/` containing the solutions and the predictions respectively.
 - $output: output directory (where scores are written).
+
+A simple test example is provided in the [Yelle World competition](Example_yellow_world).
 
 
 
