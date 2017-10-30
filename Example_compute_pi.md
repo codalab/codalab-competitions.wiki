@@ -100,7 +100,7 @@ This example uses Python 2.7.
 
 `evaluate.py` - is an example that checks that computes the difference between the estimation of pi computed by the code submission and the reference value.
 
-`metadata` - this is a file that lists the contents of the program.zip bundle for the CodaLab system.
+`metadata` - a file that instruct Codalab to execute the scoring program.
 
 Once these pieces are assembled they are packaged as program.zip which CodaLab can then use to evaluate the submissions for a competition.
 
