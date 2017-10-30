@@ -1,3 +1,5 @@
+This section of the manual is based on an older version of the [Compute Pi](Example_compute_pi) example but is still valid. Please report any possible inconsistency.
+
 # Building a Scoring Program
 
 In the current CodaLab competition model a competition is constructed with a set of reference data and a scoring program. When a competition is run, the reference data is compared with each participant's submission, and the differences in the two are scored using the scoring program.
