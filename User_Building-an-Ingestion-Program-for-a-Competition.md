@@ -58,7 +58,8 @@ This feature can help implement competitions in which data is not provided all a
 
 ## Arguments
 The following arguments are available to the various programs. All arguments are DIRECTORIES.
-* ingestion program:
+
+### ingestion program:
 ```
 command: python $ingestion_program/test.py $ingestion_program $input $output $hidden $shared $submission_program
 ```
@@ -68,9 +69,8 @@ command: python $ingestion_program/test.py $ingestion_program $input $output $hi
 - $hidden: reference data directory.
 - $shared: directory shared with the participant's code (which is executed simultaneously).
 - $submission_program: directory of the code submitted by the participants.
-```
 
-* participant's submission:
+### participant's submission:
 ```
 command: python $program/code.py $program $input $output $hidden $shared $submission_program $ingestion_program
 ```
@@ -80,9 +80,8 @@ command: python $program/code.py $program $input $output $hidden $shared $submis
 - $shared: directory shared with the participant's code (which is executed simultaneously).
 - $submission_program: directory of the code submitted by the participants.
 - $ingestion_program: directory where the ingestion program is located.
-```
 
-* scoring program:
+### scoring program:
 ```
 command: python $program/score.py $input $output
 ```
