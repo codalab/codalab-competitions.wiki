@@ -105,4 +105,4 @@ set1_score: 0.1234
 set2_score: -2.4321
 ExecutionTime: 0.5
 ```
-The scoring program may optionally also return a file `scores.html` containing detailed results (in free format), which will be linked from the leaderboard in the column "Detailed Results". This will only work if "enable_detailed_results" is set to True (see Section 1).
+The scoring program may optionally also return a file `scores.html` containing detailed results (in free format), which will be linked from the leaderboard in the column "Detailed Results". This will only work if "enable_detailed_results" is set to True (see Section 1). The [Detailed Results Page](User_DetailedResultsPage) provides more details on this feature.
