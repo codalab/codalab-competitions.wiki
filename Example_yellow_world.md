@@ -63,7 +63,7 @@ correct:1
 ```
 for the sample submission.
 
-### Building an evaluation program that works with CodaLab
+### Building a scoring program
 
 This example uses python.
 
@@ -73,3 +73,13 @@ This example uses python.
 
 Once these pieces are assembled they are packages as program.zip which CodaLab can then use to evaluate the submissions
 for a competition.
+
+### Building an ingestion program
+
+We give an example of [Ingestion Program](https://github.com/codalab/codalab/wiki/User_Building-an-Ingestion-Program-for-a-Competition).
+
+* Download the example of [ingestion program](https://github.com/codalab/competition-examples/tree/master/basic-competition-bundles/Yellow_world/ingestion_program)
+* Upload ingestion_program.zip to My Competitions>My datasets>Create dataset (choose type: ingestion program)
+go to the editor and uncheck "Results Scoring Only", then select in the ingestion program menu the ingestion program you just uloaded.
+* submit the sample code: submission_4_ingestion.zip
+For another example of code submission, see the Compute Pi competition.
