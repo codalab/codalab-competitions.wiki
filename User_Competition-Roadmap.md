@@ -28,15 +28,15 @@ Competitions consist of a set of files collectively known as a "bundle". Althoug
 This listing gives a general idea of the files which make up a competition, although this can vary depending on the type of competition. Beginners may want to use ChaLab, a [wizard](https://chalab.lri.fr/) that guides you step-by-step to build a competition bundle.
 
 ### Types of Competition
-CodaLab competitions can be set up in several different ways. We provide several templates, which differ in the type of data and complexity of organization:
+CodaLab competitions can be set up in several different ways. We provide several templates, which differ in the type of data and complexity of organization. These three templates are the most basic:
 
-- **[Yellow World](Example_yellow_world)**: The simplest template. Competitors submit an answer which is compared with the known correct answer.
+- **[Yellow World](Example_yellow_world)**: The simplest template with RESULT submission. Competitors submit an answer which is compared with the known correct answer.
 
-- **Iris**: A two-phase competition similar to what the [ChaLab wizard](https://chalab.lri.fr/) can produce.
+- **[Yellow World](Example_compute_pi)**: The simplest template with CODE submission. Competitors submit an answer which is compared with the known correct answer.
 
-- **AutoML**: Similar to Iris, but with multiple datasets.
+- **[Iris](Example_iris)**: A two-phase competition similar to what the [ChaLab wizard](https://chalab.lri.fr/) can produce, with either result or code submission.
 
-- **Test**: A template that goes over all the features so you wan see examples of each of them. This is also useful to developers who want to test all previous features after enabling new ones, to make sure nothing is broken.
+[More complex examples](https://github.com/codalab/competition-examples/tree/master/developers) are also provided for developers and advanced users.
 
 ## Competition End to End Process
 In this section we'll walk through the major segments of the competition creation process.
@@ -80,9 +80,10 @@ The starting kit is a "free style" bundle created by the organizers, containing 
 - A sample result submission.
 - A sample code submission.
 The readme file contains instruction and/or sample code to read/display data, and prepare an sample submission.
+We provide a [template starting kit](https://github.com/codalab/competition-examples/tree/master/chalab-examples/Iris/starting_kit) -- [also downloadable as zip](https://github.com/codalab/competition-examples/blob/master/chalab-examples/Iris/iris_starting_kit.zip) -- for the [Iris challenge](Example_iris).
 
 ### Creating a Competition Bundle
-The next step is creating a competition bundle. For detailed instructions, see [Building a Competition Bundle](https://github.com/codalab/codalab/wiki/User_Building-a-Competition-Bundle).
+The next step is creating a competition bundle. For detailed instructions, see [Building a Competition Bundle](User_Building-a-Competition-Bundle).
 
 ### Running a Competition
 Once your competition is up and running, you can manage it from your [CodaLab Dashboard](https://competitions.codalab.org/my/). For more details, see [Running a Competition](https://github.com/codalab/codalab/wiki/User_Running-a-Competition).
