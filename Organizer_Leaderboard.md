@@ -1,4 +1,4 @@
-## Leaderboard nuts and bolts
+# Leaderboard nuts and bolts
 
 The Codalab leader board offers many features. It can be configured to display results on multiple datasets, show execution time, show rank on all scores, etc. etc. This page will help you out...
 
@@ -65,5 +65,25 @@ Duration: 12
 
 The leaderboard does not show all the decimals, it will limit itself to the number of decimals specified in the `numeric_format`.
 
+### Leaderboard features
 
-User_DetailedResultsPage
+Several features can be enabled via the [YAML file](Organizer_Codalab-competition-YAML-definition-language) or the editor. To enter the editor, go to your competition and click "Edit":
+[[images/edit_challenge.png]]
+The features related to the leaderboard include:
+* **force_submission_to_leaderboard:** <True/False.  If false, participants must submit manually>
+* **disallow_leaderboard_modifying:** <True/False.  If true, submissions cannot be changed>
+* **enable_detailed_results:** <True/False. True if html file written>
+* **Anonymous leaderboard:** If checked, participants' names will not appear in the leaderboard.
+* **auto_migration:** <True /False. First submission = last one of previous phase.>
+* **Leaderboard Mode:** <Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers ("private leaderboard").
+* **If submission beats old score, put submission on leaderboard:** Show best score instead of last score.
+
+The scoring program may optionally also return a file `scores.html` containing detailed results (in free format), which will be linked from the leaderboard in the column "Detailed Results". This will only work if "enable_detailed_results" is set to True. See [Detailed Results Page](User_DetailedResultsPage) for details.
+
+
+***
+
+# Public submissions
+
+There is an option that can be turned on to activate a second tab next to the leaderboard, which makes available to everybody the submissions of the participants, if they choose to share them:
+* **Allow sharing of public submissions:** If checked, participants will be able to share their submissions with others.
