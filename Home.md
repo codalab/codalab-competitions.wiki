@@ -28,13 +28,12 @@ The public instance of Codalab may be used to organize research or education com
    * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
    * [Building a Scoring Program](User_Building-a-Scoring-Program-for-a-Competition)
    * [All competition features](Organizer_Codalab-competition-YAML-definition-language) in the YAML configuration file and the editor.
-* [Running a Competition](User_Running-a-Competition).
-* [Managing your datasets and programs](User_Dataset-Management): you can make "hot changes" to datasets and ingestion or scoring programs during the competition!
+   * [Running a Competition](User_Running-a-Competition).
 * Enabling...
-   1. [Large datasets](https://github.com/codalab/codalab-competitions/wiki/My-Datasets)
+   1. [Large datasets](User_Dataset-Management) and hot changes of data and code during competitions.
    1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
-   1. [Special leaderboard features](Organizer_Leaderboard) and public submissions.
+   1. [Leaderboard features](Organizer_Leaderboard) and public submissions.
    1. [Automatic code forward](https://github.com/codalab/codalab-competitions/wiki/User_Enable-Auto-Submit-Phase-Migration): The last submission of one phase becomes the first one of the next phase.
    1. [Audit trail](User_Tracking-Competition-History)
    1. [Coopetitions](Coopetition)
