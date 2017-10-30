@@ -78,7 +78,7 @@ The features related to the leaderboard include:
 * **If submission beats old score, put submission on leaderboard:** Show best score instead of last score (look for this box under phases: each phase can turn this feature on/off).
 * **disallow_leaderboard_modifying:** <True/False.  If true, submissions made to the leaderboard cannot be changed by the participants.>
 * **Anonymous leaderboard:** If checked, participants' names will not appear in the leaderboard.
-* **auto_migration:** <True /False. First submission = last one made in the previous phase.>
+* **auto_migration:** <True /False. First submission = last one made in the previous phase.> [See details](User_Enable-Auto-Submit-Phase-Migration).
 * **Leaderboard Mode:** <Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers (makes the leaderboard "private"). Useful when the organizers want to review results in the final phase before revealing them publicly.
 * **enable_detailed_results:** <True/False. True if and HTML file is written:>
 The scoring program may optionally also return a file `scores.html` containing detailed results (in free format), which will be linked from the leaderboard in the column "Detailed Results". This will only work if "enable_detailed_results" is set to True. See [Detailed Results Page](User_DetailedResultsPage) for details.
