@@ -119,6 +119,7 @@ This example does not use an organizer-provided ingestion program. For examples 
 You can easily change a code submission competition into a result submission competition:
 * In the YAML file, change to `is_scoring_only: False`, or
 * In the editor, check the box:
+
 [-] Results Scoring Only
 
 If code submission is enabled, participants may also submit results. All they need to do it to provide properly formatted results similar to the output of their code and submit a zipfile containing them, without `metadata` file. This of course can be done only if the participants can download the input data (e.g. in the development phase when the input data is provided as "public data".
