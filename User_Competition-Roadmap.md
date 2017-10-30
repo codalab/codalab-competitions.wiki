@@ -32,7 +32,7 @@ CodaLab competitions can be set up in several different ways. We provide several
 
 - **[Yellow World](Example_yellow_world)**: The simplest template with RESULT submission. Competitors submit an answer which is compared with the known correct answer.
 
-- **[Yellow World](Example_compute_pi)**: The simplest template with CODE submission. Competitors submit an answer which is compared with the known correct answer.
+- **[Compute Pi](Example_compute_pi)**: The simplest template with CODE submission. Competitors submit an answer which is compared with the known correct answer.
 
 - **[Iris](Example_iris)**: A two-phase competition similar to what the [ChaLab wizard](https://chalab.lri.fr/) can produce, with either result or code submission.
 
