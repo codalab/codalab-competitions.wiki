@@ -65,7 +65,7 @@ for the sample submission.
 
 ### Building a scoring program
 
-This example uses python.
+This example uses Python 2.7.
 
 `evaluate.py` - is an example that checks that the submission data matches the truth data, which is "Hello World!"
 
