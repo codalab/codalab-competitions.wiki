@@ -6,7 +6,7 @@
 - [Execution priority](#execution-priority)
 - [Arguments](#arguments)
 
-
+[[images/ingestion.png]]
 
 ## What is an ingestion program?
 
