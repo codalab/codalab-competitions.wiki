@@ -1,4 +1,4 @@
-# Using an Ingestion Program
+# Ingestion Program
 
 - [What is an ingestion program?](#what-is-an-ingestion-program)
 - [Result submission challenges](#result-submission-challenges)
