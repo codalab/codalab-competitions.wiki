@@ -26,8 +26,8 @@ The public instance of Codalab may be used to organize research or education com
    * [Sample Competitions](https://github.com/codalab/competition-examples)
    * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
    * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
-   * [Building a Scoring Program for a Competition](User_Building-a-Scoring-Program-for-a-Competition)
-   * [All Codalab competition attributes](Organizer_Codalab-competition-YAML-definition-language).
+   * [Building a Scoring Program](User_Building-a-Scoring-Program-for-a-Competition)
+   * [All competition features](Organizer_Codalab-competition-YAML-definition-language) in the YAML configuration file and the editor.
 * [Running a Competition](User_Running-a-Competition).
 * [Managing your datasets and programs](User_Dataset-Management): you can make "hot changes" to datasets and ingestion or scoring programs during the competition!
 * Enabling...
