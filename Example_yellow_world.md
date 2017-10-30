@@ -1,6 +1,6 @@
 ## Hello World competition
 
-This is a very simple example of competition with result submission. 
+This is a very simple example of competition with result submission (and how to turn it into a code submission challenge by adding an ingestion program). 
 * [View the competition](https://competitions.codalab.org/competitions/17557)
 * [View the competition bundle](https://github.com/codalab/competition-examples/tree/master/basic-competition-bundles/Yellow_world)
 * [Download the competition bundle](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Yellow_world/yellow_world_competition_bundle.zip)
@@ -76,10 +76,13 @@ for a competition.
 
 ### Building an ingestion program
 
-We give an example of [Ingestion Program](https://github.com/codalab/codalab/wiki/User_Building-an-Ingestion-Program-for-a-Competition).
+To turn this result submission competition into a code submission competition, we give an example of [Ingestion Program](https://github.com/codalab/codalab/wiki/User_Building-an-Ingestion-Program-for-a-Competition).
+
+WARNING: Code submission may result in a lot of computational load on our servers. Before doing that [contact us](mailto:codalab@chalearn.org) or learn how to [set up your own compute workers](https://github.com/codalab/codalab-competitions/wiki/User_Using-your-own-compute-workers).
 
 * Download the example of [ingestion program](https://github.com/codalab/competition-examples/tree/master/basic-competition-bundles/Yellow_world/ingestion_program)
 * Upload ingestion_program.zip to My Competitions>My datasets>Create dataset (choose type: ingestion program)
 go to the editor and uncheck "Results Scoring Only", then select in the ingestion program menu the ingestion program you just uloaded.
 * submit the sample code: submission_4_ingestion.zip
-For another example of code submission, see the Compute Pi competition.
+
+For another example of code submission without ingestion program, see the [Compute Pi competition](Example_compute_pi).
