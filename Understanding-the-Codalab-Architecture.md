@@ -1,5 +1,17 @@
-This page will explain to organizers the architecture of Codalab V1.5.
+This page explains to organizers and developers the architecture of Codalab V1.5 and the third party software it relies upon. Organizers can limit themselves to reading the overview.
+- [Overview](#overview)
+- [Docker](#docker)
+- [Django](#django)
+- [MySQL](#mysql)
+- [RabbitMQ](#rabbitmq)
+- [Celery](#celery)
+- [Nginx](#nginx)
+- [Storage](#storage)
 
+
+![Codalab architecture](https://github.com/codalab/codalab-competitions/blob/develop/docs/img/architecture_sketch.jpg)
+
+### Overview
 Codalab consist in a front-end and a number of back-end service (see figure). The front-end uses the Django framework and interfaces with the users via a web server. Django communicates with the backend services:
 * Database
 * Task broker (rabbit MQ), which dispatches code to be executed to a number of compute workers:
@@ -8,15 +20,8 @@ Codalab consist in a front-end and a number of back-end service (see figure). Th
    - Organizer-supplied compute workers: private workers.
 
 Organizers can:
-* [Create their own queue and attach workers](User_Using-your-own-compute-workers) i.e. have their own private "back-end".
+* [Create their own queue and attach workers](User_Using-your-own-compute-workers) i.e. have their own private "back-end". When you create a queue, you can re-direct the submissions of your competitions to compute workers of your choice. You can attach several workers to the same queue, but each competition has a single queue. You can attach multiple competitions to the same queue. You can share your queue with other organizers or keep it private.
 * Run an entire Codalab instance of their own with a [preconfigured AMI](codalab-competitions/wiki/Codalab-AMI) or [from scratch](Setup-Local-Competitions) -- should not be necessary for most users, particularly because they can customize their front end WITHOUT running their own front-end server.
-
-![Codalab architecture](https://github.com/codalab/codalab-competitions/blob/develop/docs/img/architecture_sketch.jpg)
-
-<h1>Codalab Competitions architecture</h1>
-
-[[https://github.com/codalab/codalab-competitions/blob/develop/docs/img/architecture_sketch.jpg|alt=Architecture Overview]]
-
 
 ### Docker
 
@@ -79,3 +84,5 @@ and handle huge influxes of traffic if we need to.
 All competitions, submissions, input data, submission results, logos, etc. are stored remotely either on [Amazon S3](https://aws.amazon.com/s3) or [Microsoft Azure Storage](https://azure.microsoft.com/en-us/services/storage/).
 
 Data is typically passed around via URLs with signatures instead of streaming the actual data. This makes it more simple for a competition organizer to, for example, download competition data without having to share Codalab's storage keys.
+
+This is how you configure [Storage](Storage).
