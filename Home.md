@@ -34,9 +34,9 @@ The public instance of Codalab may be used to organize research or education com
    1. [Large datasets](https://github.com/codalab/codalab-competitions/wiki/My-Datasets)
    1. [Forum](Organizer_Forum)
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
+   1. [Special leaderboard features](Organizer_Leaderboard) and public submissions.
    1. [Automatic code forward](https://github.com/codalab/codalab-competitions/wiki/User_Enable-Auto-Submit-Phase-Migration): The last submission of one phase becomes the first one of the next phase.
-   1. [Detailed results page](User_DetailedResultsPage)
-   1. [Coopetitions](User_Tracking-Competition-History)
+   1. [Audit trail](User_Tracking-Competition-History)
 * [Contacting your participants](User_Notifications)
 * Customizing your website:
    * Single competition view [coming soon with v1.5]
