@@ -1,3 +1,7 @@
+## Contents
+- [Leaderboard nuts and bolts](#Leaderboard-nuts-and-bolts)
+- [Public submissions](#Public-submissions)
+
 # Leaderboard nuts and bolts
 
 The Codalab leaderboard offers many features to display competition results. It can be configured to display results on multiple datasets, show execution time, show rank on all scores, etc. etc. This page will help you out... To view it, click "Results":
