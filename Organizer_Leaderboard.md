@@ -69,7 +69,7 @@ The leaderboard does not show all the decimals, it will limit itself to the numb
 
 [[images/leaderboard.png]]
 
-### Leaderboard features
+### 2. Leaderboard features
 
 Several features can be enabled via the [YAML file](Organizer_Codalab-competition-YAML-definition-language) or the editor. To enter the editor, go to your competition and click "Edit":
 [[images/edit_challenge.png]]
