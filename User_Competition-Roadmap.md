@@ -55,7 +55,7 @@ There are several kinds of data an organizer can provide in each phase:
 - **Input data**: Data used as input to the participants' code, in a code submission competition.
 - **Reference data**: The "solution" of the problem, visible only to the scoring program.
 The data format can freely be chosen by the organizers.
-
+Codalab lets you either include data in your competition bundle (as zip files) or upload data in My Competitions>My Datasets, then reference the datasets from your YAML configuration file. You can also swtich dataset on-the-fly while your competition is running by re-uploading a dataset and select the new version via the competition editor. [See details](My-Datasets).
 
 ### Creating an Ingestion Program
 The ingestion program receives the submission of participants. You do not necessarily need to write one. Codalab provides a default ingestion program with the following behavior, depending on the type of submission made by the participant:
@@ -66,7 +66,7 @@ Each phase may have a different ingestion program. Scenarios in which you may wa
 - You want participants to submit libraries of functions rather than executables (the ingestion program will then run them with a main function, which is the same for all participants). This allows you to use, for example, the same program to read data for everybody or to call the library functions in cross-validation loops.
 - You organize active learning, query learning, time series prediction, or reinforcement learning competitions in which the code of the participants get progressively exposed to data in an interactive way.
 
-For more information see [Building an Ingestion Program for a Competition](https://github.com/codalab/codalab/wiki/User_Building-an-Ingestion-Program-for-a-Competition).
+For more information see [Building an Ingestion Program for a Competition](User_Building-an-Ingestion-Program-for-a-Competition).
 
 ### Creating a Scoring Program
 The scoring program evaluates the participants' submissions, comparing each submission with a set of reference data (solution), and then passing the resulting scores to the competition leaderboard ("Results" tab).
