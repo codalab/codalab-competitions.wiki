@@ -91,6 +91,9 @@ We have used a zipfile `dataset.zip` as place holder for possible `public-data` 
 * **Public data**: Data provided for practice purposes, available for download during the development phase.
 * **Input data:** Data fed to the participants' code but the does not leave the platform. Different data can be provided for the feed-back phase and the final test phase.
 
+We also provide:
+* **Reference data**: `reference.zip` is the solution to the problem.
+
 ### Building a scoring program
 
 This example uses Python 2.7.
