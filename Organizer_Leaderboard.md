@@ -1,6 +1,6 @@
 ## Contents
-- [Leaderboard nuts and bolts](#Leaderboard-nuts-and-bolts)
-- [Public submissions](#Public-submissions)
+- [Leaderboard nuts and bolts](#leaderboard-nuts-and-bolts)
+- [Public submissions](#public-submissions)
 
 # Leaderboard nuts and bolts
 
