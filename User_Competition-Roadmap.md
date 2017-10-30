@@ -57,7 +57,7 @@ There are several kinds of data an organizer can provide in each phase:
 
 The data format can freely be chosen by the organizers.
 
-Codalab lets you either include data in your competition bundle (as zip files) or upload data in My Competitions>My Datasets, then reference the datasets from your YAML configuration file. You can also swtich dataset on-the-fly while your competition is running by re-uploading a dataset and select the new version via the competition editor. [See details](My-Datasets).
+Codalab lets you either include data in your competition bundle (as zip files) or upload data in My Competitions>My Datasets, then reference the datasets from your YAML configuration file. You can also switch dataset on-the-fly while your competition is running by re-uploading a dataset and select the new version via the competition editor. [See details](My-Datasets).
 
 ### Creating an Ingestion Program
 The ingestion program receives the submission of participants. You do not necessarily need to write one. Codalab provides a default ingestion program with the following behavior, depending on the type of submission made by the participant:
