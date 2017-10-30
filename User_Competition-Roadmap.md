@@ -54,7 +54,9 @@ There are several kinds of data an organizer can provide in each phase:
 - **Public data**: Data available for download from the competition page. Typically this can be `sample data` in a code submission competition or `labeled training data and unlabeled test data` in a result submission competition.
 - **Input data**: Data used as input to the participants' code, in a code submission competition.
 - **Reference data**: The "solution" of the problem, visible only to the scoring program.
+
 The data format can freely be chosen by the organizers.
+
 Codalab lets you either include data in your competition bundle (as zip files) or upload data in My Competitions>My Datasets, then reference the datasets from your YAML configuration file. You can also swtich dataset on-the-fly while your competition is running by re-uploading a dataset and select the new version via the competition editor. [See details](My-Datasets).
 
 ### Creating an Ingestion Program
