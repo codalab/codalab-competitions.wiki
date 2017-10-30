@@ -9,6 +9,10 @@ This is a very simple example of competition in 2 phases, with either result or 
 * [Download the sample code submission](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Iris/iris_sample_code_submission.zip)
 * [Download the sample result submission](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Iris/iris_sample_result_submission.zip)
 
+It has a special workflow: submissions are made only during the first phase and they are automatically forwarded to the second phase:
+
+[[images/ChaLab_Tutorial.png]]
+
 The competition bundle contains the following files:
 ```
 input_data_1.zip	    The input data (to code submitted by participants); same for both phases    
@@ -138,4 +142,8 @@ You can easily turn this competition into a result submission ONLY competition:
 * In the editor, check the box:
 
 [-] Results Scoring Only
+
+### Generate this example with Chalab
+
+To generate this example with [Chalab](http://chalab.lri.fr), download the examples of [data and code](https://github.com/codalab/competition-examples/tree/master/chalab-examples). You can use this as a template to create new competitions. 
 
