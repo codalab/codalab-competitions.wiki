@@ -35,7 +35,7 @@ html:
     terms: terms_and_conditions.html
     data: data.html
 ```
-2. **Section section**: phases (3 phases in this example)
+2. **Second section**: phases (3 phases in this example)
 ```
 phases:
     1:
