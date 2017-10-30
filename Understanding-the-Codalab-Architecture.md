@@ -1,13 +1,17 @@
-This page will explain to organizers the architecture of Codalab (Sebastien is working on this page).
+This page will explain to organizers the architecture of Codalab V1.5.
 
-It will separate things into front-end and back-end.
-It will explain how, in Section 3 of the manual, the organizers will be taught
-* How to create their own queue and attach workers to it (i.e. have their own private "back-end"): Due sept 18.
-* How to run an entire Codalab instance of their own (should not be necessary for most users, particularly because they can customize their front end WITHOUT running their own front-end server: [WHERE IS THIS DOCUMENTED?](https://github.com/codalab/codalab-competitions/issues/1931) ). Due later.
+Codalab consist in a front-end and a number of back-end service (see figure). The front-end uses the Django framework and interfaces with the users via a web server. Django communicates with the backend services:
+* Database
+* Task broker (rabbit MQ), which dispatches code to be executed to a number of compute workers:
+   - Site worker: executes tasks such as unzipping large files.
+   - Default compute worker: available to everyone; executes participants' submissions and scoring programs.
+   - Organizer-supplied compute workers: private workers.
+
+Organizers can:
+* [Create their own queue and attach workers](User_Using-your-own-compute-workers) i.e. have their own private "back-end".
+* Run an entire Codalab instance of their own with a [preconfigured AMI](codalab-competitions/wiki/Codalab-AMI) or [from scratch](Setup-Local-Competitions) -- should not be necessary for most users, particularly because they can customize their front end WITHOUT running their own front-end server.
 
 ![Codalab architecture](https://github.com/codalab/codalab-competitions/blob/develop/docs/img/architecture_sketch.jpg)
-
-Here is the older version from ReadTheDocs:
 
 <h1>Codalab Competitions architecture</h1>
 
