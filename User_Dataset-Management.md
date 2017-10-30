@@ -11,8 +11,6 @@ When you create a challenge, all datasets (and code) are stored in "My Datasets"
 - [Switching datasets with the editor](switching-datasets-with-the-editor)
 
 ## Quick start
-Codalab provides you with a means of uploading data (and code) in a "private" repository, then reference such resources from your competitions.
-
 When you are logged into Codalab, go to My Competitions>My Datasets>Create Dataset. Fill out the form:
 [[images/my_datasets.png]]
 
