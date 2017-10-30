@@ -116,7 +116,7 @@ Click the plus sign in the last column to access additional links for each compe
 1. At the top of the page, click **My CodaLab**. This will take you to the dashboard.
 1. Click the **Competitions I'm Running** tab.
 1. Click the **Dumps** button for the competition you want to dump. You will get to the dumps page.
-1. Click the button "Create Dump". You are asked whether " URI Keys instead of files". This means that the datasets will not be downloaded if you check this box. The YAML file will point to their URI in [My datasets](My-Datasets).
+1. Click the button "Create Dump". You are asked whether " URI Keys instead of files". This means that the datasets will not be downloaded if you check this box. The YAML file will point to their URI in [My Datasets](User_Dataset-Management).
 1. Once you click "Create competition dump" you have to refresh the page until it it ready and you can download the competition bundle.
 
 
