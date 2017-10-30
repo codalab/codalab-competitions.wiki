@@ -7,7 +7,7 @@ See our [example of coopetition.](https://github.com/codalab/competition-example
 This example uses special features of the leaderboard. The ranking is performed by averaging the prediction performances (averaged over 5 datasets) and the so-called coopetition score (the popularity of the shared submissions as measured by the number of downloads of shared code). 
 
 This is how the "RESULT" leaderboard looks like:
-[[images/images/coopetition_results.png]]
+[[images/coopetition_results.png]]
 
 This is how the "PUBLIC SUBMISSIONS" leaderboard looks like:
 [[images/coopetition_public_submissions.png]]
