@@ -34,17 +34,17 @@ You must supply a so-called "Ingestion Program" that reads data and participants
 
 ## Execution priority
 The following logic is implemented:
-```
-If participant submission has no "metadata" file:
-   treat the submission as a result submission and forward it to the scoring program
-else:
+
+* If participant submission has no "metadata" file:
+   * treat the submission as a result submission and forward it to the scoring program
+* else:
    # treat the submission as a code submission
-   If the organizers did NOT provide an ingestion program:
-       execute the code submission of the participants (according to the command in its metadata file)
-   else: # organizer-supplied ingestion program
-       execute the ingestion program (via its metadata command)
-       execute simultaneously the code submission of the participants (if there is a command in its metadata file)
-```
+   * If the organizers did NOT provide an ingestion program:
+       * execute the code submission of the participants (according to the command in its metadata file)
+   * else: # organizer-supplied ingestion program
+       * execute the ingestion program (via its metadata command)
+       * execute simultaneously the code submission of the participants (if there is a command in its metadata file)
+
 If an ingestion program is supplied by the organizers and the code of the participants is executable, this allows both codes to be run simultaneously and exchange data (input data from the ingestion program to the participant's program and results the other way around). This happens via the `$shared` directory.
 
 [[images/ingestion2.png]]
