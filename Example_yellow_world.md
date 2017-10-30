@@ -71,8 +71,7 @@ This example uses Python 2.7.
 
 `metadata` - this is a file that lists the contents of the program.zip bundle for the CodaLab system.
 
-Once these pieces are assembled they are packages as program.zip which CodaLab can then use to evaluate the submissions
-for a competition.
+Once these pieces are assembled they are packaged as program.zip which CodaLab can then use to evaluate the submissions for a competition.
 
 ### Building an ingestion program
 
