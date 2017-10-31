@@ -9,10 +9,17 @@ Go to the [VM Images](https://console.cloud.google.com/compute/images) page and 
 Before clicking "create" make sure you check "Allow HTTP Traffic" (or HTTPS if you're using SSL).
 
 ### 3. Configure your machine for web access
+- [Opening ports (if you didn't do it when creating instance)](#opening-ports)
 - [Editing .env file](#editing-env-file)
 - [Enabling SSL](#enabling-ssl)
 
 ***
+
+## Opening Ports
+
+1. Click on the instance name on the instance list page
+2. Click the "Edit" button on the top of the page
+3. Scroll to "Firewalls" and check "Allow HTTP Traffic" (or HTTPS if you're using SSL).
 
 
 ## Editing .env file
