@@ -17,10 +17,9 @@ Before clicking "create" make sure you check "Allow HTTP Traffic" (or HTTPS if y
 
 ## Editing .env file
 
-Connect to the server, then:
+Connect to the server (you can do this via your terminal or the SSH button on the instances page), then:
 ```bash
 cd src/codalab-competitions
-git stash
 git pull
 ```
 You should have now the latest version of Codalab.
@@ -30,27 +29,32 @@ ls -la
 ```
 You should see a .env file, which contains the Codalab configuration. You will need to edit that file with your favorite editor (vim comes with Ubuntu. If you need emacs, use `sudo apt-get install emacs`).
 
-Select your machine from your "Instances" menu in the EC2 dashboard and copy the DNS address 'Public DNS (IPv4)'. 
-Edit the .env file: go to the CODALAB_SITE_DOMAIN field and put your DNS, e.g.:
+The default way to access a Google Cloud instance is via the "External IP" which is listed on the instance in the instance list.
+
+![image](https://user-images.githubusercontent.com/2185159/32251879-2f23d490-be50-11e7-9a67-1b7604d11f28.png)
+
+
+Edit the `.env` file: go to the `CODALAB_SITE_DOMAIN` field and put your DNS, e.g.:
 ```bash
-CODALAB_SITE_DOMAIN=ec2-54-153-46-119.us-west-1.compute.amazonaws.com
+CODALAB_SITE_DOMAIN=example.com
 ```
+
 Save the file and exit. Then run:
 
 ```bash
 docker-compose up -d
 ```
-Every time you edit .env file you must restart the services, i.e. run `docker-compose down` then `docker-compose up -d`.
+Every time you edit `.env` file you must restart the services, i.e. run `docker-compose down` then `docker-compose up -d`.
 
-You should be now able to access the codalab website at your DNS, e.g.:
-http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com.
+You should be now able to access the codalab website at your DNS/External IP.
+
 
 # WARNING: Running a server via HTTP is unsafe. To run HTTPS, you need to enable SSL.
 
 ## Enabling SSL
 1. Get a certificate (for free certificates, type `get free ssl certificate` in Google).
 1. To enable SSL, [follow these instructions](SSL).
-1. Make sure that HTTP redirects to HTTPS e.g. http://ec2-54-193-41-242.us-west-1.compute.amazonaws.com redirects to https://ec2-54-193-41-242.us-west-1.compute.amazonaws.com. This should be the default, but double-check.
+1. Make sure that HTTP redirects to HTTPS e.g. `http://example.com` redirects to `https://example.com`. This should be the default, but double-check.
 
 # YOU ARE NOT DONE!
 Now you need to [configure storage](https://github.com/codalab/codalab-competitions/wiki/Storage). Codalab needs cloud storage on AWS or Azure to properly function. Without it, no data can be uploaded/stored/downloaded.
