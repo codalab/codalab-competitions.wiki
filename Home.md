@@ -57,7 +57,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 ### a) RUNNING CODALAB INSTANCE
 * Use a pre-setup image:
     - [AWS Image AMI with Docker/Codalab, Ubuntu](Codalab-AMI)
-    - [Google Cloud Image with Docker/Codalab](Google-Cloud-Image)
+    - [Google Cloud Image with Docker/Codalab, Ubuntu](Google-Cloud-Image)
 
 * (OR, if you do not want to use our AMI) [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
 
