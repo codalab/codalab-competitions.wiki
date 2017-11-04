@@ -10,7 +10,7 @@ To view all currently running containers with docker run ```docker ps```.
 This will return you a list of containers and info about them.
 
 To view a specific container's logs, use ```docker logs -f <container-name>``` where `<container-name>` is the name of
-the container you wish to view. IE: ```docker logs -f django``` to view django logs. The -f flag is for `follow`.
+the container you wish to view. IE: ```docker logs -f django``` to view django logs. The `-f` flag is for `follow`.
 
 To view all logs outputs from the project currently ( *Good for debugging several containers* ) use
 ```docker-compsoe logs -f```. This will stream all logs from all active containers.
@@ -81,11 +81,11 @@ To execute the command use ```python manage.py <command>``` with any appropriate
 Sometimes it is necessary to destroy, and re-create the database. In those cases use the following commands from
 a bash terminal inside the database docker container. IE: ```docker exec -it postgres bash```
 
-```drop <db_name>```
+```dropdb <db_name>```
 
 Removes the database with `<db_name>`
 
-```create <db_name>```
+```createdb <db_name>```
 
 Creates a database with `<db_name>`
 
