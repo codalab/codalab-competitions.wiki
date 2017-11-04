@@ -26,19 +26,24 @@ Then ssh into your machine and run the following commands:
 
  	`$ docker run hello-world`
 
-* Run this command to be able to run many containers at once:
+### If you want to run everything in one line:
 
- 	`$ sudo apt-get install docker-compose`
+Replace `<queue broker url>` in the following command with your `BROKER_URL`
 
-* Clone the Codalab Competitions docker image:
+*Note: this will make a `/tmp/codalab` directory*
 
- 	`$ git clone https://github.com/codalab/codalab-competitions.git`
+```
+mkdir -p /tmp/codalab && docker run \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v /tmp/codalab:/tmp/codalab \
+    --env BROKER_URL=<queue broker url> \
+    ckcollab/competitions-v1-compute-worker:latest
+```
+
+
+### If you want to run using `.env` configuration:
 
 * Create and edit the configuration file `.env`:
-
- 	`$ cd codalab-competitions`
-
- 	`$ cp .env_sample .env`
 
  	`$ vim .env`
 
@@ -52,23 +57,30 @@ To get your key, see next section. **KNOWN BUG**: Sometimes the server IP addres
 
 * Get your worker to start computing (it will start listening to the queue via BROKER_URL and pick up jobs):
 
- 	`$ docker-compose up -d worker_compute`
+*Note: this will make a `/tmp/codalab` directory*
+
+```
+docker run \
+    --env-file .env \
+    -d \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v /tmp/codalab:/tmp/codalab \
+    ckcollab/competitions-v1-compute-worker:latest
+```
+
+* Get the ID of the docker process
+
+ 	`$ docker ps`
 
 * Make a submission to your competition and check logs with to confirm it is working:
 
- 	`$ docker-compose logs -f`
+ 	`$ docker logs -f <DOCKER PS ID>`
 
 * Should you need to change the queue that your compute worker listens to, edit again `.env`, then run:
 
- 	`$ docker-compose down worker_compute`
+ 	`$ docker kill <DOCKER PS ID>`
 
- 	`$ docker-compose up -d worker_compute`
-
-* Should you need to stop your compute worker and re-start it, type:
-
- 	`$ docker-compose stop worker_compute`
-
- 	`$ docker-compose start worker_compute`
+* Then re-run the one line command above.
 
 ## Hooking up a compute worker to a queue
 Go to "Worker Queue Management":
