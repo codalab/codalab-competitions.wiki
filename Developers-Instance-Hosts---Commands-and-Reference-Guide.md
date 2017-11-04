@@ -4,7 +4,6 @@ These are several useful commands you may find helpful for debugging.
 
 ## Docker Commands
 
----
 ### Logging
 
 To view all currently running containers with docker run ```docker ps```.
@@ -84,8 +83,6 @@ To execute the command use ```python manage.py <command>``` with any appropriate
 
 Sometimes it is necessary to destroy, and re-create the database. In those cases use the following commands from
 a bash terminal inside the database docker container. IE: ```docker exec -it postgres bash```
-
----
 
 ```drop <db_name>```
 
