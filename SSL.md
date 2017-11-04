@@ -8,6 +8,7 @@ SSL_CERTIFICATE_KEY=/app/certs/localhost.key
 
 Change your RabbitMQ ports to the SSL versions which are `5671` and `15671`:
 ```bash
+BROKER_URL=pyamqp://rabbit_username:rabbit_password@rabbit:5671//
 RABBITMQ_PORT=5671
 RABBITMQ_MANAGEMENT_PORT=15671
 ```
