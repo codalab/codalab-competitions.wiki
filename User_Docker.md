@@ -1,0 +1,20 @@
+This page is a cheat sheet for participants who want to run their code in their own docker. This page is inspired by the other [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly).
+
+Imagine that you want to change/modify the version of Python Codalab competition used by default `codalab/default`, which points right now to [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) a.k.a. `ckcollab/codalab-legacy`.
+
+One way is to:
+1) Install docker. Create a repo e.g. myrepo/codalab
+2) At the prompt, type: `docker run -it -u root ckcollab/codalab-legacy /bin/bash`
+3) The prompt will look like `root@78e82f680994$`, make a note of the container ID e.g. `78e82f680994`. 
+4) Install anything you want at the docker container shell
+5) Exit the shell with `exit`
+6) `docker commit 78e82f680994 myrepo/codalab:legacy` (replace `legacy` by another name or a version number)
+7) `docker login`
+8) `docker push myrepo/codalablegacy`
+
+
+
+
+
+
+
