@@ -81,6 +81,7 @@ Developers should first go through section 2.3.
 * [Code checker](Dev_Code-checkers)
 * [Developer/Instance Host Command & Ref Guide](https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide) 
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/): work in progress, will be ready for v2.
+* [Server list](Server-List)
 
 ## 4) How you can contribute
 
