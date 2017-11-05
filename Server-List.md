@@ -13,4 +13,4 @@
 
 | Server | Which instance does it point to |
 |--------|-------|
-| ssh azureuser@codalab-node1.lri.fr | codalab.lri.fr |
+| codalab-node1.lri.fr | codalab.lri.fr |
