@@ -1,6 +1,7 @@
-WARNING: this page has not been edited recently. It is based on an earlier version of the [Compute Pi example](Example_compute_pi), but it is still useful to understand the basics of building a competition bundle. [Other examples](User_Competition-Roadmap#types-of-competition) can be studied.
-```Nov 6 2017: Avoid underscores in file names or wrapped each reference data/scoring program string my_data.zip with !!python/unicode 'my_data.zip'
-```
+WARNING: This page is based on an earlier version of the [Compute Pi example](Example_compute_pi), but it is still useful to understand the basics of building a competition bundle. [Other examples](User_Competition-Roadmap#types-of-competition) can be studied.
+
+WARNING 2 (Nov 6 2017): Avoid underscores in file names or wrapped each reference data/scoring program string my_data.zip with `!!python/unicode 'my_data.zip'`
+
 
 Building a competition in CodaLab is possible by uploading a Competition Bundle. A Competition Bundle is a zip archive which contains a YAML file that describes the competition. Other assets are included in the zip archive but won't be used unless they are referenced in the competition.yaml file.
 
