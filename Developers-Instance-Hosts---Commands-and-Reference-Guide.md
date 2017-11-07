@@ -95,7 +95,10 @@ Creates a database with `<db_name>`
 
 In the `scripts` directory there are many outdated scripts, however these are useful:
 
-### make_submission.py
+### stress_testing/make_submission.py
+
+Takes a file and participant email, turns it into a new submission through the normal process as if the user submitted it via the form. Optionally a competition ID can be specified, but it defaults to `1` assuming it's a single competition server.
+
 ```
 usage: make_submission.py [-h] [-c COMPETITION]
                           submission_zip participant_email
