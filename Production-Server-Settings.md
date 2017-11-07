@@ -4,7 +4,8 @@ To override settings on your production server, create a `docker-compose.overrid
 
 Add this to your `docker-compose.override.yml`:
 
-```version: '2'
+```
+version: '2'
 services:
   worker_compute:
     command: "/bin/true"
