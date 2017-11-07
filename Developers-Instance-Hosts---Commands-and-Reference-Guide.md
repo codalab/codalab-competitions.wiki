@@ -89,3 +89,22 @@ Removes the database with `<db_name>`
 
 Creates a database with `<db_name>`
 
+
+--
+## Scripts
+
+In the `scripts` directory there are many outdated scripts, however these are useful:
+
+### make_submission.py
+```
+usage: make_submission.py [-h] [-c COMPETITION]
+                          submission_zip participant_email
+
+positional arguments:
+  submission_zip        Submission zip file to use for stressing
+  participant_email     Participant, identified by email address
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -c COMPETITION, --competition COMPETITION
+                        Competition ID, defaults to 1```
