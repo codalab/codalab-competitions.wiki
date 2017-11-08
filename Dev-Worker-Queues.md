@@ -7,12 +7,17 @@ You can add a custom queue here, connect your worker to it, and run submissions 
 ## How do I setup a worker to process submissions?
 
 1. Install on your server [docker](https://docs.docker.com/engine/installation/) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-1. `git clone git@github.com:codalab/codalab-competitions.git && cd codalab-competitions`
-1. Edit `.env` to set `BROKER_URL` to the desired URL from the table below:
+1. Use `BROKER_URL` to the desired URL from the table below:
 [[images/Q4.png]]
-Now your `.env` file should have this line
 
- 	`BROKER_URL=pyamqp://6ad9ac58-88e3-4a22-9be7-6ed5126ef388:40546f9d-0f2e-4413-a6b2-a1d86cad2b30@localhost/37324ab2-ee78-4e8d-a6ee-6089a159d253`.
-**KNOWN BUG**: Sometimes the server IP address or URL is replaced by `localhost`, like in the example above. If you get this, substitute `localhost` by the IP address or URL of your server.
-1. `docker-compose up compute_worker -d`
-1. Make a submission to your competition and check logs with `docker logs -f worker_compute` to confirm it is working
+Replace `<queue broker url>` in the following command with your `BROKER_URL`
+
+*Note: this will make a `/tmp/codalab` directory*
+
+```
+mkdir -p /tmp/codalab && docker run \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v /tmp/codalab:/tmp/codalab \
+    --env BROKER_URL=<queue broker url> \
+    ckcollab/competitions-v1-compute-worker:latest
+```
