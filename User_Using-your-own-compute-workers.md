@@ -37,6 +37,8 @@ mkdir -p /tmp/codalab && docker run \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /tmp/codalab:/tmp/codalab \
     --env BROKER_URL=<queue broker url> \
+    -d \
+    --restart unless-stopped \
     ckcollab/competitions-v1-compute-worker:latest
 ```
 
