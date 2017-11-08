@@ -98,3 +98,6 @@ The phase number
 **automatic-submission**
 
 This will only be passed if `phase.auto_migration` is enabled. If this is an automatic submission (from phase-to-phase migrations) then it will be marked as `true`.
+
+## Detailed results
+It is possible, in addition to `scores.txt` that the scoring program output `scores.html` a file containing detailed results. See [details](https://github.com/codalab/codalab-competitions/wiki/User_DetailedResultsPage).
