@@ -46,8 +46,9 @@ The public instance of Codalab may be used to organize research or education com
 These pages document new features not released yet (Codalab v1.5).
 
 If your competition needs extra computational power, you can easily add to the backend of the public Codalab instance your own server(s) to process participant submissions.
-* [Understanding the Codalab architecture](https://github.com/codalab/codalab-competitions/wiki/Understanding-the-Codalab-Architecture)
-* [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/User_Using-your-own-compute-workers)
+* [Understanding the Codalab architecture](Understanding-the-Codalab-Architecture)
+* [Using your own compute workers](User_Using-your-own-compute-workers)
+* [Protocol for testing queues](Dev_test_queue)
 
 ### 2.3) Organizers who want to run their own instance
 These pages document new features not released yet (Codalab v1.5)
