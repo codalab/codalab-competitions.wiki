@@ -19,7 +19,7 @@ Release notes v1.5:
 ## 2) Organizers
 ### 2.1) Organizers using the public Codalab instance
 
-The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:codalab@chalearn.org): you may have to supplement Codalab with additional computer workers.
+The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:info@codalab.org): you may have to supplement Codalab with additional computer workers.
 * [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
 * [ChaLab Wizard](https://chalab.lri.fr/). For standard users only needing 2-phase competitions with results or code submission, and a single "metric", [see instructions](https://github.com/codalab/chalab/wiki). 
 * [Codalab competition roadmap](User_Competition-Roadmap). For advanced users desiring more flexibility, Codalab competition bundles allow arbitrary number of phases and metrics, use of customized ingestion and scoring programs, and more... 
@@ -96,6 +96,6 @@ Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-im
 
 ## 5) How to contact us
 - The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). See [instructions](Dev_Issue-tracking).
-- In case of emergency, [contact us](mailto:codalab@chalearn.org) directly.
+- In case of emergency, [contact us](mailto:info@codalab.org) directly.
 
 
