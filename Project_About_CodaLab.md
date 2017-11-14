@@ -29,8 +29,8 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
   </tr>
 
   <tr>
-    <td width="200px"><img src="images/sergio_escalera.jpeg" alt="Sergio Escalera" style="max-width:100%;"></td>
-    <td><p><a href="#">Sergio Escalera</a>  is adjunct professor at Universitat Oberta de Catalunya, Aalborg University, and Dalhousie University and a member of the Visual and Computational Learning consolidated research group of Catalonia and a member of the Computer Vision Center at UAB. He is series editor of The Springer Series on Challenges in Machine Learning. He is Editor-in-Chief of American Journal of Intelligent Systems and editorial board member of more than 5 international journals. He is vice-president of ChaLearn Challenges in Machine Learning, leading ChaLearn Looking at People events. </p></td>
+    <td width="200px"><img src="images/sergio_escalera.jpg" alt="Sergio Escalera" style="max-width:100%;"></td>
+    <td><p><a href="http://sergioescalera.com/">Sergio Escalera</a>  is adjunct professor at Universitat Oberta de Catalunya, Aalborg University, and Dalhousie University and a member of the Visual and Computational Learning consolidated research group of Catalonia and a member of the Computer Vision Center at UAB. He is series editor of The Springer Series on Challenges in Machine Learning. He is Editor-in-Chief of American Journal of Intelligent Systems and editorial board member of more than 5 international journals. He is vice-president of ChaLearn Challenges in Machine Learning, leading ChaLearn Looking at People events. </p></td>
   </tr>
 
   <tr>
