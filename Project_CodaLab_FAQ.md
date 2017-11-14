@@ -20,3 +20,9 @@ Yes, you can host your own CodaLab instance on a private or hosted server (e.g. 
 
 ### How can I find out about all competitions organized with Codalab?
 To see a current list of competitions hosted on the public instance of Codalab competitions, go to the [competitions page](http://competitions.codalab.org/competitions/). Currently there is no way of tracking competitions hosted on private instances, but this will come with version 2.
+
+### How does Codalab use dockers?
+When you submit code to the Codalab platform, your code is executed inside a docker container. This environment can be exactly reproduced on your local machine by downloading the corresponding docker image. The Codalab docker environment contains a large number of pre-loaded programs, such as Python. You can download or folk the default image [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) or get it from docker hub:[ckcollab/codalab-legacy](https://hub.docker.com/r/ckcollab/codalab-legacy/).
+If you are new to docker, [follow these instructions](https://docs.docker.com/get-started/) to install docker. 
+
+
