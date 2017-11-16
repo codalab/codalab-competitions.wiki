@@ -1,4 +1,4 @@
-This page is a cheat sheet for participants who want to run their code in their own docker. This page is inspired by the other [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly).
+This page is a cheat sheet for organizer who want to run their competition in their own docker. This page is inspired by the other [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly).
 
 Imagine that you want to change/modify the version of Python Codalab competition used by default `codalab/default`, which points right now to [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) a.k.a. `ckcollab/codalab-legacy`.
 
@@ -10,7 +10,20 @@ One way is to:
 5) Exit the shell with `exit`
 6) `docker commit 78e82f680994 myrepo/codalab:legacy` (replace `legacy` by another name or a version number)
 7) `docker login`
-8) `docker push myrepo/codalablegacy`
+8) `docker push myrepo/codalab:legacy`
+
+Another way is to:
+1) Folk or download [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) from Github.
+2) Put the docker image in a new directory:
+```
+mkdir myrepo
+cp /path/to/docker-codalab-legacy-worker myrepo/codalab
+cd myimage 
+docker build -t myrepo/codalab:legacy .
+```
+Be sure to run the docker build command from within the directory that contains the Dockerfile. 
+3) Push your image to the repo:
+`docker push myrepo/codalab:legacy`
 
 
 
