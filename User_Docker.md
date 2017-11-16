@@ -22,6 +22,7 @@ cd myimage
 docker build -t myrepo/codalab:legacy .
 ```
 Be sure to run the docker build command from within the directory that contains the Dockerfile. 
+
 3) Push your image to the repo:
 `docker push myrepo/codalab:legacy`
 
