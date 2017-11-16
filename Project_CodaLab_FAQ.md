@@ -23,6 +23,6 @@ To see a current list of competitions hosted on the public instance of Codalab c
 
 ### How does Codalab use dockers?
 When you submit code to the Codalab platform, your code is executed inside a docker container. This environment can be exactly reproduced on your local machine by downloading the corresponding docker image. The Codalab docker environment contains a large number of pre-loaded programs, such as Python. You can download or folk the default image [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) or get it from docker hub:[ckcollab/codalab-legacy](https://hub.docker.com/r/ckcollab/codalab-legacy/).
-If you are new to docker, [follow these instructions](https://docs.docker.com/get-started/) to install docker. 
+If you are new to docker, [follow these instructions](https://docs.docker.com/get-started/) to install docker. You can quickly get up and running by following the [cheat sheet](User_Docker). Then specify your new docker in the competition YAML file or the editor. 
 
 
