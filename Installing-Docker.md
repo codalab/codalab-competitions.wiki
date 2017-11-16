@@ -1,10 +1,8 @@
-Every execution on CodaLab (should ideally) happen in a
+Every execution on CodaLab happens in a
 [docker](https://www.docker.com/) container, which provides a standardized
-Linux environment that is lighter-weight than a full virtual machine.
+environment that is lighter-weight than a full virtual machine.
 
-The current official docker image is `codalab/ubuntu`, which consists of
-Ubuntu 14.04 plus some standard packages.  See the [CodaLab docker
-registery](https://registry.hub.docker.com/u/codalab/ubuntu/).
+This page informs you how to install dockers, but it is a little outdated and limited to Ubuntu. You may be better off using directly [these instructions}(https://docs.docker.com/engine/installation/).
 
 # Installing on Ubuntu Linux 14.04
 
