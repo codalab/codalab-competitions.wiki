@@ -5,9 +5,9 @@
 CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on Codalab are **machine learning** (data science) competitions, but Codalab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
 
 Release notes v1.5:
-- **Participants:** can join competition teams; can run their submissions in their own dockers.
-- **Organizers:** can enable/monitor competition teams; can run competitions in their own docker; can launch their own compute workers (to process participants' submissions); can provide an ingestion program to receive/parse participants' submissions; can dump their competition bundle (to save changes made with the editor); can enable "single competition mode".
-- **Developer:** can run Codalab in dockers.
+- **Participants:** can join competition teams.
+- **Organizers:** can enable/monitor competition teams; can run competitions in their own docker; can launch their own compute workers (to process participants' submissions) without needing to run their own Codalab instance; can provide an ingestion program to receive/parse participants' submissions; can dump their competition bundle (to save changes made with the editor); can run their own instance in "single competition mode".
+- **Developers:** can run Codalab in dockers.
 
 ## 1) Participants
 
@@ -39,9 +39,7 @@ The public instance of Codalab may be used to organize research or education com
    1. [Audit trail](User_Tracking-Competition-History)
    1. [Coopetitions](Coopetition)
 * [Contacting your participants](User_Notifications)
-* Customizing your website:
-   * Single competition view [coming soon with v1.5]
-   * [Codalab REST API](User_CompetitionAPI)
+* Accessing Codalab from your own website with [Codalab REST API](User_CompetitionAPI)
 
 ### 2.2) Organizers providing custom "compute workers" 
 These pages document new features not released yet (Codalab v1.5).
