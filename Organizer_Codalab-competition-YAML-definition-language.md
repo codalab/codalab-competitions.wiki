@@ -43,22 +43,19 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 * **max_submissions:** <Total number of submissions per phase allowed>
 * **max_submissions_per_day:** <Maximum number of submissions per day>
 * **is_scoring_only:** <True/False. If true (default) no code submission> **(Results Scoring Only is the name in the editor)**
+* **public_data:** <Zip file. Data downloadable by participants (in Files page)>. New in v1.5.
 * **input_data:** <Zip file. Data fed to submission. No need if is_scoring_only == True>
+* **ingestion_program:** <Zip file. Ingestion program>. New in v1.5.
 * **scoring_program:** <Zip file. Scoring program>
 * **reference_data:** <Zip file. Truth values>
-* **public_data:** <Zip file. Data downloadable by participants (in Files page)>. New in v1.5.
 * **starting_kit:** <Zip file. Sample code downloadable by participants (in Files page)>. New in v1.5.
 * **auto_migration:** <True /False. First submission = last one of previous phase.>
+* **competition_docker_image:** Optionally specify your own docker (default is ckcollab/codalab-legacy:latest, see list in [docker hub](https://hub.docker.com/explore/, or [create your own docker](User_Docker)). New in v1.5.
 
 Some phase properties cannot be specified in the YAML file. However, they are available from the editor:
 - **Leaderboard Mode:** <Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers ("private leaderboard").
 - **Phase never ends:** If checked, the phase does not end at the beginning of the next one. 
 - **If submission beats old score, put submission on leaderboard:** Show best score instead of last score.
-- **Scoring program docker image:** Docker in which the scoring program is run. See list in [docker hub](https://hub.docker.com/explore/).
-- **Default docker image:** Docker in which the participant code is run, if the participants do not supply their own docker.
-- **Disable custom docker image:** Code of participants always run in the default docker.
-- **Ingestion program organizer dataset:** Ingestion program.
-- **Ingestion program docker image:** We need to clarify that.
       
 # Section 3: Leaderboard properties
 This section allows you to configure the leaderboard. Don't panic! For memory:
