@@ -13,8 +13,9 @@ One way is to:
 8) `docker push myrepo/codalab:legacy`
 
 Another way is to:
-1) Folk or download [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) from Github.
-2) Put the docker image in a new directory and modify Dockerfile:
+1) Install docker. Create a repo e.g. myrepo/codalab
+2) Folk or download [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) from Github.
+3) Put the docker image in a new directory and modify Dockerfile:
 ```
 mkdir codalab
 cp /path/to/docker-codalab-legacy-worker/Dockerfile codalab/Dockerfile
@@ -22,12 +23,12 @@ cd codalab
 vim Dockerfile
 ```
 
-3) Build docker:
+4) Build docker:
 `docker build -t myrepo/codalab:legacy .
 `
 Be sure to run the docker build command from within the directory that contains the Dockerfile. 
 
-4) Push your image to the repo:
+5) Push your image to the repo:
 `docker push myrepo/codalab:legacy`
 
 
