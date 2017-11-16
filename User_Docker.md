@@ -14,11 +14,11 @@ One way is to:
 
 Another way is to:
 1) Folk or download [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) from Github.
-2) Put the docker image in a new directory:
+2) Put the docker image in a new directory and modify Dockerfile:
 ```
-mkdir myrepo
-cp /path/to/docker-codalab-legacy-worker myrepo/codalab
-cd myimage 
+mkdir codalab
+cp /path/to/docker-codalab-legacy-worker/Dockerfile codalab/Dockerfile
+cd codalab 
 docker build -t myrepo/codalab:legacy .
 ```
 Be sure to run the docker build command from within the directory that contains the Dockerfile. 
