@@ -1,4 +1,4 @@
-This page is a cheat sheet for organizer who want to run their competition in their own docker. This page is inspired by the other [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly).
+This page is a cheat sheet for organizer who want to run their competition in their own docker. This page is inspired by this [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly).
 
 Imagine that you want to change/modify the version of Python Codalab competition used by default `codalab/default`, which points right now to [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) a.k.a. `ckcollab/codalab-legacy`.
 
