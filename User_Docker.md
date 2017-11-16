@@ -19,11 +19,15 @@ Another way is to:
 mkdir codalab
 cp /path/to/docker-codalab-legacy-worker/Dockerfile codalab/Dockerfile
 cd codalab 
-docker build -t myrepo/codalab:legacy .
+vim Dockerfile
 ```
+
+3) Build docker:
+`docker build -t myrepo/codalab:legacy .
+`
 Be sure to run the docker build command from within the directory that contains the Dockerfile. 
 
-3) Push your image to the repo:
+4) Push your image to the repo:
 `docker push myrepo/codalab:legacy`
 
 
