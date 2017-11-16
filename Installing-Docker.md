@@ -2,7 +2,7 @@ Every execution on CodaLab happens in a
 [docker](https://www.docker.com/) container, which provides a standardized
 environment that is lighter-weight than a full virtual machine.
 
-This page informs you how to install dockers, but it is a little outdated and limited to Ubuntu. You may be better off using directly [these instructions}(https://docs.docker.com/engine/installation/).
+This page informs you how to install dockers, but it is a little outdated. You may be better off using directly [these instructions](https://docs.docker.com/engine/installation/).
 
 # Installing on Ubuntu Linux 14.04
 
