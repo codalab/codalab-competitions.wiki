@@ -12,3 +12,21 @@ services:
 ```
 
 This forces the worker to close instantly instead of running on the web host.
+
+
+### Enable backups
+
+Setup the following cron job to upload a backup of your database to `/backups` on whichever storage you have chosen (AWS S3 or Azure Blob Storage).
+
+Every day at 2:30AM backup the database:
+
+```
+crontab -e
+```
+
+then add this:
+
+```
+30 2 * * * /path/to/codalab-competitions/scripts/pg_dump.py
+```
+
