@@ -6,13 +6,9 @@
 
 ### Enter a competition as organizer on staging server
 
-- Go to a staging server for Codalab v1.5. (for instance: http://13.82.145.119/)
-
-- log in as an organizer or impersonnify as an organizer
-
-- choose a competition you are familiar with
-(for instance: http://13.82.145.119/competitions/9)
-
+- Go to a staging server.
+- log in as an organizer or impersonify as an organizer.
+- choose a competition you are familiar with.
 - to impersonnify the organiser of the competition, click on the transparent button "switch user" on the bottom left of the web page. Choose the name of the organizer of the competition in the list.
 
 ![switch_user-cropped](https://user-images.githubusercontent.com/6131050/30980874-cbef10f6-a482-11e7-866f-de2400f1959e.png)
