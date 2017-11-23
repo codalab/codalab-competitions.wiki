@@ -1,19 +1,17 @@
 # User manual
 
-**IMPORTANT: this manual is under revision; some features will be released shortly for V1.5**
-
 CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on Codalab are **machine learning** (data science) competitions, but Codalab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
 
 Release notes v1.5:
-- **Participants:** can join competition teams.
-- **Organizers:** can enable/monitor competition teams; can run competitions in their own docker; can launch their own compute workers (to process participants' submissions) without needing to run their own Codalab instance; can provide an ingestion program to receive/parse participants' submissions; can dump their competition bundle (to save changes made with the editor); can run their own instance in "single competition mode".
+- **Participants:** can join competition-specific teams.
+- **Organizers:** can enable/monitor competition-specific teams; can run competitions in their own docker; can launch their own compute workers (to process participants' submissions) without needing to run their own Codalab instance; can provide an ingestion program to receive/parse participants' submissions; can dump their competition bundle (to save changes made with the editor); can run their own instance in "single competition mode".
 - **Developers:** can run Codalab in dockers.
 
 ## 1) Participants
 
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
-* [Participating in a Competition](User_Participating-in-a-Competition) [some features like dockers will be released soon, with v1.5]
-* [Joining a Team](User_Teams) [Profile teams available now; Competition teams will be released soon, with v1.5]
+* [Participating in a Competition](User_Participating-in-a-Competition)
+* [Joining a Team](User_Teams)
 * [Frequently Asked Questions (FAQ)](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ)
 
 ## 2) Organizers
@@ -23,9 +21,9 @@ The public instance of Codalab may be used to organize research or education com
 * [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
 * [ChaLab Wizard](https://chalab.lri.fr/). For standard users only needing 2-phase competitions with results or code submission, and a single "metric", [see instructions](https://github.com/codalab/chalab/wiki). 
 * [Codalab competition roadmap](User_Competition-Roadmap). For advanced users desiring more flexibility, Codalab competition bundles allow arbitrary number of phases and metrics, use of customized ingestion and scoring programs, and more... 
-   * [Sample Competitions](https://github.com/codalab/competition-examples) [Except to Yellow World, the other basic competitions are now updated for v1.5]
+   * [Sample Competitions](https://github.com/codalab/competition-examples) 
    * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
-   * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) [Upcoming for v1.5 only]
+   * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) 
    * [Building a Scoring Program](User_Building-a-Scoring-Program-for-a-Competition)
    * [All competition features](Organizer_Codalab-competition-YAML-definition-language) in the YAML configuration file and the editor.
    * [Running a Competition](User_Running-a-Competition).
@@ -35,23 +33,19 @@ The public instance of Codalab may be used to organize research or education com
    1. [Teams](https://github.com/codalab/codalab-competitions/wiki/Organizer_Teams)
    1. [Leaderboard features](Organizer_Leaderboard) and public submissions.
    1. [Automatic code forward](https://github.com/codalab/codalab-competitions/wiki/User_Enable-Auto-Submit-Phase-Migration): The last submission of one phase becomes the first one of the next phase.
-   1. [Dockers](User_Docker): Run your competition in a specific docker [new in v1.5]
+   1. [Dockers](User_Docker): Run your competition in a specific docker.
    1. [Audit trail](User_Tracking-Competition-History)
    1. [Coopetitions](Coopetition)
 * [Contacting your participants](User_Notifications)
 * Accessing Codalab from your own website with [Codalab REST API](User_CompetitionAPI)
 
 ### 2.2) Organizers providing custom "compute workers" 
-These pages document new features not released yet (Codalab v1.5).
-
 If your competition needs extra computational power, you can easily add to the backend of the public Codalab instance your own server(s) to process participant submissions.
 * [Understanding the Codalab architecture](Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](User_Using-your-own-compute-workers)
 * [Protocol for testing queues](Dev_test_queue)
 
 ### 2.3) Organizers who want to run their own instance
-These pages document new features not released yet (Codalab v1.5)
-
 This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
 
 ### a) RUNNING CODALAB INSTANCE
