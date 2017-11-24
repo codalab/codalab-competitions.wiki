@@ -95,4 +95,4 @@ Warning: OLD WAY OF representing public data, you should use `public-data` inste
 1. Scroll to the phase you want to modify and you can select a new `public_data`, `input_data`, `reference_data`, `ingestion_program`, or `scoring_program` from datasets you have uploaded.
 1. Click "Save" to complete 
 
-*NOTE: You cannot change Dataset entries without uploading a new `competition.yaml`, this is a limitation of the current Competition Edit Form*
+*NOTE: You cannot change Dataset entries with uploading a new `competition.yaml`, this is a limitation of the current Competition Edit Form*
