@@ -1,4 +1,4 @@
-If you are a developer and want to help build CodaLab, this page will explain how to to get started.
+If you are a developer and want to help build CodaLab, this page will explain how to get started.
 
 ## Installing Prerequisites for MacOS
 
