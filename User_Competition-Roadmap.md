@@ -1,5 +1,5 @@
 # Competition Roadmap
-This document is for potential competition organizers. It provides an overview of how competitions work, and describes the processes involved in creating and running CodaLab competitions. 
+This document is for potential competition organizers. It provides an overview of how competitions work, and describes the processes involved in creating and running CodaLab competitions. Beginners might want to user the [ChaLab](https://chalab.lri.fr/) wizard.
 
 ## Contents
 - [How Competitions Work](#how-competitions-work)
