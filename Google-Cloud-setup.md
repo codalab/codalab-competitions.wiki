@@ -92,3 +92,8 @@ docker-compose up -d
 ```
 
 You now have a compute worker and website all in one box. [You probably want to disable the compute worker for production.](https://github.com/codalab/codalab-competitions/wiki/Production-Server-Settings#disable-compute-worker-from-running-on-web-machine)
+
+If there are any problems, try a restart:
+```
+docker-compose restart
+```
