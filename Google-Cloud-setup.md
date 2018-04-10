@@ -28,8 +28,9 @@ $ cp .env_sample .env
 
 Make sure your VM has the relevant ports open:
 
-* `RABBITMQ_PORT` (if you will have remote workers connect to this queue)
 * `SSL_PORT`
+* `RABBITMQ_PORT` (if you will have remote workers connect to this queue)
+* `FLOWER_PORT` (if you want to view Flower logs to debug queues)
 
 
 # Storage
