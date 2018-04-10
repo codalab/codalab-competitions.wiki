@@ -97,3 +97,11 @@ If there are any problems, try a restart:
 ```
 docker-compose restart
 ```
+
+# Create a superuser
+
+To administrate the server, you can create a superuser:
+
+```bash
+$ docker exec -it django python manage.py createsuperuser
+```
