@@ -1,9 +1,11 @@
 **NOTE:** This is a very simple setup
 
 
-# VM
+# Setting up Virtual Machine
 
-Setup your VM with `docker` and `docker-compose`, you can do this quickly with:
+From a fresh VM...
+
+Setup `docker`, you can do this quickly with:
 
 ```bash
 $ curl https://get.docker.com | sudo sh
@@ -14,7 +16,9 @@ $ sudo usermod -aG docker $USER
 Checkout the repo on the `google-cloud-storage` branch and prepare configuration:
 
 ```bash
-$ git clone https://github.com/codalab/codalab-competitions.git
+$ sudo apt-get install git python-pip -y
+$ sudo pip install docker-compose
+$ git clone https://github.com/codalab/codalab-competitions.git 
 $ cd codalab-competitions
 $ git checkout google-cloud-storage
 $ cp .env_sample .env
@@ -24,7 +28,7 @@ $ cp .env_sample .env
 
 Make sure your VM has the relevant ports open:
 
-* `RABBITMQ_PORT`
+* `RABBITMQ_PORT` (if you will have remote workers connect to this queue)
 * `SSL_PORT`
 
 
@@ -79,3 +83,11 @@ This assumes your `google-storage-api.json` api credentials are in the `<project
 [SSL](https://github.com/codalab/codalab-competitions/wiki/SSL)
 
 [Email](https://github.com/codalab/codalab-competitions/wiki/E-mail-notifications)
+
+# Start the server
+
+```
+docker-compose up -d
+```
+
+You now have a compute worker and website all in one box. [You probably want to disable the compute worker for production.](https://github.com/codalab/codalab-competitions/wiki/Production-Server-Settings#disable-compute-worker-from-running-on-web-machine)
