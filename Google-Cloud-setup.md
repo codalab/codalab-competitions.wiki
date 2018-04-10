@@ -1,15 +1,40 @@
-**NOTE:** You need to be on the `google-cloud-storage` branch to use Google Cloud Storage
+**NOTE:** This is a very simple setup
 
 
+# VM
 
-# Storage setup
+Setup your VM with `docker` and `docker-compose`, you can do this quickly with:
+
+```bash
+$ curl https://get.docker.com | sudo sh
+$ sudo usermod -aG docker $USER
+```
+
+Checkout the repo on the `google-cloud-storage` branch and prepare configuration:
+
+```bash
+$ git clone https://github.com/codalab/codalab-competitions.git
+$ cd codalab-competitions
+$ git checkout google-cloud-storage
+$ cp .env_sample .env
+```
+
+# Ports
+
+Make sure your VM has the relevant ports open:
+
+* `RABBITMQ_PORT`
+* `SSL_PORT`
+
+
+# Storage
 
 Create 2 buckets, 1 public and 1 private, for example:
 
 * `coda-private`
 * `coda-public`
 
-## `coda-private`
+### `coda-private`
 
 Set bucket permissions so it is not publicly readable.
 
@@ -27,16 +52,16 @@ Set this CORS configuration:
 ]
 ```
 
-## `coda-public`
+### `coda-public`
 
 Set the public to publicly readable by all users:
 
 ![image](https://user-images.githubusercontent.com/2185159/38580026-b7f75530-3cbd-11e8-8817-ace0ac8703a2.png)
 
 
-# Configure the project
+### Configure `.env`
 
-Add these lines to your `.env`, replacing any other storage configuration:
+Configure these lines in your `.env`
 
 ```bash
 # Google Cloud Storage
@@ -47,3 +72,9 @@ GOOGLE_APPLICATION_CREDENTIALS=/app/certs/google-storage-api.json
 ```
 
 This assumes your `google-storage-api.json` api credentials are in the `<project root>/certs` directory.
+
+# More:
+
+[SSL](https://github.com/codalab/codalab-competitions/wiki/SSL)
+
+[Email](https://github.com/codalab/codalab-competitions/wiki/E-mail-notifications)
