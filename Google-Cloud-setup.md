@@ -21,6 +21,8 @@ $ sudo pip install docker-compose
 $ git clone https://github.com/codalab/codalab-competitions.git 
 $ cd codalab-competitions
 $ git checkout google-cloud-storage
+
+# FOR PRODUCTION YOU SHOULD USE .env_production_sample instead of .env_sample !!!
 $ cp .env_sample .env
 ```
 
