@@ -18,7 +18,8 @@ Set this CORS configuration:
         "method": ["GET", "PUT", "OPTIONS", "HEAD"],
         "maxAgeSeconds": 3600
     }
-]```
+]
+```
 
 ## `coda-public`
 
