@@ -8,6 +8,7 @@ Setup your VM with `docker` and `docker-compose`, you can do this quickly with:
 ```bash
 $ curl https://get.docker.com | sudo sh
 $ sudo usermod -aG docker $USER
+# and then re-login
 ```
 
 Checkout the repo on the `google-cloud-storage` branch and prepare configuration:
