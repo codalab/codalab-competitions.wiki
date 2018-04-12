@@ -39,7 +39,7 @@ mkdir -p /tmp/codalab && docker run \
     --env BROKER_URL=<queue broker url> \
     -d \
     --restart unless-stopped \
-    ckcollab/competitions-v1-compute-worker:latest
+    codalab/competitions-v1-compute-worker:latest
 ```
 
 
@@ -67,7 +67,7 @@ docker run \
     -d \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /tmp/codalab:/tmp/codalab \
-    ckcollab/competitions-v1-compute-worker:latest
+    codalab/competitions-v1-compute-worker:latest
 ```
 
 * Get the ID of the docker process
