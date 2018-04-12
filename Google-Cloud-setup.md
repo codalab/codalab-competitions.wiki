@@ -108,3 +108,7 @@ To administrate the server, you can create a superuser:
 ```bash
 $ docker exec -it django python manage.py createsuperuser
 ```
+
+# Create a compute worker
+
+See the [Using your own compute workers](https://github.com/codalab/codalab-competitions/wiki/User_Using-your-own-compute-workers) section
