@@ -70,7 +70,7 @@ Set the public to publicly readable by all users:
 
 ### Configure `.env`
 
-Configure these lines in your `.env`
+Configure these lines in your `.env`, at least:
 
 ```bash
 # Google Cloud Storage
@@ -78,6 +78,9 @@ DEFAULT_FILE_STORAGE=apps.web.storage.CodalabGoogleCloudStorage
 GS_PUBLIC_BUCKET_NAME=coda-public
 GS_PRIVATE_BUCKET_NAME=coda-private
 GOOGLE_APPLICATION_CREDENTIALS=/app/certs/google-storage-api.json
+
+# Your domain
+CODALAB_SITE_DOMAIN=example.com
 ```
 
 This assumes your `google-storage-api.json` api credentials are in the `<project root>/certs` directory.
