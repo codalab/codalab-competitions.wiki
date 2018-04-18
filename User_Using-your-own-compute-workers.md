@@ -65,6 +65,7 @@ To get your key, see next section. **KNOWN BUG**: Sometimes the server IP addres
 docker run \
     --env-file .env \
     -d \
+    --restart unless-stopped \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /tmp/codalab:/tmp/codalab \
     codalab/competitions-v1-compute-worker:latest
