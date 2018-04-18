@@ -13,6 +13,14 @@ services:
 
 This forces the worker to close instantly instead of running on the web host.
 
+### More gunicorn HTTP workers
+
+Up the workers in your `.env` to 32 like so:
+
+```
+WEB_CONCURRENCY=32
+```
+
 
 ### Enable backups
 
