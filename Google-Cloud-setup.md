@@ -87,9 +87,13 @@ This assumes your `google-storage-api.json` api credentials are in the `<project
 
 # More:
 
+You'll want to set these up as well:
+
 [SSL](https://github.com/codalab/codalab-competitions/wiki/SSL)
 
 [Email](https://github.com/codalab/codalab-competitions/wiki/E-mail-notifications)
+
+[Additional production settings -- at least more gunicorn workers and turn off local compute worker](https://github.com/codalab/codalab-competitions/wiki/Production-Server-Settings)
 
 # Start the server
 
