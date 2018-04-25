@@ -48,7 +48,7 @@ Create 2 buckets, 1 public and 1 private, for example:
 Set bucket permissions so it is not publicly readable.
 
 
-Set this CORS configuration:
+Set this CORS configuration via [`gsutil`](https://cloud.google.com/storage/docs/configuring-cors):
 
 ```json
 [
