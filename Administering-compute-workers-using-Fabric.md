@@ -1,0 +1,40 @@
+First you need to `pip install fabric` and clone this git repository, then go to the `codalab` directory, something like this:
+
+```bash
+$ pip install fabric
+$ git clone git@github.com:codalab/codalab-competitions.git
+$ cd codalab-competitions/codalab
+```
+
+Then you have access to these commands:
+
+Command | Description
+--- | ---
+compute_worker_init | Initializes compute worker by installing docker and the compute worker image 
+compute_worker_update | Updates compute workers to latest docker image 
+compute_worker_update_docker | Updates base docker installation version to latest 
+compute_worker_docker_restart | Restarts docker 
+compute_worker_kill | Kills compute worker 
+compute_worker_restart | Restarts compute worker 
+compute_worker_run | Runs the actual compute worker. 
+compute_worker_status | Prints out `docker ps` for each worker
+
+You have to pass a list of servers, which you can define in the `codalab/server_config.yaml` file directly next to `codalab/fabfile.py`
+
+For example:
+
+```yaml
+my_workers:
+  hosts:
+    - ubuntu@1.2.3.4
+    - ubuntu@3.4.5.6
+```
+
+And you could start up fresh workers like so:
+
+```
+# Initialize all of the workers with Docker -- the "True" here is for SSL
+$ fab hosts:my_workers compute_worker_init:pyamqp://secrets@competitions.codalab.org/c33dd8e9,True 
+# Run the worker to listen for jobs
+$ fab compute_worker_run
+```
