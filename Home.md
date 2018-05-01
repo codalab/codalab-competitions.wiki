@@ -45,6 +45,7 @@ If your competition needs extra computational power, you can easily add to the b
 * [Understanding the Codalab architecture](Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](User_Using-your-own-compute-workers)
 * [Protocol for testing queues](Dev_test_queue)
+* [Administering compute workers using Fabric](Administering-compute-workers-using-Fabric)
 
 ### 2.3) Organizers who want to run their own instance
 This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
