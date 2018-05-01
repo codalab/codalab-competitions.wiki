@@ -1,3 +1,5 @@
+# Setup
+
 First you need to `pip install fabric` and clone this git repository, then go to the `codalab` directory, something like this:
 
 ```bash
@@ -6,7 +8,8 @@ $ git clone git@github.com:codalab/codalab-competitions.git
 $ cd codalab-competitions/codalab
 ```
 
-Then you have access to these commands:
+# Commands
+
 
 Command | Description
 --- | ---
@@ -36,5 +39,5 @@ And you could start up fresh workers like so:
 # Initialize all of the workers with Docker -- the "True" here is for SSL
 $ fab hosts:my_workers compute_worker_init:pyamqp://secrets@competitions.codalab.org/c33dd8e9,True 
 # Run the worker to listen for jobs
-$ fab compute_worker_run
+$ fab hosts:my_workers compute_worker_run
 ```
