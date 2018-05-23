@@ -68,7 +68,7 @@ command: python $ingestion_program/test.py $ingestion_program $input $output $hi
 - $output: output directory (where predictions are written).
 - $hidden: reference data directory.
 - $shared: directory shared with the participant's code (which is executed simultaneously).
-- $submission_program: directory of the code submitted by the participants.
+- $submission_program: directory of the code being ran -- if this is during the scoring phase, it will be the scoring program
 
 ### participant's submission:
 ```
