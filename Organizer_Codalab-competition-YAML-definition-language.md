@@ -51,11 +51,11 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 * **reference_data:** <Zip file. Truth values>
 * **starting_kit:** <Zip file. Sample code downloadable by participants (in Files page)>. New in v1.5.
 * **auto_migration:** <True /False. First submission = last one of previous phase.>
+* **phase_never_ends:** <True /False. If checked, the phase does not end at the beginning of the next one.> 
+* **force_best_submission_to_leaderboard:** <True /False. If True, if submission beats old score, put submission on leaderboard>
 
 Some phase properties cannot be specified in the YAML file. However, they are available from the editor:
 - **Leaderboard Mode:** <Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers ("private leaderboard").
-- **Phase never ends:** If checked, the phase does not end at the beginning of the next one. 
-- **If submission beats old score, put submission on leaderboard:** Show best score instead of last score.
       
 # Section 3: Leaderboard properties
 This section allows you to configure the leaderboard. Don't panic! For memory:
