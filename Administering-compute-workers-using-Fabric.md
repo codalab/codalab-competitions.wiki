@@ -1,11 +1,13 @@
 # Setup
 
-First you need to `pip install fabric` and clone this git repository, then go to the `codalab` directory, something like this:
+You'll need Python2.7 installed to run Fabric (server administration tool)
+
+Clone the repo and install requirements:
 
 ```bash
-$ pip install fabric
 $ git clone git@github.com:codalab/codalab-competitions.git
 $ cd codalab-competitions/codalab
+$ pip install fabric -r requirements/common.txt
 ```
 
 # Commands
