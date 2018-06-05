@@ -31,6 +31,12 @@ $ fab hosts:my_workers compute_worker_init:pyamqp://secrets@competitions.codalab
 $ fab hosts:my_workers compute_worker_run
 ```
 
+Then you can check their status:
+
+```
+fab hosts:my_new_server_group compute_worker_status
+```
+
 # Commands
 
 
