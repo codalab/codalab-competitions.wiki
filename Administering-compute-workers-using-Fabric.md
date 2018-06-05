@@ -15,7 +15,7 @@ $ pip install fabric -r requirements/common.txt
 
 Command | Arguments | Description
 --- | --- | ---
-`compute_worker_init` | `connection_string[,ssl_flag]` | Initializes compute worker by installing docker and the compute worker image, pointing at the given `connection_string` and using SSL if the flag is set
+`compute_worker_init` | `queue_url[,ssl_flag]` | Initializes compute worker by installing docker and the compute worker image, pointing at the given `queue_url` and using SSL if the flag is set
 `compute_worker_update` |  | Updates compute workers to latest docker image
 `compute_worker_update_docker` |  | Updates base docker installation version to latest
 `compute_worker_docker_restart` |  | Restarts docker
