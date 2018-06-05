@@ -7,6 +7,7 @@ Clone the repo and install requirements:
 ```bash
 $ git clone git@github.com:codalab/codalab-competitions.git
 $ cd codalab-competitions/codalab
+# Preferably do this in a Python virtual environment!
 $ pip install fabric -r requirements/common.txt
 ```
 
