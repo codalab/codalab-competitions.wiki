@@ -11,21 +11,7 @@ $ cd codalab-competitions/codalab
 $ pip install fabric -r requirements/common.txt
 ```
 
-# Commands
-
-
-Command | Arguments | Description
---- | --- | ---
-`compute_worker_init` | `queue_url[,ssl_flag]` | Initializes compute worker by installing docker and the compute worker image, pointing at the given `queue_url` and using SSL if the flag is set
-`compute_worker_update` |  | Updates compute workers to latest docker image
-`compute_worker_update_docker` |  | Updates base docker installation version to latest
-`compute_worker_docker_restart` |  | Restarts docker
-`compute_worker_kill` |  | Kills compute worker
-`compute_worker_restart` |  | Restarts compute worker
-`compute_worker_run` |  | Runs the actual compute worker.
-`compute_worker_status` |  | Prints out `docker ps` for each worker
-
-You have to pass a list of servers, which you can define in the `codalab/server_config.yaml` file directly next to `codalab/fabfile.py`
+To use Fabric we must pass it a list of servers. You can define the servers in the `codalab/server_config.yaml` file directly next to `codalab/fabfile.py`
 
 For example:
 
@@ -44,3 +30,18 @@ $ fab hosts:my_workers compute_worker_init:pyamqp://secrets@competitions.codalab
 # Run the worker to listen for jobs
 $ fab hosts:my_workers compute_worker_run
 ```
+
+# Commands
+
+
+Command | Arguments | Description
+--- | --- | ---
+`compute_worker_init` | `queue_url[,ssl_flag]` | Initializes compute worker by installing docker and the compute worker image, pointing at the given `queue_url` and using SSL if the flag is set
+`compute_worker_update` |  | Updates compute workers to latest docker image
+`compute_worker_update_docker` |  | Updates base docker installation version to latest
+`compute_worker_docker_restart` |  | Restarts docker
+`compute_worker_kill` |  | Kills compute worker
+`compute_worker_restart` |  | Restarts compute worker
+`compute_worker_run` |  | Runs the actual compute worker.
+`compute_worker_status` |  | Prints out `docker ps` for each worker
+
