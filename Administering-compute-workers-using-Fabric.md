@@ -7,6 +7,7 @@ Clone the repo and install requirements:
 ```bash
 $ git clone git@github.com:codalab/codalab-competitions.git
 $ cd codalab-competitions/codalab
+
 # Preferably do this in a Python virtual environment!
 $ pip install fabric -r requirements/common.txt
 ```
@@ -27,6 +28,7 @@ And you could start up fresh workers like so:
 ```
 # Initialize all of the workers with Docker -- the "True" here is for SSL
 $ fab hosts:my_workers compute_worker_init:pyamqp://secrets@competitions.codalab.org/c33dd8e9,True 
+
 # Run the worker to listen for jobs
 $ fab hosts:my_workers compute_worker_run
 ```
