@@ -1,3 +1,6 @@
+This section is for server administrators who may be setting up compute workers (machines that process submissions) for Codalab competitions. Competitions run on queues of submissions, these workers will listen to those queues. We'll be using Fabric to log into each machine and point the worker to the right queue.
+
+
 # Setup
 
 You'll need Python2.7 installed to run Fabric (server administration tool)
