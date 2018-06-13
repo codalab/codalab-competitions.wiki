@@ -12,7 +12,8 @@ The following settings are available on your profile for receiving emails from a
 
 ### Organizer direct message updates
 
-- Receive email updates/notifications sent out by competition organizers through Codalab. Also as an organizer, receive updates about new forum threads.
+- Receive email updates/notifications sent out by competition organizers through Codalab.
+- Also as an organizer, receive updates about new forum threads.
 
 ### Email on submission finished successfully
 
