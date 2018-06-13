@@ -10,6 +10,7 @@ Release notes v1.5:
 
 ## 1) Participants
 
+* [User Settings](https://github.com/codalab/codalab-competitions/wiki/User-Profile-Settings)
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
 * [Participating in a Competition](User_Participating-in-a-Competition)
 * [Joining a Team](User_Teams)
