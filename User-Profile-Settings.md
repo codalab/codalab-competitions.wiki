@@ -18,3 +18,7 @@ The following settings are available on your profile for receiving emails from a
 ### Email on submission finished successfully
 
 - Receive an email notification when a submission has finished successfully on the Codalab instance
+
+### Allow Admin Status Updates
+
+- Receive emails from the Codalab Team. In the event we send out mass mail, un-checking this will opt you out. 
