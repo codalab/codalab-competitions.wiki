@@ -72,14 +72,13 @@ command: python $ingestion_program/test.py $ingestion_program $input $output $hi
 
 ### participant's submission:
 ```
-command: python $program/code.py $program $input $output $shared $submission_program $ingestion_program
+command: python $program/code.py $program $input $output $shared $submission_program
 ```
 - $program: directory of the submitted code.
 - $input: input data directory.
 - $output: output directory (where predictions are written).
 - $shared: directory shared with the participant's code (which is executed simultaneously).
 - $submission_program: directory of the code submitted by the participants.
-- $ingestion_program: directory where the ingestion program is located.
 
 ### scoring program:
 ```
