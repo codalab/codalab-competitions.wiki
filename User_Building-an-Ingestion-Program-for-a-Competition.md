@@ -72,7 +72,7 @@ command: python $ingestion_program/test.py $ingestion_program $input $output $hi
 
 ### participant's submission:
 ```
-command: python $program/code.py $program $input $output $hidden $shared $submission_program $ingestion_program
+command: python $program/code.py $program $input $output $shared $submission_program $ingestion_program
 ```
 - $program: directory of the submitted code.
 - $input: input data directory.
