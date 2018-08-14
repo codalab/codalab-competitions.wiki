@@ -33,7 +33,7 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 - **Anonymous leaderboard:** If checked, participants' names will not appear in the leaderboard.
 - **Enable Competition level teams:** If checked, per competition team registration will be required for participation. New in v1.5.
 - **Organizers need to approve the new team:** If checked, the organizers will need to approve the teams. New in v1.5.
-* **competition_docker_image:** Optionally specify your own docker (default is ckcollab/codalab-legacy:latest, see list in [docker hub](https://hub.docker.com/explore/, or [create your own docker](User_Docker)). New in v1.5.
+* **competition_docker_image:** Optionally specify your own docker (default is codalab/codalab-legacy:latest, see list in [docker hub](https://hub.docker.com/explore/, or [create your own docker](User_Docker)). New in v1.5.
 
 # Section 2: Phase properties
 * **phasenumber:** <Phase number>
