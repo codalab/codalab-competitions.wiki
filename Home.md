@@ -6,7 +6,7 @@ Release notes v1.5:
 - **Participants:** can join competition-specific teams.
 - **Organizers:** can enable/monitor competition-specific teams; can run competitions in their own docker; can launch their own compute workers (to process participants' submissions) without needing to run their own Codalab instance; can provide an ingestion program to receive/parse participants' submissions; can dump their competition bundle (to save changes made with the editor); can run their own instance in "single competition mode".
 - **Developers:** can run Codalab in dockers.
-- **Default docker:** if not special docker is specified, submissions are run in `ckcollab/codalab-legacy` the default docker, [which can be found on Github](https://github.com/codalab/docker-codalab-legacy-worker).
+- **Default docker:** if not special docker is specified, submissions are run in `codalab/codalab-legacy` the default docker, [which can be found on Github](https://github.com/codalab/docker-codalab-legacy-worker).
 
 ## 1) Participants
 
