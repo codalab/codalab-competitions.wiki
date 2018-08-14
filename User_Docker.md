@@ -1,11 +1,11 @@
 This page is a cheat sheet for users (participants or organizers) who want to run their code in their own docker. If you are an organizer, you can specify your new docker as a [competition property](Organizer_Codalab-competition-YAML-definition-language) in the competition YAML file or the editor. [Contact us](mailto:info@codalab.org) if you need participants to specify their own docker.
 
-Imagine that you want to change/modify the version of Python Codalab competition used by default `codalab/default`, which points right now to [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) a.k.a. `ckcollab/codalab-legacy`.
+Imagine that you want to change/modify the version of Python Codalab competition used by default `codalab/default`, which points right now to [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) a.k.a. `codalab/codalab-legacy`.
 
 ### Interactive modification
 One way to modify the default docker is to:
 1) [Install docker](Installing-Docker). Create a repo e.g. myrepo/codalab
-2) At the prompt, type: `docker run -it -u root ckcollab/codalab-legacy /bin/bash`
+2) At the prompt, type: `docker run -it -u root codalab/codalab-legacy /bin/bash`
 3) The prompt will look like `root@78e82f680994$`, make a note of the container ID e.g. `78e82f680994`. 
 4) Install anything you want at the docker container shell
 5) Exit the shell with `exit`
