@@ -21,5 +21,5 @@ mkdir -p /tmp/codalab && docker run \
     --env BROKER_URL=<queue broker url> \
     -d \
     --restart unless-stopped \
-    ckcollab/competitions-v1-compute-worker:latest
+    codalab/competitions-v1-compute-worker:latest
 ```
