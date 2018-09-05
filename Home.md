@@ -65,6 +65,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 * [E-mail notification](E-mail-notifications)
 * [Configure for single competition (disable hosting other competitions)](Customizing-your-self-hosted-instance)
 * [Minio Storage (self-hosting storage)](Minio-storage)
+* [Putting Codalab into Maintenance mode](Maintenance-mode)
 
 ## 3) Developers
 Developers should first go through section 2.3.
