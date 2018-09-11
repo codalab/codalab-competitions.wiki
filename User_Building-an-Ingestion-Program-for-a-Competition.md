@@ -63,12 +63,12 @@ The following arguments are available to the various programs. All arguments are
 ```
 command: python $ingestion_program/test.py $ingestion_program $input $output $hidden $shared $submission_program
 ```
-- $ingestion_program: directory where the ingestion program is located.
-- $input: input data directory.
-- $output: output directory (where predictions are written).
-- $hidden: reference data directory.
-- $shared: directory shared with the participant's code (which is executed simultaneously).
-- $submission_program: directory of the code being ran -- if this is during the scoring phase, it will be the scoring program
+- `$ingestion_program` directory where the ingestion program is located.
+- `$input` input data directory.
+- `$output` output directory (where predictions are written).
+- `$hidden` reference data directory.
+- `$shared` directory shared with the participant's code (which is executed simultaneously).
+- `$submission_program` directory of the code being ran -- if this is during the scoring phase, it will be the scoring program
 
 ### participant's submission:
 ```
@@ -84,9 +84,10 @@ command: python $program/code.py $program $input $output $shared $submission_pro
 ```
 command: python $program/score.py $input $output
 ```
-- $program: directory of the scoring program.
-- $input: input data directory. It contains 2 subdirectories `ref/` and `res/` containing the solutions and the predictions respectively.
-- $output: output directory (where scores are written).
+- `$program` directory of the scoring program.
+- `$input` input data directory. It contains 2 subdirectories `ref/` and `res/` containing the solutions and the predictions respectively.
+- `$output` output directory (where scores are written).
+- `$hidden` hidden reference data directory, only available if ingestion is ran during scoring program
 
 A simple test example is provided in the [Yelle World competition](Example_yellow_world).
 
