@@ -9,7 +9,7 @@ This page explains to organizers and developers the architecture of Codalab V1.5
 - [Storage](#storage)
 
 
-![Codalab architecture](https://github.com/codalab/codalab-competitions/blob/develop/docs/img/architecture_sketch.jpg)
+![Codalab architecture](https://github.com/codalab/codalab-competitions/blob/5c202ea7450dbfdd076caabfb3b10a591758d2b9/docs/img/arch2018.jpg)
 
 ### Overview
 Codalab consist in a front-end and a number of back-end service (see figure). The front-end uses the Django framework and interfaces with the users via a web server. Django communicates with the backend services:
