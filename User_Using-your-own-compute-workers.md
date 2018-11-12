@@ -37,6 +37,7 @@ mkdir -p /tmp/codalab && docker run \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /tmp/codalab:/tmp/codalab \
     --env BROKER_URL=<queue broker url> \
+    --env BROKER_USE_SSL=True \
     -d \
     --restart unless-stopped \
     codalab/competitions-v1-compute-worker:latest
@@ -51,11 +52,13 @@ mkdir -p /tmp/codalab && docker run \
 
 Note: `vim` is an editor coming with Ubuntu. If you rather use emacs, type first `sudo apt-get install emacs`.
 
-* Uncomment in `.env` the line `BROKER_URL=` and paste your worker queue key:
+* Add in `.env` the line `BROKER_URL=` and paste your worker queue key:
 
  	`BROKER_URL=pyamqp://6ad9ac58-88e3-4a22-9be7-6ed5126ef388:40546f9d-0f2e-4413-a6b2-a1d86cad2b30@localhost/37324ab2-ee78-4e8d-a6ee-6089a159d253`
 
 To get your key, see next section. **KNOWN BUG**: Sometimes the server IP address or URL is replaced by `localhost`, like in the example above. If you get this, substitute `localhost` by the IP address or URL of your server.
+
+* Add `BROKER_USE_SSL=True` in `.env`.
 
 * Get your worker to start computing (it will start listening to the queue via BROKER_URL and pick up jobs):
 
