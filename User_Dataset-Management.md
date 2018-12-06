@@ -5,7 +5,6 @@ When you create a challenge, all datasets (and code) are stored in "My Datasets"
 - [Quick start](#quick-start)
 - [Creating datasets](creating-datasets)
 - [Removing datasets](removing-datasets)
-- [Modifying datasets](modifying-datasets)
 - [Downloading datasets](downloading-datasets)
 - [Using datasets in YAML file](using-datasets-in-yaml-file)
 - [Switching datasets with the editor](switching-datasets-with-the-editor)
