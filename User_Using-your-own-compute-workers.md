@@ -40,7 +40,7 @@ mkdir -p /tmp/codalab && docker run \
     --env BROKER_USE_SSL=True \
     -d \
     --restart unless-stopped \
-    codalab/competitions-v1-compute-worker:latest
+    codalab/competitions-v1-compute-worker:1.1.5
 ```
 
 
@@ -71,7 +71,7 @@ docker run \
     --restart unless-stopped \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /tmp/codalab:/tmp/codalab \
-    codalab/competitions-v1-compute-worker:latest
+    codalab/competitions-v1-compute-worker:1.1.5
 ```
 
 * Get the ID of the docker process
