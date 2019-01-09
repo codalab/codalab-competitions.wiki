@@ -38,9 +38,15 @@ Example scoring program to create an html page with figures and tables:
 	
 	#image 1 (Example)
 	imageOrg = os.path.join(outputDir, "testCurve.png")
-	data_uri1 = open(imageOrg, 'rb').read().encode('base64').replace('\n', '') #encode the image as base64 to embed it in the html
-	img_tag1 = 'src="data:image/png;base64,{0}"'.format(data_uri1)
 	
+        # Encode the image as base64 to embed it in the html
+        # Python 2
+        data_uri1 = open(imageOrg, 'rb').read().encode('base64').replace('\n', '')
+        # Python 3.
+        # import base64
+        # data_uri = base64.b64encode(open(plot12_path, 'rb').read()).decode().replace('\n', '')
+        
+        img_tag1 = 'src="data:image/png;base64,{0}"'.format(data_uri1)
 			
 	htmlString = '''<!DOCTYPE html>
 	<html>
