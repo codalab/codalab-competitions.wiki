@@ -1,4 +1,4 @@
-# Chagrade features for competitions:
+Chagrade is a service that runs alongside Codalab Competitions. For Chagrade to send submissions to Codalab Competitions, it must use a special user account called `chagrade_bot`.
 
 ### Add the Chagrade bot participant:
 
