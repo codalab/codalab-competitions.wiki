@@ -38,6 +38,7 @@ The public instance of Codalab may be used to organize research or education com
    1. [Dockers](User_Docker): Run your competition in a specific docker.
    1. [Audit trail](User_Tracking-Competition-History)
    1. [Coopetitions](Coopetition)
+   1. [Chagrade Features](https://github.com/codalab/codalab-competitions/wiki/Chagrade-Features)
 * [Contacting your participants](User_Notifications)
 * Accessing Codalab from your own website with [Codalab REST API](User_CompetitionAPI)
 
