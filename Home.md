@@ -97,4 +97,6 @@ Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-im
 - The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). See [instructions](Dev_Issue-tracking).
 - In case of emergency, [contact us](mailto:info@codalab.org) directly.
 
+## 6) Self-debugging
+- [Compute workers](Compute Workers)
 
