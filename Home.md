@@ -98,5 +98,5 @@ Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-im
 - In case of emergency, [contact us](mailto:info@codalab.org) directly.
 
 ## 6) Self-debugging
-- [Compute workers](Compute Workers)
+- [Compute workers](Compute-Workers)
 
