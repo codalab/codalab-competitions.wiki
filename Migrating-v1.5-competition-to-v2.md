@@ -1,5 +1,5 @@
-v1.5 -> v2 Jul 1
-
+In this example I will be migrating this Iris competition to v2:
+https://github.com/madclam/m2aic2019
 
 Baseline
 ========
