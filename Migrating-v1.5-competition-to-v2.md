@@ -12,13 +12,6 @@ https://github.com/codalab/competition-examples/tree/master/v2/pisano_period
 And made sure that worked in a similar way, using the task + solution provided.
 
 
-How a v1.5 program runs on compute worker
-=========================================
-
-
-How a v2 program runs on compute worker
-=======================================
-
 
 
 Convert the YAML
@@ -156,6 +149,13 @@ leaderboards:
         sorting: desc
 
 ```
+
+How a v1.5 program runs on compute worker
+=========================================
+
+
+How a v2 program runs on compute worker
+=======================================
 
 
 Convert the programs
