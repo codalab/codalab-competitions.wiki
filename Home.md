@@ -100,3 +100,5 @@ Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-im
 ## 6) Self-debugging
 - [Compute workers](Compute-Workers)
 
+## 7) Codalab v2
+- [Migrating v1.5 competitions to Codalab v2](v2-migration)
