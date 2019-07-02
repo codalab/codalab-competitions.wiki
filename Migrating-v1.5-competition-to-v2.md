@@ -166,7 +166,7 @@ The worker executes the programs in a docker container that the user or organize
 v1.5 programs give Codalab some information on how to run the program. It has a `metadata` file with a command call, where some strings are replaced with actual file locations, like so:
 
 ```yaml
-command: python program.py $input $output
+command: python $program/program.py $input $output
 ```
 
 
@@ -177,7 +177,7 @@ v2 programs tell Codalab how they run slightly differently, they use `metadata.y
 command: python program.py
 ```
 
-The largest difference here is files are put in known places. You have `./input` and `./output` instead of some randomly named temporary folder.
+The largest difference here is files are put in known places. You have `/app/input` and `/app/output` instead of some randomly named temporary folder.
 
 
 
@@ -189,3 +189,42 @@ For your predictions, write to the `./output` folder.
 ### Submitting scores
 
 For your scoring programs, write to the `./output` folder a `scores.json` mapping to your leaderboard.
+
+
+### Iris scoring program conversion
+
+Old:
+
+```yaml
+# metadata
+command: python3 $program/score.py $input $output
+description: Compute scores for the competition
+```
+
+New, with default paths inserted:
+
+_(note: new style runs with working dir in the program folder)_
+
+```yaml
+# metadata.yaml  *** NOTE: added .yaml file ending! ***
+command: python3 score.py /app/input/ /app/output/
+```
+
+
+I tweaked the actual `score.py` program to store scores in a dictionary and dump that:
+
+```python
+
+```
+
+
+
+# Known problems!!!
+
+
+Fix this:
+
+- [ ] Metadata for scoring programs in CODE competitions should pass in `elapsedTime` among other missing properties. This should be in the `input` folder along with the submission prediction results
+- [ ] Allow specifying the Docker image to use for prediction/scoring on the competition itself. It is passed along to the worker already
+
+
