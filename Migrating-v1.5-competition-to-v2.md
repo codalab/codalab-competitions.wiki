@@ -150,18 +150,42 @@ leaderboards:
 
 ```
 
-How a v1.5 program runs on compute worker
-=========================================
-
-
-How a v2 program runs on compute worker
-=======================================
-
 
 Convert the programs
 ====================
 
-Then I examined the scoring program
+Codalab competitions can be ran in 3 styles:
+- Code submission (i.e. python, R, C#)
+- Result submission (i.e. json)
+- Hybrid (submit either variation)
+
+The worker executes the programs in a docker container that the user or organizer can specify, depending on the competition configuration.
+
+### How a v1.5 program runs on compute worker
+
+v1.5 programs give Codalab some information on how to run the program. It has a `metadata` file with a command call, where some strings are replaced with actual file locations, like so:
+
+```yaml
+command: python program.py $input $output
+```
+
+
+### How a v2 program runs on compute worker
+
+v2 programs tell Codalab how they run slightly differently, they use `metadata.yaml` with a command (no strings replaced):
+```yaml
+command: python program.py
+```
+
+The largest difference here is files are put in known places. You have `./input` and `./output` instead of some randomly named temporary folder.
 
 
 
+### Generating predictions
+
+For your predictions, write to the `./output` folder.
+
+
+### Submitting scores
+
+For your scoring programs, write to the `./output` folder a `scores.json` mapping to your leaderboard.
