@@ -150,6 +150,9 @@ Install rclone https://rclone.org/install/
     # This next command does the copying from your original server
     # to the new minio server, it may take a while!
     $ rclone copy <server name>:<bucket name> /your/path/to/storage
+
+    # Then if you want to sync to a remote server, you swap source and destination
+    $ rclone copy /your/path/to/storage  <server name>:<bucket name>
 ```
 
 
