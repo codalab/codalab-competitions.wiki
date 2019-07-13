@@ -156,3 +156,29 @@ Install rclone https://rclone.org/install/
 ```
 
 
+## Backup to remote source cron job script
+
+Edit the variables in the following script, naming it `backup_storage.sh`
+```bash
+#!/bin/bash
+# Local paths to public and private storage
+PUBLIC_STORAGE=/data/public
+PRIVATE_STORAGE=/data/private
+
+# The storage name you setup and the buckets for public and private storage
+REMOTE_PUBLIC_STORAGE=azure-storage:public
+REMOTE_PRIVATE_STORAGE=azure-storage:private
+
+rclone copy $PUBLIC_STORAGE $REMOTE_PUBLIC_STORAGE
+rclone copy $PRIVATE_STORAGE $REMOTE_PRIVATE_STORAGE
+```
+
+Add this to your `@daily` or `@weekly` cron jobs:
+
+```bash
+# Open cron
+crontab -e
+
+# Add this line
+@daily /path/to/backup_storage.sh
+```
