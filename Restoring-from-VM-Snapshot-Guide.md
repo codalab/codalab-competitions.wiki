@@ -101,7 +101,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * If you get the below error after following these steps, make sure you're not trying to use https.
 
-![image](https://user-images.githubusercontent.com/28552312/61490294-7583bb00-a961-11e9-9eb0-ea0a57d6f1d9.png)
+![image](https://user-images.githubusercontent.com/28552312/61490595-2f7b2700-a962-11e9-9b84-f6f3d8d9f222.png)
 
 * If you get a message similar to: "The Codalab site is not currently available" then Codalab is probably still starting up. Check the `django` container logs with `docker-compose logs -f django`. The last few steps should be checking static files and running any migrations.
 
