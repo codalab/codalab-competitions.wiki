@@ -35,6 +35,6 @@ crontab -e
 then add this:
 
 ```
-30 2 * * * /path/to/codalab-competitions/scripts/pg_dump.py
+@daily /path/to/codalab-competitions/scripts/pg_dump.py
 ```
 
