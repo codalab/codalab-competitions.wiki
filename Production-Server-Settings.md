@@ -26,13 +26,11 @@ WEB_CONCURRENCY=32
 
 Setup the following cron job to upload a backup of your database to `/backups` on whichever storage you have chosen (AWS S3 or Azure Blob Storage).
 
-Every day at 2:30AM backup the database:
-
 ```
 crontab -e
 ```
 
-then add this:
+then add this for daily backups:
 
 ```
 @daily /path/to/codalab-competitions/scripts/pg_dump.py
