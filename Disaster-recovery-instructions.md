@@ -128,7 +128,7 @@ container$ pg_restore -U $DB_USER -d $DB_NAME -1 /app/backups/<filename>.dump
 
 ### Step 4 - Finalize & Test
 
-Last step, to fix a Rabbit problem, is to set the login password properly. Set the `guest` account password to the same as the `RABBITMQ_DEFAULT_PASS` variable from `.env`. You do this in the RabbitMQ management portal: http://<your domain>:15672/#/users/guest (or whatever your rabbitmq management port is)
+Last step, to fix a Rabbit problem, is to set the login password properly. Set the `guest` account password to the same as the `RABBITMQ_DEFAULT_PASS` variable from `.env`. You do this in the RabbitMQ management portal: `http://<your domain>:15672/#/users/guest` (or whatever your rabbitmq management port is)
 
 Then in the "Update this user" section you can configure the password.
 
