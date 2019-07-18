@@ -1,0 +1,111 @@
+See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide for common debug commands + docker container information.
+
+# Setting up Scheduled Snapshots on Google Cloud Storage
+
+* Start from your Google Cloud Storage Control Panel
+
+* Open the side menu and click `snapshots` under `Compute Engines`
+
+![image](https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png)
+
+
+* Click the snapshots schedule tab
+
+
+![image](https://user-images.githubusercontent.com/28552312/61483568-ecb15300-a951-11e9-80c7-d82b3c5a907d.png)
+
+* Click the `Create Snapshot Schedule` button at the top
+
+![image](https://user-images.githubusercontent.com/28552312/61483891-91cc2b80-a952-11e9-9cfa-b864cf588a8a.png)
+
+* Setup the form with your preferred schedule and submit
+
+* You should now see a new schedule in the table
+
+![image](https://user-images.githubusercontent.com/28552312/61483970-b6c09e80-a952-11e9-9dd9-9f9951bb1e61.png)
+
+* Open the side menu again (If it's not already) and find `Disks` under `Compute Engine`
+
+![image](https://user-images.githubusercontent.com/28552312/61484033-da83e480-a952-11e9-91cd-0e2ff2e6a139.png)
+
+![image](https://user-images.githubusercontent.com/28552312/61484116-0d2ddd00-a953-11e9-8d54-b492a5c06eac.png)
+
+* Select whichever disk is in use by the instance you wish to backup
+
+![image](https://user-images.githubusercontent.com/28552312/61484170-3189b980-a953-11e9-89ab-04ff8d0a41e8.png)
+
+* Click Edit on the top menu
+
+![image](https://user-images.githubusercontent.com/28552312/61484273-6990fc80-a953-11e9-9080-f401e2740c13.png)
+
+* Select whichever schedule you would like this disk to be backed up on and save.
+
+# Restoring from Snapshots on Google Cloud Storage
+
+* Start from your Google Cloud Storage Control Panel, and click `VM Instances` under `Compute Engine` in the side menu
+
+![image](https://user-images.githubusercontent.com/28552312/61484435-d0161a80-a953-11e9-940a-e041f6be6d7f.png)
+
+* Select create new instance on the top menu
+
+![image](https://user-images.githubusercontent.com/28552312/61484517-f0de7000-a953-11e9-9dda-a44e4a3c7e98.png)
+
+* Configure your machine options and name. We recommend for a production level Codalab server with heavy traffic between 4-8 vCpus/Cpus and between 16-32GB of RAM.
+
+![image](https://user-images.githubusercontent.com/28552312/61484636-2a16e000-a954-11e9-8392-9efa55d81c32.png)
+
+* Under boot disk, select change
+
+![image](https://user-images.githubusercontent.com/28552312/61484689-46b31800-a954-11e9-96e0-62d1be0cbe8b.png)
+
+* Select the `snapshots` tab
+
+![image](https://user-images.githubusercontent.com/28552312/61484739-63e7e680-a954-11e9-8dce-8f5fbe698ccb.png)
+
+* Select the snapshot you wish to restore from. They will display the date they were created here as well.
+
+![image](https://user-images.githubusercontent.com/28552312/61484826-8c6fe080-a954-11e9-9d82-f58f179fa51d.png)
+
+* Ensure the disk size and type is correct and submit the form. Note: We recommend at least 50+ gb of disk space.
+
+![image](https://user-images.githubusercontent.com/28552312/61484883-a8738200-a954-11e9-9ebb-dc60acacf9a2.png)
+
+* Under firewall configuration, enable HTTP/HTTPS traffic
+
+![image](https://user-images.githubusercontent.com/28552312/61484958-d8228a00-a954-11e9-8182-eadae21efc94.png)
+
+* Submit the form and create your new instance from a snapshot backup.
+
+* SSH into the instance via the SSH button from the instances menu
+
+![image](https://user-images.githubusercontent.com/28552312/61485063-1ae46200-a955-11e9-87fc-62dafb36eeb2.png)
+
+* Change directory to the Ubuntu user's `codalab-competitions` directory. (Note if you SSH in under the user `Ubuntu` it's in the same directory as you will be)
+
+![image](https://user-images.githubusercontent.com/28552312/61485163-4bc49700-a955-11e9-9289-e850b8c55ae0.png)
+
+* !OPTIONAL!
+* If the DNS is not yet configured to point to the instance IP (Ex: autodl.lri.fr is not pointing to the new IP) then you need to edit the Docker environment configuration file for the project if you would like to use it in the mean time. (.env) Sudo is not needed if SSH'ed in as Ubuntu. 
+
+![image](https://user-images.githubusercontent.com/28552312/61485333-b8d82c80-a955-11e9-916b-e02b7e86736c.png)
+
+* Change all references of your domain name, to the instance IP. The most important setting is `CADDY_DOMAIN` as this is what Caddy will try to serve. If the DNS/IP it's trying to serve doesn't match the IP it's being served from it will not work. You will see a message like `autodl.lri.fr is not served from this instance`. Make sure if using an IP to append `:80` on the end to specify not to use SSL. Otherwise you will receive an SSL error as it will try to run with SSL enabled, but not be able to retrieve a certificate.
+
+![image](https://user-images.githubusercontent.com/28552312/61485511-33a14780-a956-11e9-97b5-edd4e7636cb5.png)
+
+* Run `docker-compose up -d` to update all containers (Note: Your output should show the containers as having been recreated)
+
+![image](https://user-images.githubusercontent.com/28552312/61485638-719e6b80-a956-11e9-9800-fc7f0f780cd6.png)
+
+* Verify you can connect via web browser to the instance
+
+* Verify all services are running with `docker ps`
+
+![image](https://user-images.githubusercontent.com/28552312/61485701-ac080880-a956-11e9-8d88-0dcd78706036.png)
+
+* Access the logs with the command `docker-compose logs -f` (Use `docker-compose logs -f <container>` to view a specific container's logs)
+
+![image](https://user-images.githubusercontent.com/28552312/61485941-2a64aa80-a957-11e9-9811-b83831b20ba0.png)
+
+* Upload test competitions + submissions and verify everything is working correctly
+
