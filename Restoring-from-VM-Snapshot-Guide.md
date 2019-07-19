@@ -105,6 +105,8 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * If you get a message similar to: "The Codalab site is not currently available" then Codalab is probably still starting up. Check the `django` container logs with `docker-compose logs -f django`. The last few steps should be checking static files and running any migrations.
 
+*OPTIONAL: If not restoring a specific domain or doing a test it is very likely the instance will not have the default worker enabled, and no compute workers will be attached. To re-enable the default worker you can simply rename or delete `docker-compose.override.yaml`. It may also be necessary to ensure the correct worker version is specified.
+
 * Verify all services are running with `docker ps`
 
 ![image](https://user-images.githubusercontent.com/28552312/61485701-ac080880-a956-11e9-8d88-0dcd78706036.png)
