@@ -24,23 +24,25 @@ Open port `80` and optionally `443` for SSL
 ### without SSL
 
 ```bash
-    docker run -p 80:80 \
-      -e "MINIO_ACCESS_KEY=12345" \
-      -e "MINIO_SECRET_KEY=12345" \
-      -v /data:/data \
-      -v ~/minio_config:/root/.minio \
-      minio/minio server --address ":80" /data
+docker run -p 80:80 \
+  -e "MINIO_ACCESS_KEY=1234567890" \
+  -e "MINIO_SECRET_KEY=1234567890" \
+  -v ~/data:/data \
+  -v ~/minio_config:/root/.minio \
+  -d \
+  minio/minio server --address ":80" /data
 ```
 
 ### with SSL
 
 ```bash
-    docker run -p 443:443 \
-      -e "MINIO_ACCESS_KEY=12345" \
-      -e "MINIO_SECRET_KEY=12345" \
-      -v /mnt/data:/data \
-      -v /mnt/config:/root/.minio \
-      minio/minio server --address ":443" /data
+docker run -p 443:443 \
+  -e "MINIO_ACCESS_KEY=1234567890" \
+  -e "MINIO_SECRET_KEY=1234567890" \
+  -v ~/data:/data \
+  -v ~/minio_config:/root/.minio \
+  -d \
+  minio/minio server --address ":443" /data
 ```
 
 ## Codalab related tasks
@@ -68,7 +70,21 @@ Open port `80` and optionally `443` for SSL
     S3_USE_SIGV4=True
 ```
 
+Setting policies using minio's "mc" helper:
 
+```bash
+# We're making the minio docker container and getting a shell into it
+$ docker run -it --entrypoint=/bin/sh minio/mc
+# export AWS_S3_ENDPOINT_URL=http://172.17.0.1
+# export MINIO_ACCESS_KEY=1234567890
+# export MINIO_SECRET_KEY=1234567890
+# export AWS_STORAGE_BUCKET_NAME=public
+# export AWS_STORAGE_PRIVATE_BUCKET_NAME=private
+# /usr/bin/mc config host add minio_docker $AWS_S3_ENDPOINT_URL $MINIO_ACCESS_KEY $MINIO_SECRET_KEY;
+# /usr/bin/mc mb minio_docker/$AWS_STORAGE_BUCKET_NAME;
+# /usr/bin/mc mb minio_docker/$AWS_STORAGE_PRIVATE_BUCKET_NAME;
+# /usr/bin/mc policy download minio_docker/$AWS_STORAGE_BUCKET_NAME;
+```
 
 
 
