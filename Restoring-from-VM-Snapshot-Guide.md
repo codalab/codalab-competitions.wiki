@@ -6,7 +6,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * Open the side menu and click `snapshots` under `Compute Engines`
 
-<img src="https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png" alt="img" width="350"/>
+<img src="https://user-images.githubusercontent.com/11784999/61739376-d3f2d400-ad7b-11e9-9204-73c9be42005b.png" alt="img" width="320"/>
 
 * Click the snapshots schedule tab
 
@@ -64,7 +64,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * Select the snapshot you wish to restore from. They will display the date they were created here as well.
 
-<img src="https://user-images.githubusercontent.com/28552312/61484826-8c6fe080-a954-11e9-9d82-f58f179fa51d.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/11784999/61739200-81191c80-ad7b-11e9-87a0-456351d61c09.png" alt="img" width="500"/>
 
 * Ensure the disk size and type is correct and submit the form. Note: We recommend at least 50+ gb of disk space.
 
@@ -78,7 +78,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * SSH into the instance via the SSH button from the instances menu
 
-<img src="https://user-images.githubusercontent.com/28552312/61485063-1ae46200-a955-11e9-87fc-62dafb36eeb2.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/11784999/61739339-c2a9c780-ad7b-11e9-9f46-c8472baeb848.png" alt="img" width="700"/>
 
 * Change directory to the Ubuntu user's `codalab-competitions` directory. (Note if you SSH in under the user `Ubuntu` it's in the same directory as you will be)
 
