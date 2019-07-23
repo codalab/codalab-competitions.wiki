@@ -52,21 +52,22 @@ If your competition needs extra computational power, you can easily add to the b
 ### 2.3) Organizers who want to run their own instance
 This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
 
-### a) RUNNING CODALAB INSTANCE
+#### a) RUNNING CODALAB INSTANCE
 * Use a pre-setup image:
     - [AWS Image AMI with Docker/Codalab, Ubuntu](Codalab-AMI)
     - [Google Cloud Image with Docker/Codalab, Ubuntu](Google-Cloud-Image)
 
 * (OR, if you do not want to use our AMI) [Configure CodaLab from scratch (harder)](Setup-Local-Competitions#user-content-get-the-source-code) 
 
-### b) [Set up data storage](Storage) 
+#### b) [Set up data storage](Storage) 
 
-### c) EXTRAS:
+#### c) EXTRAS:
 * [Enable SSL](SSL)
 * [E-mail notification](E-mail-notifications)
 * [Configure for single competition (disable hosting other competitions)](Customizing-your-self-hosted-instance)
 * [Minio Storage (self-hosting storage)](Minio-storage)
 * [Putting Codalab into Maintenance mode](Maintenance-mode)
+* [Instance Admin/Developer Restoring from VM Snapshot Guide](https://github.com/codalab/codalab-competitions/wiki/Restoring-from-VM-Snapshot-Guide) [Google cloud]
 
 ## 3) Developers
 Developers should first go through section 2.3.
@@ -80,11 +81,10 @@ Developers should first go through section 2.3.
 * [Database migration](Dev_Database-Migrations) 
 * [Code checker](Dev_Code-checkers)
 * [Developer/Instance Host Command & Ref Guide](https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide)
-* [Instance Admin/Developer Restoring from VM Snapshot Guide](https://github.com/codalab/codalab-competitions/wiki/Restoring-from-VM-Snapshot-Guide)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/): work in progress, will be ready for v2.
 * [Server list](Server-List)
 * [Production Server Settings](Production-Server-Settings)
-* [Disaster recovery instructions](Disaster-recovery-instructions)
+* [Disaster recovery instructions](Disaster-recovery-instructions) [Production server]
 
 ## 4) How you can contribute
 
