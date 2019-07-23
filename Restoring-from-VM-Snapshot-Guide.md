@@ -115,5 +115,5 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 ![image](https://user-images.githubusercontent.com/28552312/61485941-2a64aa80-a957-11e9-9811-b83831b20ba0.png)
 
-* Upload test competitions + submissions and verify everything is working correctly
+* Upload test competitions + submissions and verify everything is working correctly. If your submissions get stuck, make sure you're submitting to the default queue.
 
