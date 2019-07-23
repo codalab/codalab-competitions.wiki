@@ -23,7 +23,7 @@ Once you have the VM created, SSH in and edit the `.env` to have the right setti
 
 Download backup from storage, this depends on your storage endpoint. Will be different for Minio, S3, Azure, Google Cloud Storage.
 
-In our case, for production, backups are accessible via SSH into our minio server. Backups are stored in /data/prod-private/backups.
+In our case, for production, backups are accessible via SSH into our minio server. Backups are stored in /path/to/private/bucket/backups.
 
 
 
