@@ -67,7 +67,8 @@ This section explains how to run your own Codalab instance (front-end and back-e
 * [Configure for single competition (disable hosting other competitions)](Customizing-your-self-hosted-instance)
 * [Minio Storage (self-hosting storage)](Minio-storage)
 * [Putting Codalab into Maintenance mode](Maintenance-mode)
-* [Instance Admin/Developer Restoring from VM Snapshot Guide](https://github.com/codalab/codalab-competitions/wiki/Restoring-from-VM-Snapshot-Guide) [Google cloud]
+* [Instance Admin: Setting up Scheduled VM Backups on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Setting-up-Scheduled-VM-Backups-on-Google-Cloud)
+* [Instance Admin: Restoring from VM Backups on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Restoring-from-VM-Backups-on-Google-Cloud)
 
 ## 3) Developers
 Developers should first go through section 2.3.
