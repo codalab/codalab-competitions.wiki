@@ -6,7 +6,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * Open the side menu and click `snapshots` under `Compute Engines`
 
-<img src="https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png" alt="img" width="300"/>
+<img src="https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png" alt="img" width="350"/>
 
 * Click the snapshots schedule tab
 
@@ -26,11 +26,12 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 <img src="https://user-images.githubusercontent.com/28552312/61484033-da83e480-a952-11e9-91cd-0e2ff2e6a139.png" alt="img" width="200"/>
 
-<img src="https://user-images.githubusercontent.com/28552312/61484116-0d2ddd00-a953-11e9-8d54-b492a5c06eac.png" alt="img" width="400"/>
+</br>
+<img src="https://user-images.githubusercontent.com/28552312/61484116-0d2ddd00-a953-11e9-8d54-b492a5c06eac.png" alt="img" width="500"/>
 
 * Select whichever disk is in use by the instance you wish to backup
 
-<img src="https://user-images.githubusercontent.com/28552312/61484170-3189b980-a953-11e9-89ab-04ff8d0a41e8.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61484170-3189b980-a953-11e9-89ab-04ff8d0a41e8.png" alt="img" width="500"/>
 
 * Click Edit on the top menu
 
