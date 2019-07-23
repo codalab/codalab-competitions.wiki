@@ -8,6 +8,8 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 ![image](https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png)
 
+![image](https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png =100x)
+
 
 * Click the snapshots schedule tab
 
