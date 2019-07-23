@@ -26,7 +26,8 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 <img src="https://user-images.githubusercontent.com/28552312/61484033-da83e480-a952-11e9-91cd-0e2ff2e6a139.png" alt="img" width="200"/>
 
-</br>
+<br>
+
 <img src="https://user-images.githubusercontent.com/28552312/61484116-0d2ddd00-a953-11e9-8d54-b492a5c06eac.png" alt="img" width="500"/>
 
 * Select whichever disk is in use by the instance you wish to backup
