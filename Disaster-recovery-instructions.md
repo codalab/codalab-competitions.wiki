@@ -3,6 +3,8 @@ Codalab backup recovery instructions
 
 # From VM snapshot
 
+These are brief instructions, for more thorough instructions see [Restoring from VM Snapshot Guide.](https://github.com/codalab/codalab-competitions/wiki/Restoring-from-VM-Snapshot-Guide)
+
 Create a new machine using the snapshot. If you need to restore the database see below instructions, from step 3 "upload"
 
 
