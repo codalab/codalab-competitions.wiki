@@ -36,7 +36,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * SSH into the instance via the SSH button from the instances menu
 
-<img src="https://user-images.githubusercontent.com/11784999/61739339-c2a9c780-ad7b-11e9-9f46-c8472baeb848.png" alt="img" width="700"/>
+<img src="https://user-images.githubusercontent.com/11784999/61739339-c2a9c780-ad7b-11e9-9f46-c8472baeb848.png" alt="img" width="900"/>
 
 * Change directory to the Ubuntu user's `codalab-competitions` directory. (Note if you SSH in under the user `Ubuntu` it's in the same directory as you will be)
 
