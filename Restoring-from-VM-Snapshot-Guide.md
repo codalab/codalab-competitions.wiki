@@ -6,7 +6,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * Open the side menu and click `snapshots` under `Compute Engines`
 
-<img src="https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61483422-9ba15f00-a951-11e9-8d5c-22b1b271a591.png" alt="img" width="300"/>
 
 * Click the snapshots schedule tab
 
@@ -80,26 +80,26 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * Change directory to the Ubuntu user's `codalab-competitions` directory. (Note if you SSH in under the user `Ubuntu` it's in the same directory as you will be)
 
-<img src="https://user-images.githubusercontent.com/28552312/61485163-4bc49700-a955-11e9-9289-e850b8c55ae0.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61485163-4bc49700-a955-11e9-9289-e850b8c55ae0.png" alt="img" width="500"/>
 
 * !OPTIONAL!
 * If the DNS is not yet configured to point to the instance IP (Ex: autodl.lri.fr is not pointing to the new IP) then you need to edit the Docker environment configuration file for the project if you would like to use it in the mean time. (.env) Sudo is not needed if SSH'ed in as Ubuntu. (To do that you need an editor, if you hate vim, run `sudo apt install emacs` to get emacs).
 
-<img src="https://user-images.githubusercontent.com/28552312/61485333-b8d82c80-a955-11e9-916b-e02b7e86736c.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61485333-b8d82c80-a955-11e9-916b-e02b7e86736c.png" alt="img" width="500"/>
 
 * Change all references of your domain name, to the instance IP. The most important setting is `CADDY_DOMAIN` as this is what Caddy will try to serve. If the DNS/IP it's trying to serve doesn't match the IP it's being served from it will not work. You will see a message like `autodl.lri.fr is not served from this instance`. Make sure if using an IP to append `:80` on the end to specify not to use SSL. Otherwise you will receive an SSL error as it will try to run with SSL enabled, but not be able to retrieve a certificate.
 
-<img src="https://user-images.githubusercontent.com/28552312/61485511-33a14780-a956-11e9-97b5-edd4e7636cb5.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61485511-33a14780-a956-11e9-97b5-edd4e7636cb5.png" alt="img" width="500"/>
 
 * Run `docker-compose up -d` to update all containers (Note: Your output should show the containers as having been recreated)
 
-<img src="https://user-images.githubusercontent.com/28552312/61485638-719e6b80-a956-11e9-9800-fc7f0f780cd6.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61485638-719e6b80-a956-11e9-9800-fc7f0f780cd6.png" alt="img" width="500"/>
 
 * Verify you can connect via web browser to the instance
 
 * If you get the below error after following these steps, make sure you're not trying to use https.
 
-<img src="https://user-images.githubusercontent.com/28552312/61490595-2f7b2700-a962-11e9-9b84-f6f3d8d9f222.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61490595-2f7b2700-a962-11e9-9b84-f6f3d8d9f222.png" alt="img" width="500"/>
 
 * If you get a message similar to: "The Codalab site is not currently available" then Codalab is probably still starting up. Check the `django` container logs with `docker-compose logs -f django`. The last few steps should be checking static files and running any migrations.
 
@@ -107,7 +107,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * Verify all services are running with `docker ps`
 
-<img src="https://user-images.githubusercontent.com/28552312/61485701-ac080880-a956-11e9-8d88-0dcd78706036.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/28552312/61485701-ac080880-a956-11e9-8d88-0dcd78706036.png" alt="img" width="500"/>
 
 * Access the logs with the command `docker-compose logs -f` (Use `docker-compose logs -f <container>` to view a specific container's logs)
 
