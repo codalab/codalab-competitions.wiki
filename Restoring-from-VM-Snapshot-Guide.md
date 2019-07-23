@@ -58,9 +58,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 <img src="https://user-images.githubusercontent.com/28552312/61484689-46b31800-a954-11e9-96e0-62d1be0cbe8b.png" alt="img" width="400"/>
 
-* Select the `snapshots` tab
-
-<img src="https://user-images.githubusercontent.com/28552312/61484739-63e7e680-a954-11e9-8dce-8f5fbe698ccb.png" alt="img" width="400"/>
+* Select the `snapshots` tab.
 
 * Select the snapshot you wish to restore from. They will display the date they were created here as well.
 
