@@ -35,6 +35,19 @@ docker run -p 80:80 \
 
 ### with SSL
 
+Make sure your SSL certs are named `public.crt` and `private.key`, then place them in the `~/minio_config/certs` directory.
+
+If you need certs, can generate them with `acme.sh`:
+
+```bash
+# socat is for ssl cert verification
+$ sudo apt-get install socat
+$ curl https://get.acme.sh | sh
+$ acme.sh  --issue  -d example.com  --standalone --httpport 88
+```
+
+Running things...
+
 ```bash
 docker run -p 443:443 \
   -e "MINIO_ACCESS_KEY=1234567890" \
