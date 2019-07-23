@@ -4,7 +4,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * Start from your Google Cloud Storage Control Panel, and click `VM Instances` under `Compute Engine` in the side menu
 
-<img src="https://user-images.githubusercontent.com/28552312/61484435-d0161a80-a953-11e9-940a-e041f6be6d7f.png" alt="img" width="400"/>
+<img src="https://user-images.githubusercontent.com/11784999/61740648-736d9200-ad8f-11e9-85b9-3f9ce1d24f4e.png" alt="img" width="400"/>
 
 * Select create new instance on the top menu
 
