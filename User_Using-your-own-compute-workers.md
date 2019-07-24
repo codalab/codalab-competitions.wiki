@@ -6,6 +6,20 @@ In these instructions, we guide you step-by-step to create your own **"compute w
 
 ***
 
+## Hooking up a compute worker to a queue
+Go to "Worker Queue Management":
+[[https://user-images.githubusercontent.com/11784999/61803758-0ad7f100-ae33-11e9-99ce-28808271fb62.png]]
+
+Select "Add Queue":
+[[images/Q2.png]]
+
+Give the queue a name. Select whether you want is public or private (public queues can be used by everybody). For private queues, select which users you want to share them with. You can edit these settings later.
+[[images/Q3.png]]
+
+Get the queue key you needed in the previous section. Put in the `.env` configuration file as per instructions.
+[[images/Q4.png]]
+
+
 ## Setting up a server as compute worker
 To set up a server as compute worker, we provide instructions for creating Ubuntu Virtual machines (VM), but you may also use your own machine:
 - [Creating a Windows Azure Ubuntu VM](https://github.com/codalab/codalab-competitions/wiki/Test_Create-a-Windows-Azure-Ubuntu-Virtual-Machine)
@@ -87,19 +101,6 @@ docker run \
  	`$ docker kill <DOCKER PS ID>`
 
 * Then re-run the one line command above.
-
-## Hooking up a compute worker to a queue
-Go to "Worker Queue Management":
-[[images/Q1.png]]
-
-Select "Add Queue":
-[[images/Q2.png]]
-
-Give the queue a name. Select whether you want is public or private (public queues can be used by everybody). For private queues, select which users you want to share them with. You can edit these settings later.
-[[images/Q3.png]]
-
-Get the queue key you needed in the previous section. Put in the `.env` configuration file as per instructions.
-[[images/Q4.png]]
 
 
 ## Assigning a queue to a competition
