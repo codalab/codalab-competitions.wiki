@@ -32,6 +32,14 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 <img src="https://user-images.githubusercontent.com/28552312/61484958-d8228a00-a954-11e9-8182-eadae21efc94.png" alt="img" width="400"/>
 
+* Expand `Management, Security, Disks, Networking, Sole Tenancy`
+
+![image](https://user-images.githubusercontent.com/28552312/61918912-2103b100-af08-11e9-8bfb-02e73162bbb4.png)
+
+* Add the tag `allow-rabbitmq-and-flower` under network tags. (This allows RabbitMQ/Celery/Etc to communicate with workers)
+
+![image](https://user-images.githubusercontent.com/28552312/61918980-72ac3b80-af08-11e9-977c-384bc1c00e50.png)
+
 * Submit the form and create your new instance from a snapshot backup.
 
 * SSH into the instance via the SSH button from the instances menu
