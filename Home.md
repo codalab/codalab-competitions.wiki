@@ -69,6 +69,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 * [Putting Codalab into Maintenance mode](Maintenance-mode)
 * [Instance Admin: Setting up Scheduled VM Backups on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Setting-up-Scheduled-VM-Backups-on-Google-Cloud)
 * [Instance Admin: Restoring from VM Backups on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Restoring-from-VM-Backups-on-Google-Cloud)
+* [Instance Admin: Creating GPU Workers on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Creating-GPU-Workers-on-Google-Cloud)
 
 ## 3) Developers
 Developers should first go through section 2.3.
