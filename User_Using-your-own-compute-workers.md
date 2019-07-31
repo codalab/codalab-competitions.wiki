@@ -3,6 +3,7 @@ In these instructions, we guide you step-by-step to create your own **"compute w
 - [Setting up a server as compute worker](#setting-up-a-server-as-compute-worker)
 - [Hooking up a compute worker to a queue](#hooking-up-a-compute-worker-to-a-queue)
 - [Assigning a queue to a competition](#assigning-a-queue-to-a-competition)
+- [Creating GPU Workers on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Creating-GPU-Workers-on-Google-Cloud)
 
 ***
 
