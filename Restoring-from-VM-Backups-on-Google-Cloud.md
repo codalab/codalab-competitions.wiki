@@ -59,6 +59,12 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 <img src="https://user-images.githubusercontent.com/28552312/61485511-33a14780-a956-11e9-97b5-edd4e7636cb5.png" alt="img" width="550"/>
 
+* WARNING: Google cloud creates a NEW DYNAMIC IP every time you restore your VM, so unless you had a static IP assigned, you need to redo this procedure every time you restart your VM.
+
+* If you want to assign a new URL, then instead of the IP address, put the new URL in `CADDY_DOMAIN`. Do not forget to create an A record to make your domain point to your IP address at your ISP. Here is how it is done at Moniker (it may take a while for the DNS to propagate):
+
+![A record](https://sites.google.com/a/chalearn.org/platform/admin-procedures/Arecord.png?attredirects=0)
+
 * Run `docker-compose up -d` to update all containers (Note: Your output should show the containers as having been recreated)
 
 <img src="https://user-images.githubusercontent.com/28552312/61485638-719e6b80-a956-11e9-9800-fc7f0f780cd6.png" alt="img" width="550"/>
