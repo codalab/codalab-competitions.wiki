@@ -1,5 +1,7 @@
 See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide for common debug commands + docker container information.
 
+See https://github.com/madclam/AutoDL_competition_bundle_mini/blob/master/AutoDL_competition_bundle_mini.zip for a test bundle.
+
 # Restoring from Snapshots on Google Cloud Storage
 
 * Start from your Google Cloud Storage Control Panel, and click `VM Instances` under `Compute Engine` in the side menu
@@ -87,5 +89,5 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 <img src="https://user-images.githubusercontent.com/28552312/61485941-2a64aa80-a957-11e9-9811-b83831b20ba0.png" alt="img" width="550"/>
 
-* Upload test competitions + submissions and verify everything is working correctly. If your submissions get stuck, make sure you're submitting to the default queue.
+* Upload the [test competition](https://github.com/madclam/AutoDL_competition_bundle_mini/blob/master/AutoDL_competition_bundle_mini.zip) and make [sample submissions](https://github.com/madclam/AutoDL_baselines) to verify everything is working correctly. Baseline0 should work with the default CPU queue. The other baselines require a GPU queue. If your submissions get stuck, make sure you are submitting to the right queue.
 
