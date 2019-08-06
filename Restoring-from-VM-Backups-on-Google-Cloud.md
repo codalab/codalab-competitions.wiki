@@ -2,7 +2,9 @@ Related posts:
 * [Commands-and-Reference-Guide](https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide) for common docker debug commands and docker container information.
 * [Sample competition bundle](https://github.com/madclam/AutoDL_competition_bundle_mini/blob/master/AutoDL_competition_bundle_mini.zip) and [Sample submissions](https://github.com/madclam/AutoDL_baselines).
 
-# Restoring from Snapshots on Google Cloud Storage
+# Restoring a VM from Snapshots on Google Cloud Storage
+
+## Step 1: Creating a new VM from a backed-up VM
 
 * Start from your Google Cloud Storage Control Panel, and click `VM Instances` under `Compute Engine` in the side menu
 
@@ -44,6 +46,8 @@ Related posts:
 
 * Submit the form and create your new instance from a snapshot backup.
 
+## Step 2: Configuring the restored VM by editing the .env file
+
 * SSH into the instance via the SSH button from the instances menu
 
 <img src="https://user-images.githubusercontent.com/11784999/61739339-c2a9c780-ad7b-11e9-9f46-c8472baeb848.png" alt="img" width="900"/>
@@ -71,6 +75,8 @@ Related posts:
 
 <img src="https://user-images.githubusercontent.com/28552312/61485638-719e6b80-a956-11e9-9800-fc7f0f780cd6.png" alt="img" width="550"/>
 
+## Step 3: Checking your website is up and running
+
 * Verify you can connect via web browser to the instance
 
 * If you get the below error after following these steps, make sure you're not trying to use https.
@@ -88,6 +94,8 @@ Related posts:
 * Access the logs with the command `docker-compose logs -f` (Use `docker-compose logs -f <container>` to view a specific container's logs)
 
 <img src="https://user-images.githubusercontent.com/28552312/61485941-2a64aa80-a957-11e9-9811-b83831b20ba0.png" alt="img" width="550"/>
+
+## Step 4: Check competitions can be created and sample submissions work
 
 * Upload the [test competition](https://github.com/madclam/AutoDL_competition_bundle_mini/blob/master/AutoDL_competition_bundle_mini.zip) and make [sample submissions](https://github.com/madclam/AutoDL_baselines) to verify everything is working correctly. Baseline0 should work with the default CPU queue. The other baselines require a GPU queue. If your submissions get stuck, make sure you are submitting to the right queue.
 
