@@ -56,18 +56,18 @@ Related posts:
 
 <img src="https://user-images.githubusercontent.com/28552312/61485163-4bc49700-a955-11e9-9289-e850b8c55ae0.png" alt="img" width="550"/>
 
-* !OPTIONAL!
-* If the DNS is not yet configured to point to the instance IP (Ex: autodl.lri.fr is not pointing to the new IP) then you need to edit the Docker environment configuration file for the project if you would like to use it in the mean time. (.env) Sudo is not needed if SSH'ed in as Ubuntu. (To do that you need an editor, if you hate vim, run `sudo apt install emacs` to get emacs).
+* If you are **practicing backup recovery** and/or will **not be using the same URL as the original instance** that was backed up OR, if the restored instance has a new different IP address not pointing (yet) to the original URL
+(e.g. autodl.lri.fr), then you need to edit the Docker environment configuration file (.env) to use the new VM in the mean time.  Sudo is not needed if SSH'ed in as Ubuntu. (To do that you need an editor, if you hate vim, run `sudo apt install emacs` to get emacs).
 
 <img src="https://user-images.githubusercontent.com/28552312/61485333-b8d82c80-a955-11e9-916b-e02b7e86736c.png" alt="img" width="550"/>
 
-* Change all references of your domain name, to the instance IP. The most important setting is `CADDY_DOMAIN` as this is what Caddy will try to serve. If the DNS/IP it's trying to serve doesn't match the IP it's being served from it will not work. You will see a message like `autodl.lri.fr is not served from this instance`. Make sure if using an IP to append `:80` on the end to specify not to use SSL. Otherwise you will receive an SSL error as it will try to run with SSL enabled, but not be able to retrieve a certificate.
+* Change all references of the domain name of the original instance to the new instance IP (or the new URL if you already have a URL pointing to the right IP address). The most important setting is `CADDY_DOMAIN` as this is what Caddy will try to serve. If the DNS/IP it's trying to serve doesn't match the IP it is being served from, it will not work. You will see a message like `autodl.lri.fr is not served from this instance`. Make sure if using an IP to append `:80` on the end to specify not to use SSL. Otherwise you will receive an SSL error as it will try to run with SSL enabled, but not be able to retrieve a certificate.
 
 <img src="https://user-images.githubusercontent.com/28552312/61485511-33a14780-a956-11e9-97b5-edd4e7636cb5.png" alt="img" width="550"/>
 
 * WARNING: Google cloud creates a NEW DYNAMIC IP every time you restore your VM, so unless you had a static IP assigned, you need to redo this procedure every time you restart your VM. Here is the [procedure to request a static IP](https://github.com/codalab/codalab-competitions/wiki/Setting-up-Static-IPs-on-Google-Cloud).
 
-* If you want to assign a new URL, then instead of the IP address, put the new URL in `CADDY_DOMAIN`. Do not forget to create an A record to make your domain point to your IP address at your ISP. Here is how it is done at Moniker (it may take a while for the DNS to propagate):
+* If you want to assign a new URL, then instead of the IP address, put the new URL in `CADDY_DOMAIN`. Do not forget to create an A record to make your URL point to the correct IP address at your ISP. Here is how it is done at Moniker (it may take a while for the DNS to propagate):
 
 <img width="872" alt="Arecord" src="https://user-images.githubusercontent.com/7594063/62573950-220fd900-b84c-11e9-8fbb-8012d553c7e2.png">
 
@@ -85,7 +85,7 @@ Related posts:
 
 * If you get a message similar to: "The Codalab site is not currently available" then Codalab is probably still starting up. Check the `django` container logs with `docker-compose logs -f django`. The last few steps should be checking static files and running any migrations.
 
-*OPTIONAL: If not restoring a specific domain or doing a test it is very likely the instance will not have the **default worker** enabled, and no compute workers will be attached. To re-enable the default worker you can simply rename or delete `docker-compose.override.yaml`. It may also be necessary to ensure the correct worker version is specified.
+* !OPTIONAL!: If not restoring a specific domain or doing a test it is possible that the instance will not have the **default worker** enabled, and no compute workers will be attached. To re-enable the default worker you can simply rename or delete `docker-compose.override.yaml`. It may also be necessary to ensure the correct worker version is specified.
 
 * Verify all services are running with `docker ps`
 
