@@ -91,3 +91,4 @@ Related posts:
 
 * Upload the [test competition](https://github.com/madclam/AutoDL_competition_bundle_mini/blob/master/AutoDL_competition_bundle_mini.zip) and make [sample submissions](https://github.com/madclam/AutoDL_baselines) to verify everything is working correctly. Baseline0 should work with the default CPU queue. The other baselines require a GPU queue. If your submissions get stuck, make sure you are submitting to the right queue.
 
+* Next you have to [restore the GPU queue](https://github.com/codalab/codalab-competitions/wiki/Creating-GPU-Workers-on-Google-Cloud) and test the sample submissions that require a GPU (Baselines 1 and 2).
