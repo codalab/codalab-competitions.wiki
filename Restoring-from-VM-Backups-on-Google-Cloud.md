@@ -1,6 +1,6 @@
-See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide for common debug commands + docker container information.
-
-See https://github.com/madclam/AutoDL_competition_bundle_mini/blob/master/AutoDL_competition_bundle_mini.zip for a test bundle.
+Related posts:
+* [Commands-and-Reference-Guide](https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide) for common docker debug commands and docker container information.
+* [Sample competition bundle](https://github.com/madclam/AutoDL_competition_bundle_mini/blob/master/AutoDL_competition_bundle_mini.zip) and [Sample submissions](https://github.com/madclam/AutoDL_baselines).
 
 # Restoring from Snapshots on Google Cloud Storage
 
