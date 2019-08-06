@@ -63,7 +63,7 @@ See https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hos
 
 * If you want to assign a new URL, then instead of the IP address, put the new URL in `CADDY_DOMAIN`. Do not forget to create an A record to make your domain point to your IP address at your ISP. Here is how it is done at Moniker (it may take a while for the DNS to propagate):
 
-<img src="https://sites.google.com/a/chalearn.org/platform/admin-procedures/Arecord.png" alt="Arecord" width="550"/>
+<img width="872" alt="Arecord" src="https://user-images.githubusercontent.com/7594063/62573950-220fd900-b84c-11e9-8fbb-8012d553c7e2.png">
 
 * Run `docker-compose up -d` to update all containers (Note: Your output should show the containers as having been recreated)
 
