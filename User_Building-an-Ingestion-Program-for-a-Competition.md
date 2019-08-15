@@ -7,7 +7,7 @@
 - [Arguments](#arguments)
 
 [[images/ingestion.png]]
-Left (blue) the organizer. He supplies an ingestion program and a scoring program. Right (red) the participant. He supplies result or code (or even data). For a simple use case, see the [Iris competition](Example_iris).
+On the left (blue) is the organizer. They supply an ingestion program and a scoring program. On the right (red) is the participant. They supply result or code (or even data). For a simple use case, see the [Iris competition](Example_iris).
 
 ## What is an ingestion program?
 
