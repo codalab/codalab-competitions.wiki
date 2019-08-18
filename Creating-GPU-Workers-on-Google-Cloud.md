@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/28552312/61918016-a9805280-af04-11e9-9374-8cc98d9ba9e4.png)
 
-- Select `Create New Instance` from the top menu
+- Select `Create Instance` from the top menu
 
 ![image](https://user-images.githubusercontent.com/28552312/61918081-eea48480-af04-11e9-9a6c-87a45334410e.png)
 
