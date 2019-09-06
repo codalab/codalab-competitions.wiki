@@ -5,12 +5,14 @@ Imagine that you want to change/modify the version of Python Codalab competition
 ### Interactive modification
 One way to modify the default docker is to:
 1) [Install docker](Installing-Docker). Create a repo e.g. myrepo/codalab
-2) At the prompt, type: `docker run -it -u root codalab/codalab-legacy /bin/bash`
-3) The prompt will look like `root@78e82f680994$`, make a note of the container ID e.g. `78e82f680994`. 
-4) Install anything you want at the docker container shell
-5) Exit the shell with `exit`
-6) `docker commit 78e82f680994 myrepo/codalab:legacy` (replace `legacy` by another name or a version number)
-7) `docker login`
+2) At the prompt, type: `docker run -itd -u root codalab/codalab-legacy /bin/bash`
+3) Use `docker ps` to find running container id.
+3) Now run `docker  exec -it -u root 78e82f680994 bash`
+4) The prompt will look like `root@78e82f680994$`, make a note of the container ID e.g. `78e82f680994`. 
+5) Install anything you want at the docker container shell
+6) Exit the shell with `exit`
+7) `docker commit 78e82f680994 myrepo/codalab:legacy` (replace `legacy` by another name or a version number)
+8) `docker login`
 8) `docker push myrepo/codalab:legacy`
 
 ### Dockerfile
