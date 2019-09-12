@@ -1,3 +1,5 @@
+# Warning! This information may now be out of date. Installing from scratch is the recommended method. If you encounter issues feel free to email us at info@codalab.org, or create an issue.
+
 This page explains how to run an Ubuntu virtual machine on Amazon Web Services (AWS) already fully pre-configured with Codalab on it. We created for you a virtual machine image (AMI), which can be publicly accessed. Once launched, your virtual machine runs a web server through which you can access your own instance of Codalab. We explain how you can configure it to open the necessary ports for HTTP and HTTPS (i.e. to use SSL for more secure access).
 
 ### 1. First get familiar with AWS (if you are not familiar):
