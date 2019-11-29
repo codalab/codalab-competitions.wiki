@@ -87,7 +87,7 @@ $ docker run -it --entrypoint=/bin/sh minio/mc
 # /usr/bin/mc config host add minio_docker $AWS_S3_ENDPOINT_URL $MINIO_ACCESS_KEY $MINIO_SECRET_KEY;
 # /usr/bin/mc mb minio_docker/$AWS_STORAGE_BUCKET_NAME;
 # /usr/bin/mc mb minio_docker/$AWS_STORAGE_PRIVATE_BUCKET_NAME;
-# /usr/bin/mc policy download minio_docker/$AWS_STORAGE_BUCKET_NAME;
+# /usr/bin/mc policy set download minio_docker/$AWS_STORAGE_BUCKET_NAME;
 ```
 
 
