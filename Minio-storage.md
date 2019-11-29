@@ -21,6 +21,8 @@ Open port `80` and optionally `443` for SSL
 
 ## Minio running
 
+_TODO: Add more information here. Do we need to generate keys instead of using "1234567890"?_
+
 ### without SSL
 
 ```bash
