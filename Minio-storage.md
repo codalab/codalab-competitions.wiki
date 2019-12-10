@@ -11,8 +11,8 @@ Basically, it allows us to create our own storage servers mocking AWS S3 storage
 Install docker:
 
 ```bash
-    $ curl https://get.docker.com | sudo sh
-    $ sudo usermod -aG docker $USER
+    curl https://get.docker.com | sudo sh
+    sudo usermod -aG docker $USER
     # reconnect
 ```
 
@@ -97,11 +97,11 @@ $ docker run -it --entrypoint=/bin/sh minio/mc
 ### Setup (Certbot)[https://certbot.eff.org/]
 
 ```bash
-    $ sudo apt-get update
-    $ sudo apt-get install software-properties-common
-    $ sudo add-apt-repository ppa:certbot/certbot
-    $ sudo apt-get update
-    $ sudo apt-get install certbot 
+    sudo apt-get update
+    sudo apt-get install software-properties-common
+    sudo add-apt-repository ppa:certbot/certbot
+    sudo apt-get update
+    sudo apt-get install certbot 
 ```
 
 And [here](https://docs.minio.io/docs/how-to-secure-access-to-minio-server-with-tls) are the official Minio SSL install docs
