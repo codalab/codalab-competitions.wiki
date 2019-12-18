@@ -89,7 +89,7 @@ command: python $program/score.py $input $output
 - `$output` output directory (where scores are written).
 - `$hidden` hidden reference data directory, only available if ingestion is ran during scoring program
 
-A simple test example is provided in the [Yelle World competition](Example_yellow_world).
+A simple test example is provided in the [Hello World competition](Example_yellow_world).
 
 
 
