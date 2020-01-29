@@ -8,6 +8,7 @@ The pre-configured AMI is configured for AWS storage, hence use AWS S3 storage.
 Contents:
 - [AWS S3 (Tutorial)](#aws-s3)
 - [Azure (Advanced)](#azure-blob-storage)
+- Google Cloud (TODO)
 
 ***
 
