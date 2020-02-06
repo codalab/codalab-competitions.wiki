@@ -20,3 +20,12 @@ Make sure you have ports `80` and `443` open on the machine.
 ### Godaddy SSL certs
 
 A quick note on Godaddy certs, you will need _your private key_ along with the Godaddy certificates to complete the SSL handshake. This is a helpful reminder if you used this private key many years ago and forget it is needed!
+
+Merge together `new_cert_root.crt` and `the_bundle_certs.crt` together, like so:
+
+```
+<new_cert_root>
+<the_bundle_certs>
+```
+
+Into some new file `new_cert.crt` and reference that
