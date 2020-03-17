@@ -9,6 +9,10 @@ version: '2'
 services:
   worker_compute:
     command: "/bin/true"
+  minio:
+    command: "/bin/true"
+  createbuckets:
+    command: "/bin/true"
 ```
 
 This forces the worker to close instantly instead of running on the web host.
