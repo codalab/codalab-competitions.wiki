@@ -3,11 +3,9 @@
 CodaLab is an open-source platform that provides an ecosystem for conducting computational research in a more efficient, reproducible, and collaborative manner.  There are two aspects of CodaLab:
 worksheets and competitions.
 
-**Worksheets** allow you to capture complex research pipelines in a reproducible way and create "executable papers". Use any data format or programming language — great for the power user!
+**Worksheets** allow you to capture complex research pipelines in a reproducible way and create "executable papers". Use any data format or programming language — great for the power user! Codalab worksheets has a [public instance](https://worksheets.codalab.org/) hosted by Stanford University.
 
-**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition.
-
-CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azure/">Microsoft Azure</a>.
+**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. Codalab competitions has a [public instance](https://competitions.codalab.org/) hosted by Université Paris-Saclay.
 
 ## The CodaLab Team
 
@@ -50,7 +48,7 @@ CodaLab is powered by <a href="http://research.microsoft.com/en-us/projects/azur
 
 CodaLab has received important contributions from many people, and we would like to thank their efforts in making CodaLab what it is today:
 
-Pujun Bhatnagar, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera, Ivan Judson, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Cedric Vachaudez, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski.
+Pujun Bhatnagar, Justin Carden, Richard Caruana, Francis Cleary, Sergio Escalera, Ivan Judson, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Cedric Vachaudez, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski, James Keith, Bailey Trefts, Adrien Pavao, Anne-Catherine Letournel.
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/logo_collage.png)
 
