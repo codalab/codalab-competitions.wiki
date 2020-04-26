@@ -112,3 +112,11 @@ Select the queue that you have created:
 [[images/Q6.png]]
 
  <!--  See also [the FAQ of See4c](https://competitions.see4c.eu/#learn_the_details-help) where docker usage is provided. -->
+
+## Cleaning up periodically
+
+It is recommended to clean up your docker images and such, an example crontab:
+
+```bash
+@daily docker system prune -af
+```
