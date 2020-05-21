@@ -20,6 +20,8 @@ Give the queue a name. Select whether you want is public or private (public queu
 Get the queue key you needed in the previous section. Put in the `.env` configuration file as per instructions.
 [[images/Q4.png]]
 
+You can also set a hostname by adding a `CODALAB_HOSTNAME` env var.
+
 
 ## Setting up a server as compute worker
 To set up a server as compute worker, we provide instructions for creating Ubuntu Virtual machines (VM), but you may also use your own machine:
