@@ -44,12 +44,12 @@ leaderboard:
             label: Set 5
             numeric_format: 4
             rank: 6
-        ave_score:                              # We will show the average of several scores
+        ave_score:                              # We will show the average rank among several scores
             leaderboard: *RESULTS
             label: <Rank>                       # This is the column name in the table
             numeric_format: 4
             rank: 1                             # This will be the 1st column
-            computed:                           # These are the scores that will be averaged
+            computed:                           # The scores that will be used to compute average ranking
                 operation: Avg
                 fields: set1_score, set2_score, set3_score, set4_score, set5_score
         Duration:                               # We will also display duration (in seconds)
