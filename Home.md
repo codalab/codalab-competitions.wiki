@@ -29,6 +29,7 @@ The public instance of Codalab may be used to organize research or education com
    * [Building a Scoring Program](User_Building-a-Scoring-Program-for-a-Competition)
    * [All competition features](Organizer_Codalab-competition-YAML-definition-language) in the YAML configuration file and the editor.
    * [Running a Competition](User_Running-a-Competition).
+   * [Configuring the leaderboard](Organizer_Leaderboard)
 * Enabling...
    1. [Large datasets](User_Dataset-Management) and hot changes of data and code during competitions.
    1. [Forum](Organizer_Forum)
