@@ -73,6 +73,26 @@ The leaderboard does not show all the decimals, it will limit itself to the numb
 
 [[images/leaderboard.png]]
 
+You can see the average rank among the various tasks in the `<Rank>` column. 
+
+Note that you can also compute the **weighted average rank** by adding a `weights` field in the YAML file as following:
+
+```
+ave_score:
+    leaderboard: *RESULTS
+    label: < Rank >
+    rank: 1
+    sort: asc
+    computed:
+        operation: Avg
+        fields: set1_score, set2_score, set3_score, set4_score, set5_score
+        weights: 0.1, 0.4, 0.2, 0.2, 0.1
+```
+
+The ranking is then computed like this: `set1_score_rank * 0.1 + set2_score_rank * 0.4 + ...`.
+
+/!\ With ascending sorting (lower is better, the usual ranking), small coefficients means a more important task! /!\
+
 ### 2. Leaderboard features
 
 Several features can be enabled via the [YAML file](Organizer_Codalab-competition-YAML-definition-language) or the editor. To enter the editor, go to your competition and click "Edit":
