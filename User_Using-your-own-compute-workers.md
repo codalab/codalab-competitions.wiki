@@ -31,6 +31,8 @@ To set up a server as compute worker, we provide instructions for creating Ubunt
 
 Then ssh into your machine and run the following commands:
 
+### Step 1: Install Docker
+
 * Get docker (quick and dirty way; for a full clean installation see [Docker Ubuntu instructions](https://docs.docker.com/engine/installation/linux/ubuntu/#install-docker)):
 
  	`$ curl https://get.docker.com | sudo sh`
@@ -42,6 +44,8 @@ Then ssh into your machine and run the following commands:
 * **Log out of your server and log back in.** Then check your installation:
 
  	`$ docker run hello-world`
+
+### Step 2: Configuration file
 
 * Create and edit the configuration file `.env`:
 
@@ -56,6 +60,8 @@ Note: `vim` is an editor coming with Ubuntu. If you rather use emacs, type first
 To get your key, see next section. **KNOWN BUG**: Sometimes the server IP address or URL is replaced by `localhost`, like in the example above. If you get this, substitute `localhost` by the IP address or URL of your server.
 
 * Add `BROKER_USE_SSL=True` in `.env`.
+
+### Step 3: Start the worker
 
 * Get your worker to start computing (it will start listening to the queue via BROKER_URL and pick up jobs):
 
