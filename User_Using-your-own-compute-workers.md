@@ -43,26 +43,6 @@ Then ssh into your machine and run the following commands:
 
  	`$ docker run hello-world`
 
-### If you want to run everything in one line:
-
-Replace `<queue broker url>` in the following command with your `BROKER_URL`
-
-*Note: this will make a `/tmp/codalab` directory*
-
-```
-mkdir -p /tmp/codalab && docker run \
-    -v /var/run/docker.sock:/var/run/docker.sock \
-    -v /tmp/codalab:/tmp/codalab \
-    --env BROKER_URL=<queue broker url> \
-    --env BROKER_USE_SSL=True \
-    -d \
-    --restart unless-stopped \
-    codalab/competitions-v1-compute-worker:1.1.5
-```
-
-
-### If you want to run using `.env` configuration:
-
 * Create and edit the configuration file `.env`:
 
  	`$ vim .env`
