@@ -52,7 +52,14 @@
 
 ![image](https://user-images.githubusercontent.com/28552312/61918507-7dfe6780-af06-11e9-946b-a3c998088248.png)
 
-- Run the following command after replacing <YOUR_BROKER_URL> with the correct broker URL:
+- Create a configuration file named `.env` and save it with the following content:
+
+```
+BROKER_URL = <YOUR_BROKER_URL>
+BROKER_USE_SSL = True
+```
+
+- Run the following command:
 
 ```
     mkdir -p /tmp/codalab && nvidia-docker run \
@@ -61,12 +68,14 @@
     -v /tmp/codalab:/tmp/codalab \
     -d \
     --name compute_worker \
-    --env BROKER_URL=<YOUR_BROKER_URL> \
+    --env-file .env \
     --restart unless-stopped \
     --log-opt max-size=50m \
     --log-opt max-file=3 \
-    codalab/competitions-v1-nvidia-worker:latest
+    codalab/competitions-v1-nvidia-worker:v1.5-compat
 ```
+
+/!\ On Codalab v1.8, replace the last line by `codalab/competitions-v1-nvidia-worker:latest` /!\
 
 ![image](https://user-images.githubusercontent.com/28552312/61918583-be5de580-af06-11e9-8734-241243f6107f.png)
 
