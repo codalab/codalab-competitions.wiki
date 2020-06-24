@@ -39,7 +39,7 @@ Then ssh into your machine and run the following commands:
 
 * Add yourself to the docker group (so you don't nee to run as root):
 
- 	`$ sudo usermod -aG docker ubuntu` 
+ 	`$ sudo usermod -aG docker $USER` 
 
 * **Log out of your server and log back in.** Then check your installation:
 
