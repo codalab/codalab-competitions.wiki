@@ -70,6 +70,7 @@ To get your key, see previous section. **KNOWN BUG**: Sometimes the server IP ad
 ```
 docker run \
     --env-file .env \
+    --name compute_worker \
     -d \
     --restart unless-stopped \
     -v /var/run/docker.sock:/var/run/docker.sock \
