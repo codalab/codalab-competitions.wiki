@@ -1,0 +1,1 @@
+How could I remove my teammate who wants to quit the competition?
