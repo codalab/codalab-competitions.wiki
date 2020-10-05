@@ -76,6 +76,7 @@ This is a rather generic example of leaderboard configuration:
             label: Set 1          # The column will be named "Set 1" in the leaderboard.
             numeric_format: 4     # There will be 4 decimals displayed.
             rank: 2               # This will be the second column
+            sorting: desc         # The column will have descending order ("asc" - for ascending order)
         set2_score:
             leaderboard: *RESULTS
             label: Set 2
