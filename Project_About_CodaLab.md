@@ -35,12 +35,6 @@ worksheets and competitions.
     <td width="200px"><img src="images/XavierBaro.jpeg" alt="Xavier Baro" style="max-width:100%;"></td>
     <td><p><a href="#">Xavier Baró Solé</a> is a professor in the Computer Science Department at the Universitat Autònoma de Barcelona (UAB), a Teacher Assistant at the Universitat de Barcelona (UB), and an Associate Professor at the Faculty of Computer Science, Multimedia and Telecommunication in the Universitat Oberta de Catalunya (UOC). His research interests are related to machine learning, evolutionary computation, and statistical pattern recognition.</p></td>
   </tr>
-  
-  <tr>
-    <td width="200px"><img src="https://user-images.githubusercontent.com/2185159/30937487-c8f9bde4-a38b-11e7-8575-be638bd1f923.png" alt="" style="max-width:100%;"></td>
-    <td><p><a href="http://ericcarmichael.com">Eric Carmichael</a> is a software engineer from Coeur d'Alene,
- Idaho. His focus is on the backend with Python + Django. He has worked on Codalab since 2014 and is excited to add many new features to the upcoming Codalab v2 release.</p></td>
-  </tr>
 
 </table>
 
