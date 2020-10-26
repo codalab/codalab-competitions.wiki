@@ -57,7 +57,13 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 Some phase properties cannot be specified in the YAML file. However, they are available from the editor:
 - **Leaderboard Mode:** <Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers ("private leaderboard").
 
+#### WIP Storage Features:
+
 - **Delete all submissions except latest and or best:** <True /False (false by default). If checked, when a participant submits a successful submission, all submissions from the same phase, except the highest scored, latest, and leaderboard entry will be deleted. This happens regardless of if the new submission beats the old highest scored. This will not be triggered by failed submissions only successful submissions. Successful submissions are prioritized over failed submissions, so it is possible for a user to have a newer failed submission get deleted in favor of keeping an older successful submission. There should always be at least 3 submissions kept (the new submission, the latest, and best scored), but 4 may be kept in some cases such as having a leaderboard entry that is lower scored than a previous submission with a higher score than the leaderboard entry (or they are equal in score), where it will keep all 4. (New submission, latest, best scored, and the leaderboard entry.) Marked with caution, so it is not accidentally enabled causing unwanted deletions.>
+
+- **Max submission size in megabytes:** <Int 0-10000, default of 0. When zero this feature is disabled. When not 0, the uploaded submission's zip file size will be checked. If it over the limit specified, the submission will be rejected with an error message detailing the file's size and the maximum allowed size.>
+
+- **Max megabyte usage for each participant.:** <Int 0-500000, default of 0. When zero this feature is disabled. When not 0, the uploaded submission's zip file size will be checked against the participant's current storage use (The total storage use of this participant for the competition.). If their sum is over the limit specified, the submission will be rejected with an error message detailing the participant's use after the submission and the value of this limit. Enabling on a competition retroactively may have undesired results. (IE: Participants needing to delete submissions to free up space for more submissions)>
       
 # Section 3: Leaderboard properties
 This section allows you to configure the leaderboard. Don't panic! For memory:
