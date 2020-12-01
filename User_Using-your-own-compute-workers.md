@@ -104,7 +104,14 @@ Select the queue that you have created:
 
 ## Cleaning up periodically
 
-It is recommended to clean up your docker images and such, an example crontab:
+It is recommended to clean up your docker images and containers.
+1. Run the following command:
+
+```bash
+sudo crontab -e
+```
+
+2. Add the following line:
 
 ```bash
 @daily docker system prune -af
