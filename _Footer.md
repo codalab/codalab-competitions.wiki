@@ -1,1 +1,1 @@
-How could I remove my teammate who wants to quit the competition?
+Last edited Dec. 15, 2020
