@@ -8,6 +8,7 @@ The pre-configured AMI is configured for AWS storage, hence use AWS S3 storage.
 Contents:
 - [AWS S3 (Tutorial)](#aws-s3)
 - [Azure (Advanced)](#azure-blob-storage)
+- [Minio Storage (self-hosting storage)](https://github.com/codalab/codalab-competitions/wiki/Minio-storage)
 - Google Cloud (TODO)
 
 ***
