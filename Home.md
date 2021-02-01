@@ -78,13 +78,13 @@ This section explains how to run your own Codalab instance (front-end and back-e
 Developers should first go through section 2.3.
 * [Execution environment](Execution_Environment) 
 * [Developer Guidelines](Dev_Developer-Guidelines) 
+* [Instance Host Command & Debugging](https://github.com/codalab/codalab-competitions/wiki/Instance-Hosts-Commands-and-Debugging)
 * [Executing jobs](Dev_Executing-jobs-on-Windows-and-Linux) 
 * [Configure CodaLab to work with Visual Studio](Dev_Configure-CodaLab-Visual-Studio) 
 * [Configure settings](Dev_Settings-and-Configuration)
 * [Groups and Permissions](Dev_Groups-and-permissions-discussion) 
 * [Database migration](Dev_Database-Migrations) 
 * [Code checker](Dev_Code-checkers)
-* [Developer/Instance Host Command & Ref Guide](https://github.com/codalab/codalab-competitions/wiki/Developers-Instance-Hosts---Commands-and-Reference-Guide)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/): work in progress, will be ready for v2.
 * [Server list](Server-List)
 * [Production Server Settings](Production-Server-Settings)
