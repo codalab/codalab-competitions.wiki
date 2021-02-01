@@ -49,7 +49,7 @@ with the specified program. IE: ```docker exec -it django bash``` for a bash ter
 ---
 ## Local Testing
 
-To perform py tests locally, go inside of the `django` docker container with ``docker exec -it django bash``.
+To perform automatic py tests locally, go inside of the `django` docker container with ``docker exec -it django bash``.
 This will put you in an ```interactive ( -it )``` bash shell within the container.
 
 Next run `py.test` to perform all tests, or if you know the name of the test you'd like to run,
