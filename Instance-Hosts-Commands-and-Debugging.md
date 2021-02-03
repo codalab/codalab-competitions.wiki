@@ -110,4 +110,5 @@ positional arguments:
 optional arguments:
   -h, --help            show this help message and exit
   -c COMPETITION, --competition COMPETITION
-                        Competition ID, defaults to 1```
+                        Competition ID, defaults to 1
+```
