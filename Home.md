@@ -74,7 +74,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 * [Instance Admin: Creating GPU Workers on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Creating-GPU-Workers-on-Google-Cloud)
 * [Instance Admin: Setting up Static IPs on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Setting-up-Static-IPs-on-Google-Cloud)
 
-## 3) Developers
+## 3) Developers and administrators
 Developers should first go through section 2.3.
 * [Execution environment](Execution_Environment) 
 * [Developer Guidelines](Dev_Developer-Guidelines) 
