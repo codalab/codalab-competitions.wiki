@@ -1,4 +1,4 @@
-This page is a cheat sheet for users (participants or organizers) who want to run their code in their own docker. If you are an organizer, you can specify your new docker as a [competition property](Organizer_Codalab-competition-YAML-definition-language) in the competition YAML file or the editor. [Contact us](mailto:info@codalab.org) if you need participants to specify their own docker.
+CodaLab always runs submissions inside Docker environments. This page is a cheat sheet for users (participants or organizers) who want to run their code in their own docker. If you are an organizer, you can specify your new docker as a [competition property](Organizer_Codalab-competition-YAML-definition-language) in the competition YAML file or the editor. [Contact us](mailto:info@codalab.org) if you need participants to specify their own docker.
 
 Imagine that you want to change/modify the version of Python Codalab competition used by default `codalab/default`, which points right now to [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) a.k.a. `codalab/codalab-legacy`.
 
@@ -34,6 +34,19 @@ Be sure to run the docker build command from within the directory that contains 
 
 5) Push your image to the repo:
 `docker push myrepo/codalab:legacy`
+
+### Setup your own Docker image in your competition
+
+Once your Docker image is ready, you can set it up in your competition, either by:
+
+* Specify the Docker Hub ID of your image inside the `competition.yaml` file before uploading your bundle:
+```yaml
+competition_docker_image: myrepo/codalab:legacy
+```
+
+* Use the "EDIT" menu of your already created competition, and put the Docker Hub ID of your image in the following field:
+![competition_docker_image_field](https://user-images.githubusercontent.com/11784999/111654462-11d22500-8809-11eb-9b68-dd23371679d5.png)
+
 
 CREDITS: This page is inspired by this [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly).
 
