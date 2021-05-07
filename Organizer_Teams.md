@@ -28,6 +28,8 @@ This is a very simple implementation of teams. There are no checks of any kinds 
 
 ## Competition Teams
 
+**WARNING: This feature is no longer supported, used at your own risks.**
+
 Login as the organizer of the competition and go into the competition "Edit" mode.
 
 Right above "Web Pages", you will see several team options. Check "Allow teams" and check "Enable Competition level teams". If you want to be able to pre-approve teams, check also "Organizers need to approve the new teams". "Submit" your changes to save (bottom of editor page).
