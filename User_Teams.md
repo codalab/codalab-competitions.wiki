@@ -23,6 +23,8 @@ Now people who use YELLOW as their team name in their profile appear listed as m
 
 ## Competition teams
 
+**WARNING: This feature is no longer supported, used at your own risks.**
+
 To create or join a competition team, you need to first register to a competition.
 
 [[images/C4C_register.png]]
