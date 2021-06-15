@@ -30,7 +30,7 @@ docker-compose exec django bash
 
 ### Erase user
 
-**/!/ First step: check the user's email address to ensure you won't erase an account under the demand of another user  /!/**
+**/!/ Always check the user's email address to ensure you won't erase an account under the demand of another user  /!/**
 
 ```
 docker-compose exec django bash
@@ -41,7 +41,7 @@ docker-compose exec django bash
 
 ### Change username
 
-**Hint: only accept to change the username if the request is sent from the user's email address.**
+**Hint: check if the request is sent from the email address linked to the user account.**
 
 ```
 docker-compose exec django bash
