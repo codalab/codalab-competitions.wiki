@@ -52,3 +52,39 @@ docker-compose exec django bash
 >>> user.save()
 ```
 
+### Some platform admin functionalities
+
+* On the top right, under your username, you have a new button "admin monitoring links". It gives you the links to RabbitMQ and Flower interface. You still need the ID and password (you can find them in your .env file).
+
+* You have access to new status pages:
+	* https://<CODALAB URL>/health/simple_status
+	* https://<CODALAB URL>/health/status
+
+### How to flush the default queue?
+
+Log into each worker to check if they are stuck: 
+```
+docker logs -f compute_worker
+```
+
+If one worker is stuck then restart it:
+
+```
+docker stop compute_worker
+docker rm compute_worker
+big command from the wiki
+```
+
+
+Go to RabbitMQ interface
+
+https://<CODALAB URL>/admin_monitoring_links/
+
+
+In "Queues" tab we find the queue and restart it
+
+This one is the default queue (virtual host: "/"):
+
+![default_queue](https://user-images.githubusercontent.com/11784999/122090137-bca5af80-ce07-11eb-8323-9373343abbb0.png)
+
+To determine the workers linked to this queue, click on its name, then open the "Consumers" tab
