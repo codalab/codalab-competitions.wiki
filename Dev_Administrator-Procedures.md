@@ -86,3 +86,79 @@ This one is the default queue (virtual host: "/"):
 
 To determine the workers linked to this queue, click on its name, then open the "Consumers" tab
 
+
+### Delete all submissions from one user
+
+From the shell plus:
+
+```Python
+def delete_submission_files(submission):
+    from apps.web.utils import BundleStorage
+    url = submission.s3_file
+    if not url or url == '':
+        logger.error("Received an invalid url to convert to a key: {}".format(url))
+        return
+    # Remove the beginning of the URL (before bucket name) so we just have the path(key) to the file
+    sub_file_key = url.split("{}/".format(settings.AWS_STORAGE_PRIVATE_BUCKET_NAME))[-1]
+    # Path could also be in a format <bucket>.<url> so check that as well
+    sub_file_key = sub_file_key.split("{}.{}/".format(settings.AWS_STORAGE_PRIVATE_BUCKET_NAME, settings.AWS_S3_HOST))[-1]
+    BundleStorage.delete(sub_file_key)
+    data_file_attrs = [
+        'inputfile',
+        'runfile',
+        'output_file',
+        'private_output_file',
+        'stdout_file',
+        'stderr_file',
+        'history_file',
+        'scores_file',
+        'coopetition_file',
+        'detailed_results_file',
+        'prediction_runfile',
+        'prediction_output_file',
+        'prediction_stdout_file',
+        'prediction_stderr_file',
+        'ingestion_program_stdout_file',
+        'ingestion_program_stderr_file'
+    ]
+    for data_attr in data_file_attrs:
+        attr_obj = getattr(submission, data_attr)
+        storage = attr_obj.storage
+        if attr_obj.name and attr_obj.name != '':
+            logger.info("Attempting to delete storage file: {}".format(attr_obj.name))
+            storage.delete(attr_obj.name)
+my_subs = CompetitionSubmission.objects.filter(participant__user__username='pavao')  # OR CompetitionSubmission.bojects.filter(participant__user__email="<your-email>")
+print(my_subs)  # Ensure they're all yours and look correct
+for submission in my_subs:
+    delete_submission_files(submission)
+# One completed succesfully
+my_subs.delete()
+```
+
+### SSL certificate
+
+Renewed SSL certificate should be installed before the expiration. 
+
+In the case it's not done on time: 
+* https://www.certeurope.fr/blog/guide-csr-certificat/
+* https://fr.godaddy.com/help/generer-une-nouvelle-cle-pour-mon-certificat-4976
+
+Il suffit de copier le certificat au bon endroit, comme spécifié dans le fichier `.env`.
+Put SSL certificates in ./certs/ and they are mapped to /app/certs in the container.
+
+
+To renew in case it's needed:
+
+```
+sudo openssl genrsa -out private.key 2048
+sudo openssl req -new -out cert-codalab.csr -key private.key
+```
+
+Then copy/paste the content of cert-codalab.csr in GoDaddy (in "renew certificate")
+
+5 minutes later, you'll be able to download a zip containing the new certificate.
+* Concatenate the big certificate and [...]bundle[...].crt together into [...].chained.crt
+* Rename the big certificate to codalab.crt (or how it is called in .env file)
+
+Then restart `docker-compose`.
+
