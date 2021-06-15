@@ -76,7 +76,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 
 ## 3) Developers and administrators
 Developers should first go through section 2.3.
-* [Execution environment](Execution_Environment) 
+* [Administrator procedures](Dev_Administrator-Procedures) 
 * [Developer Guidelines](Dev_Developer-Guidelines) 
 * [Instance debugging & testing](https://github.com/codalab/codalab-competitions/wiki/Instance-Hosts-Commands-and-Debugging)
 * [Executing jobs](Dev_Executing-jobs-on-Windows-and-Linux) 
