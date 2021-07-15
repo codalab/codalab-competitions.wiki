@@ -55,8 +55,8 @@
 - Create a configuration file named `.env` and save it with the following content:
 
 ```
-BROKER_URL = <YOUR_BROKER_URL>
-BROKER_USE_SSL = True
+BROKER_URL=<YOUR_BROKER_URL>
+BROKER_USE_SSL=True
 ```
 
 - Run the following command:
