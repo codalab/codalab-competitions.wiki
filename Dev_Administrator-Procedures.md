@@ -162,3 +162,10 @@ Then copy/paste the content of cert-codalab.csr in GoDaddy (in "renew certificat
 
 Then restart `docker-compose`.
 
+
+### Admins URL
+
+* Health status: ???
+* Health simple status: ???
+* Django interface: ???
+* RabbitMQ interface: ???
