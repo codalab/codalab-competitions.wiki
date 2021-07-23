@@ -165,7 +165,10 @@ Then restart `docker-compose`.
 
 ### Admins URL
 
-* Health status: ???
-* Health simple status: ???
-* Django interface: ???
-* RabbitMQ interface: ???
+* Health simple status: [\<codalab-url\>/health/simple_status/]()
+* Health status: [\<codalab-url\>/health/status/]()
+* Django: [\<codalab-url\>/hidden-admin/]()
+* RabbitMQ: [\<codalab-url\>:15671]()
+* Flower: [\<codalab-url\>:5555]()
+
+_Remark: for RabbitMQ and Flower, the port depends on the configuration of the instance (`.env` file). You can get this links on "Admin Monitoring Links" under your profile section._
