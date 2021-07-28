@@ -8,6 +8,10 @@ Release notes v1.5:
 - **Developers:** can run Codalab in dockers.
 - **Default docker:** if not special docker is specified, submissions are run in `codalab/codalab-legacy` the default docker, [which can be found on Github](https://github.com/codalab/docker-codalab-legacy-worker).
 
+Robot policy:
+Codalab does not forbid the use of robots (bots) to access the website, provided that it is not done with malicious intentions to disturb the normal use and jam the system.
+A user who abuses their rights by knowingly or recklessly using jamming submissions will have his account revoked.
+
 ## 1) Participants
 
 * [User Settings](https://github.com/codalab/codalab-competitions/wiki/User-Profile-Settings)
