@@ -33,7 +33,7 @@ program.zip
 
 The program.zip metadata file contains:
 ```
-command: python $program/evaluate.py $input $output
+command: python $program/evaluate.exe $input $output
 description: Example competition evaluation program.
 ```
 
