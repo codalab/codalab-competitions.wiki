@@ -92,6 +92,7 @@ docker run \
 
 * Then re-run the one line command above.
 
+_Remark: to use GPUs, go to the bottom of this guide._
 
 ## Assigning a queue to a competition
 Go to your competition page and click "Edit":
@@ -116,3 +117,27 @@ sudo crontab -e
 ```bash
 @daily docker system prune -af
 ```
+
+## Using GPU
+
+#### Prerequisite
+
+Install `cuda`, `nvidia`, `docker` and `nvidia-docker`
+
+#### Command to launch the worker
+
+In order to use GPU compute workers, you need to change the command on **Step 3** by this one:
+
+```
+sudo mkdir -p /tmp/codalab && nvidia-docker run \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v /var/lib/nvidia-docker/nvidia-docker.sock:/var/lib/nvidia-docker/nvidia-docker.sock \
+    -v /tmp/codalab:/tmp/codalab \
+    -d \
+    --name compute_worker \
+    --env-file .env \
+    --restart unless-stopped \
+    --log-opt max-size=50m \
+    --log-opt max-file=3 \
+    codalab/competitions-v1-nvidia-worker:v1.5-compat
+``` 
