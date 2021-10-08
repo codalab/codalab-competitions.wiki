@@ -126,7 +126,7 @@ Install `cuda`, `nvidia`, `docker` and `nvidia-docker`
 
 #### Command to launch the worker
 
-In order to use GPU compute workers, you need to change the command on **Step 3** by this one:
+In order to use GPU compute workers, you need to replace the command on **Step 3** by this one:
 
 ```
 sudo mkdir -p /tmp/codalab && nvidia-docker run \
