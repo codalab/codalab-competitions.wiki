@@ -122,7 +122,7 @@ sudo crontab -e
 
 #### Prerequisite
 
-Install `cuda`, `nvidia`, `docker` and `nvidia-docker`
+Install `cuda`, `nvidia`, `docker` and `nvidia-docker` (system dependent)
 
 #### Command to launch the worker
 
