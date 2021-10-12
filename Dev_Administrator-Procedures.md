@@ -167,6 +167,7 @@ Then restart `docker-compose`.
 
 * Health simple status: [\<codalab-url\>/health/simple_status/]()
 * Health status: [\<codalab-url\>/health/status/]()
+* Storage analytics: [\<codalab-url\>/health/storage/]()
 * Django: [\<codalab-url\>/hidden-admin/]() or [\<codalab-url\>/admin/]()
 * RabbitMQ: [\<codalab-url\>:15671]()
 * Flower: [\<codalab-url\>:5555]()
