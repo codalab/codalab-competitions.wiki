@@ -1,5 +1,13 @@
 # Administrator procedures
 
+### Re-build the Docker containers
+
+If you change from one branch to another (e.g. Python2 version to Python3), you need to re-build the containers using:
+
+```
+docker-compose build -no-cache
+```
+
 ### Delete all contents of database
 
 In `codalab-competitions` folder, on the CodaLab instance:
