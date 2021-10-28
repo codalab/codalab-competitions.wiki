@@ -5,7 +5,7 @@
 If you change from one branch to another (e.g. Python2 version to Python3), you need to re-build the containers using:
 
 ```
-docker-compose build -no-cache
+docker-compose build --no-cache
 docker-compose up -d
 ```
 
