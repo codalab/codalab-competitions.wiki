@@ -141,3 +141,7 @@ sudo mkdir -p /tmp/codalab && nvidia-docker run \
     --log-opt max-file=3 \
     codalab/competitions-v1-nvidia-worker:v1.5-compat
 ``` 
+
+##### Side remark on GPU computation
+
+The default competition Docker image is `codalab/codalab-legacy:py3`. In order to use GPUs, you should use as a basis the image `codalab/codalab-legacy:gpu` which contains useful dependencies for GPU usage. Here, we are talking about the containers in which the submission are executed, not the containers of the workers themselves.
