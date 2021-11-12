@@ -54,6 +54,7 @@ Note that here minio will be called both from the browser and from within the co
 ```bash
 127.0.0.1 minio
 ```
+with minio here refering to the container name.
 
 ### Minio service with SSL [Outdated and incomplete]
 
