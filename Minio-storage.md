@@ -21,21 +21,41 @@ Open port `80` and optionally `443` for SSL
 
 ## Minio running
 
-_TODO: Add more information here. Do we need to generate keys instead of using "1234567890"?_
+### Basic Minio service without SSL
 
-### without SSL
+This is recommended for users who wish to host a local minio as their storage, for testing purposes, or for a locally hosted platform.
+
+First create a docker-compose file dedicated to the minio service.  
+To do so, create a file called docker-compose-minio.yml with the following content  
 
 ```bash
-docker run -p 80:80 \
-  -e "MINIO_ACCESS_KEY=1234567890" \
-  -e "MINIO_SECRET_KEY=1234567890" \
-  -v ~/data:/data \
-  -v ~/minio_config:/root/.minio \
-  -d \
-  minio/minio server --address ":80" /data
+version: '2'
+services:
+  minio:
+    image: minio/minio
+    environment:
+      MINIO_ROOT_USER: 1234567890
+      MINIO_ROOT_PASSWORD: 1234567890
+    ports: ["9000:9000"]
+    command: server --address ":9000" /data
+    volumes:
+      - ~/data:/data
+      - ~/minio_config:/root/.minio
+    container_name: minio
 ```
 
-### with SSL
+You can now start the service with 
+```bash
+docker-compose -f docker-compose-minio.yml up -d 
+```
+
+doing so will pull the image and start the service. 
+Note that here minio will be called both from the browser and from within the containers. So on Windows for example, accessing the service from within a container will require that a host must configurated so that the container points towards the localhost. To do so, edit your "etc/hosts" file and add the following line : 
+```bash
+127.0.0.1 minio
+```
+
+### Minio service with SSL [Outdated and incomplete]
 
 Make sure your SSL certs are named `public.crt` and `private.key`, then place them in the `~/minio_config/certs` directory.
 
@@ -48,51 +68,56 @@ docker run -p 443:443 \
   -d \
   minio/minio server --address ":443" /data
 ```
+More information on the SSL configuration and certificates generation
 
-## Codalab related tasks
+## Configurating the Minio with regards to Codalab [In Construction]
 
+Mandatory steps regardless of if the installation is local or not.
 
 1. create private bucket, I named mine "private"
-1. create public bucket, I named mine "public"
-1. public bucket gets "read" perms
-1. Modify your codalab-competition's `.env` to use the settings, something like:
+2. create public bucket, I named mine "public"
+3. public bucket gets "read" perms
+4. Modify your codalab-competition's `.env` to use the settings:
 
 ```bash
     # Minio
-    DEFAULT_FILE_STORAGE=storages.backends.s3boto.S3BotoStorage
-    AWS_ACCESS_KEY_ID=12345
-    AWS_SECRET_ACCESS_KEY=12345
+    DEFAULT_FILE_STORAGE=storages.backends.s3boto3.S3Boto3Storage
+    AWS_ACCESS_KEY_ID=1234567890
+    AWS_SECRET_ACCESS_KEY=1234567890
     AWS_STORAGE_BUCKET_NAME=public
     AWS_STORAGE_PRIVATE_BUCKET_NAME=private
     AWS_S3_CALLING_FORMAT=boto.s3.connection.OrdinaryCallingFormat
-    
-    # Make sure you change "YOURHOST" below to the proper hostname/address!
-    AWS_S3_HOST=minio.YOURHOST.com
-
+    AWS_S3_HOST=minio:9000 # Minio host, without http/https. I
     AWS_QUERYSTRING_AUTH=False
     S3DIRECT_REGION=us-east-1
     S3_USE_SIGV4=True
+    AWS_S3_ENDPOINT_URL=http://minio:9000 # Minio host, with http/https
+    AWS_S3_REGION_NAME=us-east-1 # Your region name
+    AWS_S3_SIGNATURE_VERSION=s3v4
+    AWS_S3_ADDRESSING_STYLE=path
+    AWS_S3_USE_SSL=False # Beware if SSL is used or not in your configuration
+    S3DIRECT_URL_STRUCTURE=http://{0}/{1} # Beware to use https if SSL is configurated.
 ```
 
-Setting policies using minio's "mc" helper:
 
+### Setting policies using minio's "mc" helper [In Construction]:
+We're making the minio docker container and getting a shell into it
 ```bash
-# We're making the minio docker container and getting a shell into it
 $ docker run -it --entrypoint=/bin/sh minio/mc
-# export AWS_S3_ENDPOINT_URL=http://172.17.0.1
-# export MINIO_ACCESS_KEY=1234567890
-# export MINIO_SECRET_KEY=1234567890
-# export AWS_STORAGE_BUCKET_NAME=public
-# export AWS_STORAGE_PRIVATE_BUCKET_NAME=private
-# /usr/bin/mc config host add minio_docker $AWS_S3_ENDPOINT_URL $MINIO_ACCESS_KEY $MINIO_SECRET_KEY;
-# /usr/bin/mc mb minio_docker/$AWS_STORAGE_BUCKET_NAME;
-# /usr/bin/mc mb minio_docker/$AWS_STORAGE_PRIVATE_BUCKET_NAME;
-# /usr/bin/mc policy set download minio_docker/$AWS_STORAGE_BUCKET_NAME;
+```
+In the docker container, create some env var:
+```bash
+export AWS_S3_ENDPOINT_URL=http://172.17.0.1 # Might not be necessary since this is required in the .env with minio
+export MINIO_SECRET_KEY=1234567890 # Not be necessary if the minio is created with a dedicated docker-compose file.
+export AWS_STORAGE_BUCKET_NAME=public # Same as both points above
+export AWS_STORAGE_PRIVATE_BUCKET_NAME=private # Same as both points above
+/usr/bin/mc config host add minio_docker $AWS_S3_ENDPOINT_URL $MINIO_ACCESS_KEY $MINIO_SECRET_KEY; # Only necessary with SSL
+/usr/bin/mc mb minio_docker/$AWS_STORAGE_BUCKET_NAME; 
+/usr/bin/mc mb minio_docker/$AWS_STORAGE_PRIVATE_BUCKET_NAME;
+/usr/bin/mc policy set download minio_docker/$AWS_STORAGE_BUCKET_NAME;
 ```
 
-
-
-# SSL
+# SSL : complementary information [Incomplete]
 
 ### Setup (Certbot)[https://certbot.eff.org/]
 
@@ -202,3 +227,4 @@ crontab -e
 # Add this line
 @daily /path/to/backup_storage.sh
 ```
+***
