@@ -50,7 +50,7 @@ docker-compose -f docker-compose-minio.yml up -d
 ```
 
 doing so will pull the image and start the service. 
-Note that here minio will be called both from the browser and from within the containers. So on Windows for example, accessing the service from within a container will require that a host must configurated so that the container points towards the localhost. To do so, edit your "etc/hosts" file and add the following line : 
+Note that here minio will be called both from the browser and from within the containers. **So on Windows for example**, accessing the service from within a container will require that a host must configurated so that the container points towards the localhost. To do so, edit your "etc/hosts" file and add the following line : 
 ```bash
 127.0.0.1 minio
 ```
