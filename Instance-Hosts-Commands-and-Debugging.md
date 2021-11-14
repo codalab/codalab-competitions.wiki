@@ -13,7 +13,7 @@ To view a specific container's logs, use ```docker logs -f <container-name>``` w
 the container you wish to view. IE: ```docker logs -f django``` to view django logs. The `-f` flag is for `follow`.
 
 To view all logs outputs from the project currently ( *Good for debugging several containers* ) use
-```docker-compsoe logs -f```. This will stream all logs from all active containers.
+```docker-compose logs -f```. This will stream all logs from all active containers.
 
 ---
 
