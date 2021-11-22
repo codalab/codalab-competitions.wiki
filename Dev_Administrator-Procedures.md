@@ -136,7 +136,7 @@ def delete_submission_files(submission):
         if attr_obj.name and attr_obj.name != '':
             logger.info("Attempting to delete storage file: {}".format(attr_obj.name))
             storage.delete(attr_obj.name)
-my_subs = CompetitionSubmission.objects.filter(participant__user__username='pavao')  # OR CompetitionSubmission.bojects.filter(participant__user__email="<your-email>")
+my_subs = CompetitionSubmission.objects.filter(participant__user__username='username')  # OR CompetitionSubmission.bojects.filter(participant__user__email="<your-email>")
 print(my_subs)  # Ensure they're all yours and look correct
 for submission in my_subs:
     delete_submission_files(submission)
