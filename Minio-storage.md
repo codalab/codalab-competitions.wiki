@@ -102,16 +102,20 @@ Mandatory steps regardless of if the installation is local or not.
 
 
 ### Setting policies using minio's "mc" helper [In Construction]:
-We're making the minio docker container and getting a shell into it
+We're making the minio docker container and getting a shell into it using Minio Client ([mc](https://docs.min.io/docs/minio-client-complete-guide.html))
 ```bash
 $ docker run -it --entrypoint=/bin/sh minio/mc
 ```
-In the docker container, create some env var:
-```bash
+In the docker container, create some envrionment variable:
+```
+bash
 export AWS_S3_ENDPOINT_URL=http://172.17.0.1 # Might not be necessary since this is required in the .env with minio
 export MINIO_SECRET_KEY=1234567890 # Not be necessary if the minio is created with a dedicated docker-compose file.
 export AWS_STORAGE_BUCKET_NAME=public # Same as both points above
 export AWS_STORAGE_PRIVATE_BUCKET_NAME=private # Same as both points above
+```  
+Using the minio client, configurate the buckets policies
+```
 /usr/bin/mc config host add minio_docker $AWS_S3_ENDPOINT_URL $MINIO_ACCESS_KEY $MINIO_SECRET_KEY; # Only necessary with SSL
 /usr/bin/mc mb minio_docker/$AWS_STORAGE_BUCKET_NAME; 
 /usr/bin/mc mb minio_docker/$AWS_STORAGE_PRIVATE_BUCKET_NAME;
