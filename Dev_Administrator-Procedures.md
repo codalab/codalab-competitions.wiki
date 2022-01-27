@@ -61,6 +61,14 @@ docker-compose exec django bash
 >>> user.save()
 ```
 
+### Confirm user's email by hand
+
+```
+docker-compose exec django bash
+# python manage.py shell_plus
+# TODO: use email object or user object?
+```
+
 ### Some platform admin functionalities
 
 * On the top right, under your username, you have a new button "admin monitoring links". It gives you the links to RabbitMQ and Flower interface. You still need the ID and password (you can find them in your .env file).
