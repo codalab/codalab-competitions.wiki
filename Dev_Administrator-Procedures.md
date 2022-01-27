@@ -66,7 +66,9 @@ docker-compose exec django bash
 ```
 docker-compose exec django bash
 # python manage.py shell_plus
-# TODO: use email object or user object?
+>>> email = EmailAddress.objects.get(email="user email")
+>>> email.verified = True
+>>> email.save()
 ```
 
 ### Some platform admin functionalities
