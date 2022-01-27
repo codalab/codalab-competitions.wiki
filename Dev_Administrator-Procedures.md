@@ -63,6 +63,8 @@ docker-compose exec django bash
 
 ### Confirm user's email by hand
 
+_Note that if the user couldn't receive the registration email, he/she may not be able to receive future emails._
+
 ```
 docker-compose exec django bash
 # python manage.py shell_plus
