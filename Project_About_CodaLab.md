@@ -42,7 +42,7 @@ worksheets and competitions.
 
 CodaLab has received important contributions from many people, and we would like to thank their efforts in making CodaLab what it is today:
 
-Benjamin Aaron Bearce, Pujun Bhatnagar, Justin Carden, Richard Caruana, Francis Cleary, Laurent Darré, Sergio Escalera, Ivan Judson, Arslan Kabeer, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Cedric Vachaudez, Paul Viola, Erick Watson, Tony Yang, Flavio Zhingri, Michael Zyskowski, James Keith, Bailey Trefts, Nic Threfts, Zhen Xu, Adrien Pavao, Anne-Catherine Letournel, Dinh Tuan Tran, Wei-Wei Tu, Xiawei Guo, Zhenwu Liu.
+Benjamin Aaron Bearce, Pujun Bhatnagar, Feng Bin, Justin Carden, Richard Caruana, Francis Cleary, Laurent Darré, Sergio Escalera, Xiawei Guo, Jennifer He, Ivan Judson, Arslan Kabeer, James Keith, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Anne-Catherine Letournel, Zhenwu Liu, Adrien Pavao, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Laurent Senta, Xavier Baro Sole, Tyler Thomas, Dinh Tuan Tran, Bailey Trefts, Nic Threfts, Wei-Wei Tu, Cedric Vachaudez, Paul Viola, Erick Watson, Zhen Xu, Tony Yang, Flavio Zhingri, Michael Zyskowski.
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/logo_collage.png)
 
