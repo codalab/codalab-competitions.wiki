@@ -53,13 +53,15 @@ Then ssh into your machine and run the following commands:
 
 Note: `vim` is an editor coming with Ubuntu. If you rather use emacs, type first `sudo apt-get install emacs`.
 
-* Add in `.env` the line `BROKER_URL=` and paste your worker queue key:
+* Add the following lines in `.env` (paste **your own key**):
 
- 	`BROKER_URL=pyamqp://6ad9ac58-88e3-4a22-9be7-6ed5126ef388:40546f9d-0f2e-4413-a6b2-a1d86cad2b30@localhost/37324ab2-ee78-4e8d-a6ee-6089a159d253`
+```
+BROKER_URL=pyamqp://6ad9ac58-88e3-4a22-9be7-6ed5126ef388:40546f9d-0f2e-4413-a6b2-a1d86cad2b30@localhost/37324ab2-ee78-4e8d-a6ee-6089a159d253
+BROKER_USE_SSL=True
+```
 
-To get your key, see previous section. **KNOWN BUG**: Sometimes the server IP address or URL is replaced by `localhost`, like in the example above. If you get this, substitute `localhost` by the IP address or URL of your server.
+To get your queue's key, see previous section. **KNOWN BUG**: Sometimes the server IP address or URL is replaced by `localhost`, like in the example above. If you get this, substitute `localhost` by the IP address or URL of your server.
 
-* Add `BROKER_USE_SSL=True` in `.env`.
 
 ### Step 3: Start the worker
 
