@@ -19,6 +19,7 @@ mkdir -p /tmp/codalab && docker run \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /tmp/codalab:/tmp/codalab \
     --env BROKER_URL=<queue broker url> \
+    --env BROKER_USE_SSL=True \
     -d \
     --restart unless-stopped \
     codalab/competitions-v1-compute-worker:latest
