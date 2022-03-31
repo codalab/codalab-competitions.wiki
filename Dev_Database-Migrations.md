@@ -16,7 +16,7 @@ The safest option is to make a copy/clone/snapshot of the database representing 
 
 *IMPORTANT*: It is the responsibility of both testers and developers to test and validate a migration as the nature of what they are can destroy data permanently. 
 
-### 2022 update:
+### 2022 update
 
 Use this to perform migration:
 
