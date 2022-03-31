@@ -15,3 +15,14 @@ The migration created is a python script which is executed when migrate is run. 
 The safest option is to make a copy/clone/snapshot of the database representing the state of the models before changes are made, making the changes and testing the application of the migration.
 
 *IMPORTANT*: It is the responsibility of both testers and developers to test and validate a migration as the nature of what they are can destroy data permanently. 
+
+### 2022 update:
+
+Use this to perform migration:
+
+```
+docker-compose up -d
+docker-compose exec django bash
+python3 manage.py makemigrations
+python3 manage.py migrate
+```
