@@ -1,7 +1,7 @@
 ## Compute Pi competition
 
 This is a very simple example of competition with code submission, not using an ingestion program. For examples using an ingestion program, see [Yellow world](Example_yellow_world) or [Iris](Example_iris).
-* [View the competition](https://codalab.lri.fr/competitions/44?secret_key=11dd44e3-2e9a-4a48-ac91-e2949ac8f3cc) -- To be moved to public server.
+* [View the competition](https://codalab.lisn.upsaclay.fr/competitions/3738)
 * [View the competition bundle](https://github.com/codalab/competition-examples/tree/master/basic-competition-bundles/Compute_pi)
 * [Download the competition bundle](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Compute_pi/compute_pi_competition_bundle.zip)
 * [Download the sample submission](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Compute_pi/compute_pi_sample_submission.zip)
