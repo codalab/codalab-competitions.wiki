@@ -86,11 +86,11 @@ docker run \
 
 * Make a submission to your competition and check logs with to confirm it is working:
 
- 	`$ docker logs -f <DOCKER PS ID>`
+ 	`$ docker logs -f compute_worker`
 
 * Should you need to change the queue that your compute worker listens to, edit again `.env`, then run:
 
- 	`$ docker kill <DOCKER PS ID>`
+ 	`$ docker kill compute_worker`
 
 * Then re-run the one line command above.
 
