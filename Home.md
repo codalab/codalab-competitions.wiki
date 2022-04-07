@@ -27,7 +27,7 @@ The public instance of Codalab may be used to organize research or education com
 * [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
 * [ChaLab Wizard](https://chalab.lri.fr/). For standard users only needing 2-phase competitions with results or code submission, and a single "metric", [see instructions](https://github.com/codalab/chalab/wiki). 
 * [Codalab competition roadmap](User_Competition-Roadmap). For advanced users desiring more flexibility, Codalab competition bundles allow arbitrary number of phases and metrics, use of customized ingestion and scoring programs, and more... 
-   * [Sample Competitions](https://github.com/codalab/competition-examples) 
+   * [Sample Competitions](https://github.com/codalab/codalab-competitions/wiki/Sample-Competitions) 
    * [Building a Competition Bundle](User_Building-a-Competition-Bundle)
    * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) 
    * [Building a Scoring Program](User_Building-a-Scoring-Program-for-a-Competition)
