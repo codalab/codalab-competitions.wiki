@@ -10,4 +10,4 @@ In [basic-competition-bundles](https://github.com/codalab/competition-examples/t
 
 ### GPU template
 
-If you which to create a competition that uses **GPU**, you can use the following template: [Sample Insect Competition](https://github.com/ihsaan-ullah/create_a_challenge)
+If you wish to create a competition that uses **GPU**, you can use the following template: [Sample Insect Competition](https://github.com/ihsaan-ullah/create_a_challenge)
