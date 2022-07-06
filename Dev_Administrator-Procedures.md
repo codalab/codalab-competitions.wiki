@@ -156,6 +156,17 @@ for submission in my_subs:
 my_subs.delete()
 ```
 
+### Edit the upper bound limit of the max submission size for competitions
+
+If you need to limit the range within which organizers can choose to limit the size of user submissions for their competitions, here is the procedure:
+
+* Be sure to be connected with an admin account
+* Go into the *Admin Competitions Manager* page from the top right corner menu
+* Change the value of the *Upper bound of the max submission size* that you want to update (multi-select is possible).
+* Save your changes
+
+**Important** If you have decreased the value of the *Upper bound of the max submission size* below the current value of the *Max submission size* : Note that participants will still be able to submit files that have sizes up to the current *Max submission size*. In this case, in order to take into account the new limit you will have to ask the organizer to change the *Max submission size* *or* modify it directly from shell_plus and then notify the organizer of the change
+
 ### SSL certificate
 
 Renewed SSL certificate should be installed before the expiration. 
