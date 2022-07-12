@@ -45,7 +45,7 @@ docker-compose exec django bash
 docker-compose exec django bash
 # python manage.py shell_plus
 >>> user = ClUser.objects.get(username="user name")    # or (email="user email")
->>> user.delete() # ??? Don't seem to work at all ???
+>>> user.delete()
 ```
 
 ### Change username
