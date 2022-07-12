@@ -77,7 +77,7 @@ docker run \
     --restart unless-stopped \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /tmp/codalab:/tmp/codalab \
-    codalab/competitions-v1-compute-worker:1.1.5
+    codalab/competitions-v1-compute-worker:1.2
 ```
 
 * Get the ID of the docker process
@@ -147,3 +147,8 @@ sudo mkdir -p /tmp/codalab && nvidia-docker run \
 ##### Side remark on GPU computation
 
 The default competition Docker image is `codalab/codalab-legacy:py3`. In order to use GPUs, you should use as a basis the image `codalab/codalab-legacy:gpu` which contains useful dependencies for GPU usage. Here, we are talking about the containers in which the submission are executed, not the containers of the workers themselves.
+
+
+## Data directly inside the worker
+
+The folder `/data` is shared between the host (the compute worker) and the container running the submission (a new container is created for each submission). This means that **you can put data directly in your worker, in `/data`, and access it during the computation**. You'll need to modify the scoring and/or ingestion programs accordingly.
