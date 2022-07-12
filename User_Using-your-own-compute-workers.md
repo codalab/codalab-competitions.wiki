@@ -141,7 +141,7 @@ sudo mkdir -p /tmp/codalab && nvidia-docker run \
     --restart unless-stopped \
     --log-opt max-size=50m \
     --log-opt max-file=3 \
-    codalab/competitions-v1-nvidia-worker:v1.5-compat
+    codalab/competitions-v1-nvidia-worker:1.0
 ``` 
 
 ##### Side remark on GPU computation
