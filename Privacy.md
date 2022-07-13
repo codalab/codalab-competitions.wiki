@@ -2,7 +2,7 @@
 
 Codalab competitions ("us", "we", or "our") operates the public instance of Codalab competitions, including  `https://codalab.lisn.fr/`, `https://competitions.codalab.org/`, `https://chahub.org/`, et `https://chalab.lri.fr/` (the Codalab competition websites); this document only applies to these sites, not to other instances.
 
-**Hosting:** The Codalab competition websites are administered by [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en) and maintained by LISN, Campus Universitaire Bât 650-660 – 1 rue Raimond Castaing – 91190 Gif-sur-Yvette, FRANCE.   
+**Hosting:** The Codalab competition websites are administered by [Université Paris-Saclay](https://www.universite-paris-saclay.fr/en) and maintained by LISN lab, Campus Universitaire Bât 650-660 – 1 rue Raimond Castaing – 91190 Gif-sur-Yvette, FRANCE.   
 
 **Privacy Policy:**
 The information that Codalab Competitions obtains about a User on its website is used for non-commercial or political purposes in the [framework defined by CNIL](https://www.cnil.fr/fr/declaration/pdf/14481). Such information includes the name and e-mail address of the User, which the User may voluntarily decide to provide. You may opt out receiving email from the platform and its administrators by editing your profile. According to the law n° 78-17 "Informatique et Libertés/software and freedoms", you have the right to access the information as well as to rectify and delete data that concerns you personally on this site. To exercise this right, please [contact us](mailto:info@codalab.org). 
