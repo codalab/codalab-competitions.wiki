@@ -167,6 +167,30 @@ If you need to limit the range within which organizers can choose to limit the s
 
 **Important** If you have decreased the value of the *Upper bound of the max submission size* below the current value of the *Max submission size* : Note that participants will still be able to submit files that have sizes up to the current *Max submission size*. In this case, in order to take into account the new limit you will have to ask the organizer to change the *Max submission size* *or* modify it directly from shell_plus and then notify the organizer of the change
 
+### Storage analytics
+
+The storage analytics page is accessible at [\<codalab-url\>/health/storage]()
+It will display the last analysis.
+The analysis takes place every Sunday at 2am and takes hours to run.
+
+If you want to trigger the analysis task manually you can do the following:
+- Start the app: `docker-compose up -d`
+- Bash into the django container and start a python console:
+  - `docker-compose exec django bash`
+  - `python manage.py shell_plus`
+- Manually start the task:
+  - `from apps.web.tasks import create_storage_analytics_snapshot`
+  - `eager_results = create_storage_analytics_snapshot.apply_async()`
+  - If you check the logs of the app you should see "_Task create_storage_analytics_snapshot started_" coming from the worker_site container
+  - At any time you can check the status of the task: `eager_results.status`
+  - You can also have a more detailed progress status by checking the amount of submissions with a computed sub_size attribute:
+     - `from apps.web.models import CompetitionSubmission`
+     - `error_count=CompetitionSubmission.objects.filter(sub_size=-1).count()`
+     - `not_done_count=CompetitionSubmission.objects.filter(sub_size=0).count()`
+     - `done_count=CompetitionSubmission.objects.filter(sub_size__gt=0).count()`
+   - If you have to restart the task, don't worry it will only compute the size of the submissions that hasn't been computed yet.
+- Once the task is over you should be able to see the results on the [\<codalab-url\>/health/storage]()
+
 ### SSL certificate
 
 Renewed SSL certificate should be installed before the expiration. 
