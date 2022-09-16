@@ -10,7 +10,7 @@ The information that Codalab Competitions obtains about a User on its website is
 **Information Collection And Use:**
 We may use your User Information to contact you with newsletters and updates about new features of the Codalab competition website. Like many site operators, we collect information (Log Data) that your browser sends
 whenever you visit the Codalab competition website.  This Log Data may include information such as your computer's Internet Protocol address, browser type, browser version, the pages that you visit, the time and date
-of your visit, the time spent on those pages and other statistics.  In addition, we may use third party services such as Google Analytics that collect, monitor and analyze usage. Like for many sites, we use "cookies" to collect information. You can instruct your browser to refuse all cookies or to indicate
+of your visit, the time spent on those pages and other statistics. Like for many sites, we use "cookies" to collect information. You can instruct your browser to refuse all cookies or to indicate
 when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of the Codalab competition website.
 
 **Credits:**
