@@ -154,3 +154,15 @@ The default competition Docker image is `codalab/codalab-legacy:py3`. In order t
 The folder `/data` is shared between the host (the compute worker) and the container running the submission (a new container is created for each submission). This means that **you can put data directly in your worker, in `/data`, and read-only access it during the computation**. You'll need to modify the scoring and/or ingestion programs accordingly.
 
 **/!\\** If you have several workers in your queue, remember to have the data accessible for each one.
+
+
+## GPU troubleshooting
+
+Sometimes it can happen that a participant submission exhausts available shared memory, the following commands added to the worker fixed the memory problems:
+
+```python
+# Set shared memory
+'--shm-size=8G',
+# Set IPC
+'--ipc=host',
+```
