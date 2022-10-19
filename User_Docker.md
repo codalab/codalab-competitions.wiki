@@ -2,7 +2,7 @@ CodaLab always runs submissions inside Docker environments. This page is a cheat
 
 Imagine that you want to change/modify the version of Python Codalab competition used by default `codalab/default`, which points right now to [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) a.k.a. `codalab/codalab-legacy`.
 
-### Interactive modification
+## Interactive modification
 One way to modify the default docker is to:
 1) [Install docker](Installing-Docker). Create a repo e.g. myrepo/codalab
 2) At the prompt, type: `docker run -itd -u root codalab/codalab-legacy /bin/bash`
@@ -15,7 +15,8 @@ One way to modify the default docker is to:
 8) `docker login`
 8) `docker push myrepo/codalab:legacy`
 
-### Dockerfile
+## Dockerfile
+
 Another way to modify the default docker is to:
 1) [Install docker](Installing-Docker). Create a repo e.g. myrepo/codalab
 2) Folk or download [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) from Github.
@@ -35,7 +36,7 @@ Be sure to run the docker build command from within the directory that contains 
 5) Push your image to the repo:
 `docker push myrepo/codalab:legacy`
 
-### Setup your own Docker image in your competition
+## Setup your own Docker image in your competition
 
 Once your Docker image is ready, you can set it up in your competition, either by:
 
@@ -48,7 +49,12 @@ competition_docker_image: myrepo/codalab:legacy
 ![competition_docker_image_field](https://user-images.githubusercontent.com/11784999/111654462-11d22500-8809-11eb-9b68-dd23371679d5.png)
 
 
-CREDITS: This page is inspired by this [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly).
+## Default docker image
+
+If no docker image is specified, submissions are run in `codalab/codalab-legacy` the default docker, [which can be found on Github](https://github.com/codalab/docker-codalab-legacy-worker).    
+**2022 Warning:** [the default docker has been updated, old competitions may be affected](https://groups.google.com/g/codalab-competitions/c/ePhMJKpcDFM/m/NhAXbyNwBgAJ).
+
+_CREDITS: This page is inspired by this [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly)._
 
 
 
