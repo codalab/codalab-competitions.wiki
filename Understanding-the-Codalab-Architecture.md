@@ -23,6 +23,14 @@ Organizers can:
 * [Create their own queue and attach workers](User_Using-your-own-compute-workers) i.e. have their own private "back-end". When you create a queue, you can re-direct the submissions of your competitions to compute workers of your choice. You can attach several workers to the same queue, but each competition has a single queue. You can attach multiple competitions to the same queue. You can share your queue with other organizers or keep it private.
 * Run an entire Codalab instance of their own with a [preconfigured AMI](codalab-competitions/wiki/Codalab-AMI) or [from scratch](Setup-Local-Competitions) -- should not be necessary for most users, particularly because they can customize their front end WITHOUT running their own front-end server.
 
+
+### Compute workers
+
+Internal and external compute workers can be linked to CodaLab competitions. The queues dispatch the jobs between the compute workers. Note that a queue can receive jobs (submissions) from several competitions, and can send them to several compute workers.
+
+![workers_scheme](https://user-images.githubusercontent.com/11784999/196706914-11143e3e-38f9-4bec-80fd-c32e4f783899.png)
+
+
 ### Docker
 
 We use docker to manage our local development and deploy our environments because 
