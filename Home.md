@@ -2,17 +2,14 @@
 
 CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on Codalab are **machine learning** (data science) competitions, but Codalab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
 
-Release notes v1.5:
-- **Participants:** can join competition-specific teams.
-- **Organizers:** can enable/monitor competition-specific teams; can run competitions in their own docker; can launch their own compute workers (to process participants' submissions) without needing to run their own Codalab instance; can provide an ingestion program to receive/parse participants' submissions; can dump their competition bundle (to save changes made with the editor); can run their own instance in "single competition mode".
-- **Developers:** can run Codalab in dockers.
-- **Default docker:** if not special docker is specified, submissions are run in `codalab/codalab-legacy` the default docker, [which can be found on Github](https://github.com/codalab/docker-codalab-legacy-worker).    
-**2022 Warning:** [the default docker has been updated, old competitions may be affected](https://groups.google.com/g/codalab-competitions/c/ePhMJKpcDFM/m/NhAXbyNwBgAJ).
+#### Table of contents
+- [1. Participants](#1-participants)
+- [2. Organizers](#2-organizers)
+- [3. Developers and administrators](#3-developers-and-administrators)
+- [4. How you can contribute](#4-how-you-can-contribute)
+- [5. How to contact us](#5-how-to-contact-us)
 
-**Robot policy, reckless, or malicious behavior:**
-Codalab does not forbid the use of robots (bots) to access the website, provided that it is not done with malicious intentions to disturb the normal use and jam the system. A user who abuses their rights by knowingly, maliciously, or recklessly jamming the system, causing the system to crash, causing loss of data, or gaining access to unauthorized data, will be banned from accessing all Codalab services.
-
-## 1) Participants
+## 1. Participants
 
 * [User Settings](https://github.com/codalab/codalab-competitions/wiki/User-Profile-Settings)
 * [List of Current Competitions](https://competitions.codalab.org/competitions)
@@ -20,8 +17,8 @@ Codalab does not forbid the use of robots (bots) to access the website, provided
 * [Joining a Team](User_Teams)
 * [Frequently Asked Questions (FAQ)](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ)
 
-## 2) Organizers
-### 2.1) Organizers using the public Codalab instance
+## 2. Organizers
+### 2.1. Organizers using the public Codalab instance
 
 The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:info@codalab.org): you may have to supplement Codalab with additional computer workers.
 * [How to create your first competition on Codalab](https://towardsdatascience.com/how-to-create-a-competition-on-codalab-85d69580f9c8) (Quick hands-on guide)
@@ -48,14 +45,14 @@ The public instance of Codalab may be used to organize research or education com
 * [Contacting your participants](User_Notifications)
 * Accessing Codalab from your own website with [Codalab REST API](User_CompetitionAPI)
 
-### 2.2) Organizers providing custom "compute workers" 
+### 2.2. Organizers providing custom "compute workers" 
 If your competition needs extra computational power, you can easily add to the backend of the public Codalab instance your own server(s) to process participant submissions.
 * [Understanding the Codalab architecture](Understanding-the-Codalab-Architecture)
 * [Using your own compute workers](User_Using-your-own-compute-workers)
 * [Protocol for testing queues](Dev_test_queue)
 * [Administering compute workers using Fabric](Administering-compute-workers-using-Fabric)
 
-### 2.3) Organizers who want to run their own instance
+### 2.3. Organizers who want to run their own instance
 This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
 
 #### a) RUNNING CODALAB INSTANCE
@@ -78,7 +75,7 @@ This section explains how to run your own Codalab instance (front-end and back-e
 * [Instance Admin: Creating GPU Workers on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Creating-GPU-Workers-on-Google-Cloud)
 * [Instance Admin: Setting up Static IPs on Google Cloud](https://github.com/codalab/codalab-competitions/wiki/Setting-up-Static-IPs-on-Google-Cloud)
 
-## 3) Developers and administrators
+## 3. Developers and administrators
 Developers should first go through section 2.3.
 * [Administrator procedures](Dev_Administrator-Procedures) 
 * [Developer Guidelines](Dev_Developer-Guidelines) 
@@ -106,3 +103,4 @@ Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-im
 - The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). See [instructions](Dev_Issue-tracking).
 - In case of emergency, [contact us](mailto:info@codalab.org) directly.
 - If you wish to get in touch with the community, you can use the [Google Groups](https://groups.google.com/g/codalab-competitions)
+
