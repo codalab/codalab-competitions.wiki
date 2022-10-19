@@ -25,4 +25,7 @@ To see a current list of competitions hosted on the public instance of Codalab c
 When you submit code to the Codalab platform, your code is executed inside a docker container. This environment can be exactly reproduced on your local machine by downloading the corresponding docker image. The Codalab docker environment contains a large number of pre-loaded programs, such as Python. You can download or folk the default image [docker-codalab-legacy-worker](https://github.com/codalab/docker-codalab-legacy-worker) or get it from docker hub:[codalab/codalab-legacy](https://hub.docker.com/r/codalab/codalab-legacy/).
 If you are new to docker, [follow these instructions](https://docs.docker.com/get-started/) to install docker. You can quickly get up and running by following the [cheat sheet](User_Docker). If you are an organizer, you can specify your new docker as a [competition property](Organizer_Codalab-competition-YAML-definition-language) in the competition YAML file or the editor. [Contact us](mailto:info@codalab.org) if you need participants to specify their own docker.
 
+### What about robot policy, reckless, or malicious behavior?
+Codalab does not forbid the use of robots (bots) to access the website, provided that it is not done with malicious intentions to disturb the normal use and jam the system. A user who abuses their rights by knowingly, maliciously, or recklessly jamming the system, causing the system to crash, causing loss of data, or gaining access to unauthorized data, will be banned from accessing all Codalab services.
+
 
