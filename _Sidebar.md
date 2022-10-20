@@ -1,5 +1,5 @@
 * [Home](Home)
 * [FAQ](Project_CodaLab_FAQ)
-* [Governance Document](https://github.com/codalab/codalab/blob/master/docs/Community-Governance.md)
+* [Governance Document](https://github.com/codalab/codalab-competitions/wiki/Community-Governance)
 * [Privacy and Terms of Use](Privacy)
 * [About](Project_About_CodaLab)
