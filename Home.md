@@ -2,6 +2,8 @@
 
 CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on Codalab are **machine learning** (data science) competitions, but Codalab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
 
+To see Codalab Competition's in action, visit [codalab.lisn.fr](https://codalab.lisn.fr/).
+
 #### Table of contents
 - [1. Participants](#1-participants)
 - [2. Organizers](#2-organizers)
@@ -92,7 +94,7 @@ Developers should first go through section 2.3.
 
 ## 4) How you can contribute
 
-- Use [CodaLab Competitions](https://competitions.codalab.org) by either participating in a competition or hosting a new competition.
+- Use [CodaLab Competitions](https://codalab.lisn.fr/) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](Dev_Issue-tracking).
 - Submit pull requests on GitHub to implement new features or fix bugs.  Follow the [Developer Guidelines](Dev_Developer-Guidelines).
 - Improve this documentation. 
