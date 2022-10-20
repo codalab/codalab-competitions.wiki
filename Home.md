@@ -5,11 +5,11 @@ CodaLab Competitions is a powerful open source framework for **running competiti
 To see Codalab Competition's in action, visit [codalab.lisn.fr](https://codalab.lisn.fr/).
 
 #### Table of contents
-- [1. Participants](#1-participants)
-- [2. Organizers](#2-organizers)
-- [3. Developers and administrators](#3-developers-and-administrators)
-- [4. How you can contribute](#4-how-you-can-contribute)
-- [5. How to contact us](#5-how-to-contact-us)
+1. [Participants](#1-participants)
+1. [Organizers](#2-organizers)
+1. [Developers and administrators](#3-developers-and-administrators)
+1. [How you can contribute](#4-how-you-can-contribute)
+1. [How to contact us](#5-how-to-contact-us)
 
 ## 1. Participants
 
