@@ -23,7 +23,7 @@ To see Codalab Competition's in action, visit [codalab.lisn.fr](https://codalab.
 ### 2.1. Organizers using the public Codalab instance
 
 The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:info@codalab.org): you may have to supplement Codalab with additional computer workers.
-* [How to create your first competition on Codalab](https://towardsdatascience.com/how-to-create-a-competition-on-codalab-85d69580f9c8) (Quick hands-on guide)
+* [How to create your first competition on Codalab](https://github.com/codalab/codalab-competitions/wiki/Create-your-first-competition)
 * [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
 * **[Complete organizer guide](https://github.com/codalab/codalab-competitions/wiki/Organizer-guide)**, in which you'll learn how to build a competition bundle, write a scoring program, use Docker and more. Everything you need to organize your own competition!
 
