@@ -1,8 +1,8 @@
 # User manual
 
-CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on Codalab are **machine learning** (data science) competitions, but Codalab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
+CodaLab Competitions is a powerful open source framework for **running competitions** that involve result or code submission.  You can either **participate** in an existing competition or **host** a new competition. Most competitions hosted on CodaLab are **machine learning** (data science) competitions, but CodaLab is NOT limited to this application domain. It can accommodate any problem for which a solution can be provided in the form of a zip archive containing a number of files to be evaluated quantitatively by a scoring program (provided by the organizers). The scoring program must return a numeric score, which is displayed on a leaderboard where the performances of participants are compared.
 
-To see Codalab Competition's in action, visit [codalab.lisn.fr](https://codalab.lisn.fr/).
+To see CodaLab Competition's in action, visit [codalab.lisn.fr](https://codalab.lisn.fr/).
 
 #### Table of contents
 1. [Participants](#1-participants)
@@ -20,22 +20,22 @@ To see Codalab Competition's in action, visit [codalab.lisn.fr](https://codalab.
 * [Frequently Asked Questions (FAQ)](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ)
 
 ## 2. Organizers
-### 2.1. Organizers using the public Codalab instance
+### 2.1. Organizers using the public CodaLab instance
 
-The public instance of Codalab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:info@codalab.org): you may have to supplement Codalab with additional computer workers.
-* [How to create your first competition on Codalab](https://github.com/codalab/codalab-competitions/wiki/Create-your-first-competition)
+The public instance of CodaLab may be used to organize research or education competitions within the limits of our hosting capabilities. For **code submission** competitions, please [contact us](mailto:info@codalab.org): you may have to supplement CodaLab with additional computer workers.
+* [How to create your first competition on CodaLab](https://github.com/codalab/codalab-competitions/wiki/Create-your-first-competition)
 * [What does it take to organize a competition?](http://www.chalearn.org/tips.html) (ChaLearn tips)
 * **[Complete organizer guide](https://github.com/codalab/codalab-competitions/wiki/Organizer-guide)**, in which you'll learn how to build a competition bundle, write a scoring program, use Docker and more. Everything you need to organize your own competition!
 
 ### 2.2. Organizers providing custom "compute workers" 
-If your competition needs extra computational power, you can easily add to the backend of the public Codalab instance your own server(s) to process participant submissions.
-* [Understanding the Codalab architecture](Understanding-the-Codalab-Architecture)
+If your competition needs extra computational power, you can easily add to the backend of the public CodaLab instance your own server(s) to process participant submissions.
+* [Understanding the CodaLab architecture](Understanding-the-Codalab-Architecture)
 * **[Using your own compute workers](User_Using-your-own-compute-workers)**
 * [Protocol for testing queues](Dev_test_queue)
 * [Administering compute workers using Fabric](Administering-compute-workers-using-Fabric)
 
 ### 2.3. Organizers who want to run their own instance
-This section explains how to run your own Codalab instance (front-end and back-end). This allows you to customize Codalab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install Codalab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize Codalab for your needs.
+This section explains how to run your own CodaLab instance (front-end and back-end). This allows you to customize CodaLab and have full control and full privacy. We prepared for you a re-usable AWS virtual machine image (called AMI), already pre-configured, thus easier to install. You can also install CodaLab from scratch on your own server. Before you venture into doing this, check "Customizing your website" in section 2.1 and the previous section, which may suffice to customize CodaLab for your needs.
 
 * **[Guide: deploying your own instance](https://github.com/codalab/codalab-competitions/wiki/Deploying-your-own-instance)**
 
@@ -67,4 +67,3 @@ Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-im
 - The preferred way is via posting a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). See [instructions](Dev_Issue-tracking).
 - In case of emergency, [contact us](mailto:info@codalab.org) directly.
 - If you wish to get in touch with the community, you can use the [Google Groups](https://groups.google.com/g/codalab-competitions)
-
