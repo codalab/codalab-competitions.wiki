@@ -1,12 +1,12 @@
-# How to create your first competition on Codalab
+# How to create your first competition on CodaLab
 
 ### It’s free and easy!
 
 Organizing a challenge allows you to crowd-source the most difficult machine learning problems. It is also [an excellent way to learn data science](https://towardsdatascience.com/designing-a-data-science-competition-is-an-excellent-way-to-learn-69e6fd582702). This short hands-on tutorial will give you everything you need to create your first competition — as early as today!
 
-### Why Codalab?
+### Why CodaLab?
 
-Codalab is an [open-source](https://github.com/codalab/codalab-competitions/) web platform hosting data science competitions. This means that you can set up your own instance of it, or use the main instance on [codalab.lisn.fr](https://codalab.lisn.fr/). Codalab puts an emphasis on science and each year hundreds of challenges take place on it, pushing the limits in many areas: physics, medicine, computer vision, natural language processing or even machine learning itself. Its flexibility allows to solve a wide variety of tasks!
+CodaLab is an [open-source](https://github.com/codalab/codalab-competitions/) web platform hosting data science competitions. This means that you can set up your own instance of it, or use the main instance on [codalab.lisn.fr](https://codalab.lisn.fr/). CodaLab puts an emphasis on science and each year hundreds of challenges take place on it, pushing the limits in many areas: physics, medicine, computer vision, natural language processing or even machine learning itself. Its flexibility allows to solve a wide variety of tasks!
 
 **Once you have an account, you can already publish your first competition! The only limit is your imagination.**
 
@@ -16,7 +16,7 @@ To create your first machine learning challenge, all you need to do is to upload
 
 Let’s start from an example; it’s the easiest way. Here is the competition bundle of the _Iris Challenge_, based on the famous Fisher’s dataset; simply click on that link: [Iris Competition Bundle](https://github.com/codalab/competition-examples/tree/master/basic-competition-bundles/Iris).
 
-Now just upload the file named “[iris_competition_bundle.zip](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Iris/iris_competition_bundle.zip)” into Codalab as following:
+Now just upload the file named “[iris_competition_bundle.zip](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Iris/iris_competition_bundle.zip)” into CodaLab as following:
 
 ![tuto2](https://user-images.githubusercontent.com/11784999/198038415-4909cad2-48d8-4982-a40c-7fd7c3960187.png)
 
@@ -53,7 +53,7 @@ _"logo.png" from Iris Competition Bundle_
 
 If you are designing a machine learning problem, it is likely that you have data. The **public data** (or input data) folder is for the data that the participants will access, and the **reference data** folder is for the ground truth, usually the labels from the testing set that you want to keep secret. You can use the same data format as the one of the provided example, or any other format you like. To ensure compatibility, you’ll need to update the scoring program — we’ll talk about it in the next section.
 
-_If your problem doesn’t involve data, don’t worry! Codalab is flexible and allows to define your problem as you want (e.g. reinforcement learning tasks)._
+_If your problem doesn’t involve data, don’t worry! CodaLab is flexible and allows to define your problem as you want (e.g. reinforcement learning tasks)._
 
 ### Ingestion and scoring programs
 
@@ -88,7 +88,7 @@ You’ll then access a panel where you can edit every setting. If you wish to ch
 
 # To go further
 
-Congratulations! You know how to create a competition on Codalab! However, we barely scratched the surface of all the possibilities offered by the software. To learn more, you can refer to [Codalab’s Wiki](https://github.com/codalab/codalab-competitions/wiki). You’ll for instance learn how to link your personal compute workers (CPU, GPU) or how to define complex leaderboards with multiple criteria. You can even join the effort and develop your own features!
+Congratulations! You know how to create a competition on CodaLab! However, we barely scratched the surface of all the possibilities offered by the software. To learn more, you can refer to [CodaLab’s Wiki](https://github.com/codalab/codalab-competitions/wiki). You’ll for instance learn how to link your personal compute workers (CPU, GPU) or how to define complex leaderboards with multiple criteria. You can even join the effort and develop your own features!
 
 ![tuto8](https://user-images.githubusercontent.com/11784999/198040895-b8aba99f-e1c7-4823-91f1-fafa9f810d81.png)
 
