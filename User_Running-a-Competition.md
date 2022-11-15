@@ -38,7 +38,7 @@ Once your competition has been uploaded, you can edit it by using the dashboard.
 1. Click the **Edit** button for the competition you want to edit.
 1. Make the desired changes, then scroll to the bottom of the page and click **Submit**.
 
-_Remark: to change a dataset or a program, we first need to upload it in [My Datasets page](https://codalab.lisn.upsaclay.fr/my/datasets/)._
+_Remark: to change a dataset or a program, we first need to upload it in [My Datasets](https://codalab.lisn.upsaclay.fr/my/datasets/) page._
 
 ## Publishing a Competition
 Publish a competition to make it publicly visible. Prior to being published, competitions are only visible to the competition organizer.
