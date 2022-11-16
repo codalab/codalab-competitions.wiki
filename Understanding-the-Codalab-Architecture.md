@@ -2,7 +2,7 @@ This page explains to organizers and developers the architecture of Codalab V1.5
 - [Overview](#overview)
 - [Docker](#docker)
 - [Django](#django)
-- [MySQL](#mysql)
+- [PostgreSQL](#postgresql)
 - [RabbitMQ](#rabbitmq)
 - [Celery](#celery)
 - [Nginx](#nginx)
@@ -45,7 +45,7 @@ Django is the bread and butter of Codalab Competition's side. We use it to inter
 with our database, migrate the database state, and fire off our asynchronous tasks.
 
 
-### MySQL
+### PostgreSQL
 
 Our data storage. Not the ideal choice, but it's what we're currently using
 to store data.
