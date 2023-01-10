@@ -17,3 +17,15 @@ Depuis la mise en service du nouveau portail Codalab (nov. 2021) :
 1154 nouvelles compétitions créées
 18 264 nouveaux utilisateurs inscrits
 188 860 soumissions
+
+# Github project
+
+Stars, contributors, commits...
+
+# Old public server
+
+[competitions.codalab.org](https://competitions.codalab.org/)
+
+# Current public server
+
+[codalab.lisn.fr](https://codalab.lisn.fr/)
