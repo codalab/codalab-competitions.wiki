@@ -48,7 +48,8 @@ with our database, migrate the database state, and fire off our asynchronous tas
 ### PostgreSQL
 
 Our data storage. Not the ideal choice, but it's what we're currently using
-to store data. [Click here for a diagram of the architecture of the PostgreSQL database](https://github.com/codalab/codalab-competitions/wiki/Diagram-of-the-architecture-of-the-PostgreSQL-database).
+to store data. 
+[Click here for a diagram of the architecture of the PostgreSQL database](https://github.com/codalab/codalab-competitions/wiki/Diagram-of-the-architecture-of-the-PostgreSQL-database).
 
 
 ### RabbitMQ
