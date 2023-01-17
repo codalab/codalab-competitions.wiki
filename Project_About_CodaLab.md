@@ -5,7 +5,7 @@ worksheets and competitions.
 
 **Worksheets** allow you to capture complex research pipelines in a reproducible way and create "executable papers". Use any data format or programming language — great for the power user! Codalab worksheets has a [public instance](https://worksheets.codalab.org/) hosted by Stanford University.
 
-**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. Codalab competitions has a [public instance](https://competitions.codalab.org/) hosted by Université Paris-Saclay.
+**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. Codalab competitions has a [public instance](https://codalab.lisn.fr/) hosted by Université Paris-Saclay.
 
 ## The CodaLab Team
 
@@ -43,6 +43,8 @@ worksheets and competitions.
 CodaLab has received important contributions from many people, and we would like to thank their efforts in making CodaLab what it is today:
 
 Benjamin Aaron Bearce, Pujun Bhatnagar, Feng Bin, Justin Carden, Richard Caruana, Francis Cleary, Laurent Darré, Sergio Escalera, Xiawei Guo, Jennifer He, Ivan Judson, Arslan Kabeer, James Keith, Lori Ada Kilty, Shaunak Kishore, Stephen Koo, Anne-Catherine Letournel, Zhengying Liu, Zhenwu Liu, Adrien Pavao, Pragnya Maduskar, Simon Mercer, Arthur Pesah, Christophe Poulain, Lukasz Romaszko, Loïc Sarrazin, Laurent Senta, Xavier Baro Sole, Lisheng Sun, Tyler Thomas, Dinh Tuan Tran, Sebastien Treguer, Bailey Trefts, Nic Threfts, Wei-Wei Tu, Cedric Vachaudez, Paul Viola, Erick Watson, Zhen Xu, Tony Yang, Flavio Zhingri, Michael Zyskowski.
+
+[List of Github contributors](https://github.com/codalab/codalab-competitions/graphs/contributors)
 
 ![](https://github.com/codalab/codalab-competitions/wiki/images/logo_collage.png)
 
