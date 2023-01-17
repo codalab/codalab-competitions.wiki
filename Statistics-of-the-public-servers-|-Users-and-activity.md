@@ -26,7 +26,7 @@ Depuis la mise en service du nouveau portail Codalab (nov. 2021) :
 18 264 nouveaux utilisateurs inscrits
 188 860 soumissions
 
-# Page views and location (old and current servers)
+# Page views and location (all servers)
 
 Monthly page views between 16 January 2019 and 16 July 2022:
 
