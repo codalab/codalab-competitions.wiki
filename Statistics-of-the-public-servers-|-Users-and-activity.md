@@ -29,3 +29,14 @@ Stars, contributors, commits...
 # Current public server
 
 [codalab.lisn.fr](https://codalab.lisn.fr/)
+
+# Page views and location (old and current servers)
+
+Monthly page views between 16 January 2019 and 16 July 2022:
+
+<img width="1148" alt="Capture d’écran 2023-01-17 à 09 26 56" src="https://user-images.githubusercontent.com/11784999/212846975-a53009ff-140d-4ca2-b6d9-a6bbc5202eb2.png">
+
+Location of users between 16 January 2019 and 16 January 2023:
+
+<img width="318" alt="Capture d’écran 2023-01-17 à 09 27 29" src="https://user-images.githubusercontent.com/11784999/212846991-b8c862e3-0ea2-4e58-9fcb-fa7b37334e1f.png">
+
