@@ -41,7 +41,7 @@ This section explains how to run your own CodaLab instance (front-end and back-e
 
 ## 3. Developers and administrators
 Developers should first go through section 2.3.
-* [Administrator procedures](Dev_Administrator-Procedures) 
+* [Administrator procedures](Dev_Administrator-Procedures) (get admin privileges, erase or rename user, etc.)
 * [API Reference](https://codalab.lisn.fr/api/docs)
 * [Developer Guidelines](Dev_Developer-Guidelines) 
 * [Instance debugging & testing](https://github.com/codalab/codalab-competitions/wiki/Instance-Hosts-Commands-and-Debugging)
@@ -51,7 +51,7 @@ Developers should first go through section 2.3.
 * [Groups and Permissions](Dev_Groups-and-permissions-discussion) 
 * [Database migration](Dev_Database-Migrations) 
 * [Code checker](Dev_Code-checkers)
-* [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/): work in progress, will be ready for v2.
+* [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/) (work in progress, will be ready for v2)
 * [Production Server Settings (disable default worker, backup database)](Production-Server-Settings)
 * [Disaster recovery instructions](Disaster-recovery-instructions) [Production server]
 
