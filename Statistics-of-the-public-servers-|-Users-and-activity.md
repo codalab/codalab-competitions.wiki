@@ -14,9 +14,9 @@ The server had ~50,000 users in August 2020, and doubled in two years to reach ~
 
 The following plots show the growth of users, competitions and submissions between the creation of the server in November 2021 and January 2023.
 
-![codalabLisnCompet](https://user-images.githubusercontent.com/11784999/213314948-8c033373-7c81-42fb-b419-fc60a56d26c8.png)
-![codalabLisnSubmissions](https://user-images.githubusercontent.com/11784999/213314950-7a6f7c5a-77e3-454b-b4bc-494809c9927d.png)
-![codalabLisnUsers](https://user-images.githubusercontent.com/11784999/213314952-a7636050-654b-4680-a338-f12b051dac2b.png)
+<img src="https://user-images.githubusercontent.com/11784999/213318387-12dbc046-8cb5-4605-81d5-f766e7229a9c.png" width="380"/>
+<img src="https://user-images.githubusercontent.com/11784999/213318389-a49cb9d8-6fa2-4f6b-b3ce-acfbde89956c.png" width="380"/>
+<img src="https://user-images.githubusercontent.com/11784999/213318384-f36c673a-590b-4f7e-9ef2-1b1c2df998fe.png" width="380"/>
 
 # Page views and location (all servers)
 
