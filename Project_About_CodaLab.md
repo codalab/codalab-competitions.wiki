@@ -5,7 +5,7 @@ worksheets and competitions.
 
 **Worksheets** allow you to capture complex research pipelines in a reproducible way and create "executable papers". Use any data format or programming language — great for the power user! Codalab worksheets has a [public instance](https://worksheets.codalab.org/) hosted by Stanford University.
 
-**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. Codalab competitions has a [public instance](https://codalab.lisn.fr/) hosted by Université Paris-Saclay.
+**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. Codalab competitions has a [public instance](https://codalab.lisn.fr/) hosted by Université Paris-Saclay. [Click here](https://github.com/codalab/codalab-competitions/wiki/Statistics-of-the-public-servers-%7C-Users-and-activity) for statistics about the growth and activity of the public servers.
 
 ## The CodaLab Team
 
