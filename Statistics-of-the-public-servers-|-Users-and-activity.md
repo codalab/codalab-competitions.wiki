@@ -24,5 +24,4 @@ Monthly page views between 30 June 2015 and 30 June 2022:
 
 Location of users between 16 January 2019 and 16 January 2023:
 
-<img width="318" alt="Capture d’écran 2023-01-17 à 09 27 29" src="https://user-images.githubusercontent.com/11784999/212846991-b8c862e3-0ea2-4e58-9fcb-fa7b37334e1f.png">
-
+![Capture d’écran 2023-01-17 à 09 27 29](https://user-images.githubusercontent.com/11784999/213209221-9280047d-dffc-48c0-a3af-76f3f9f9bf5e.png)
