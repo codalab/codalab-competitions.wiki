@@ -1,16 +1,22 @@
 # Public server: [competitions.codalab.org](https://competitions.codalab.org/)
 
-De Août 2020 à Août 2022 :
-+ 1 400 nouvelles compétitions créées (1438 → 2819) : +100 %
-+ 17 000 nouveaux utilisateurs inscrits (13800 → 30700) : +125 %
-+ 483 000 soumissions (296k → 779k) : + 163 %
+[competitions.codalab.org](https://competitions.codalab.org/) was an active public server between 2013 and 2022, featuring [CodaLab Competitions v1.5](https://github.com/codalab/codalab-competitions/releases/tag/v1.5) (Python2 version). It remains accessible as a archive of competitions, but submissions are not allowed. 
+
+The following figure shows the total number of competitions, number of users and number of submissions in August 2020 and in October 2022. 
+
+![Competitions-statistics](https://user-images.githubusercontent.com/11784999/213314953-15d86508-5549-49e3-a08e-9caf8b79f53f.png)
+
+The server had ~50,000 users in August 2020, and doubled in two years to reach ~128,000 users in October 2022.
 
 # Public server: [codalab.lisn.fr](https://codalab.lisn.fr/)
 
-Depuis la mise en service du nouveau portail Codalab (nov. 2021) :
-1154 nouvelles compétitions créées
-18 264 nouveaux utilisateurs inscrits
-188 860 soumissions
+[codalab.lisn.fr](https://codalab.lisn.fr/) is an active public server, opened in November 2021 and featuring [CodaLab Competitions v1.6](https://github.com/codalab/codalab-competitions/releases/tag/v1.6) (Python3 version).
+
+The following plots show the growth of users, competitions and submissions between the creation of the server in November 2021 and January 2023.
+
+![codalabLisnCompet](https://user-images.githubusercontent.com/11784999/213314948-8c033373-7c81-42fb-b419-fc60a56d26c8.png)
+![codalabLisnSubmissions](https://user-images.githubusercontent.com/11784999/213314950-7a6f7c5a-77e3-454b-b4bc-494809c9927d.png)
+![codalabLisnUsers](https://user-images.githubusercontent.com/11784999/213314952-a7636050-654b-4680-a338-f12b051dac2b.png)
 
 # Page views and location (all servers)
 
