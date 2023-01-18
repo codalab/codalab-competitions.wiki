@@ -12,7 +12,7 @@ The server had ~50,000 users in August 2020, and doubled in two years to reach ~
 
 [codalab.lisn.fr](https://codalab.lisn.fr/) is an active public server, opened in November 2021 and featuring [CodaLab Competitions v1.6](https://github.com/codalab/codalab-competitions/releases/tag/v1.6) (Python3 version).
 
-The following plots show the growth of users, competitions and submissions between the creation of the server in November 2021 and January 2023.
+The following plots show the growth of competitions, submissions and users between the creation of the server in November 2021 and January 2023.
 
 <img src="https://user-images.githubusercontent.com/11784999/213318741-aeba271b-be09-42bb-af03-133983d0a8fb.png" width="250"/>
 <img src="https://user-images.githubusercontent.com/11784999/213318744-ef7cd8be-67d8-44ce-bd57-b455ee7688ad.png" width="250"/>
