@@ -15,9 +15,9 @@ The server had ~50,000 users in August 2020, and doubled in two years to reach ~
 The following plots show the growth of users, competitions and submissions between the creation of the server in November 2021 and January 2023.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/11784999/213318741-aeba271b-be09-42bb-af03-133983d0a8fb.png" width="300"/>
-<img src="https://user-images.githubusercontent.com/11784999/213318744-ef7cd8be-67d8-44ce-bd57-b455ee7688ad.png" width="300"/>
-<img src="https://user-images.githubusercontent.com/11784999/213318745-271fa030-b473-479c-a6d8-689ad164ba30.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/11784999/213318741-aeba271b-be09-42bb-af03-133983d0a8fb.png" width="250"/>
+<img src="https://user-images.githubusercontent.com/11784999/213318744-ef7cd8be-67d8-44ce-bd57-b455ee7688ad.png" width="250"/>
+<img src="https://user-images.githubusercontent.com/11784999/213318745-271fa030-b473-479c-a6d8-689ad164ba30.png" width="250"/>
 </p>
 
 # Page views and location (all servers)
