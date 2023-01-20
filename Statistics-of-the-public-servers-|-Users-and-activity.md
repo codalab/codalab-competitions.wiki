@@ -2,10 +2,7 @@
 
 [competitions.codalab.org](https://competitions.codalab.org/) was an active public server between 2013 and 2022, featuring [CodaLab Competitions v1.5](https://github.com/codalab/codalab-competitions/releases/tag/v1.5) (Python2 version). It remains accessible as a archive of competitions, but submissions are not allowed. 
 
-The following figure shows the total number of competitions, number of users and number of submissions in August 2020 and in October 2022. 
-
-![Competitions-statistics](https://user-images.githubusercontent.com/11784999/213314953-15d86508-5549-49e3-a08e-9caf8b79f53f.png)
-
+When the server was phased out in October 2022, it had a total of ~2,800 competitions, and ~779,000 submissions.
 The server had ~50,000 users in August 2020, and doubled in two years to reach ~128,000 users in October 2022.
 
 # Public server: [codalab.lisn.fr](https://codalab.lisn.fr/)
