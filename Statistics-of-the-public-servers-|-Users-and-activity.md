@@ -25,6 +25,8 @@ Monthly page views between 30 June 2015 and 30 June 2022:
 
 ### CodaLab is worldwide
 
-Location of users between 16 January 2019 and 16 January 2023:
+Location of users between 16 January 2019 and 16 June 2022:
 
 ![Capture d’écran 2023-01-17 à 09 27 29](https://user-images.githubusercontent.com/11784999/213209221-9280047d-dffc-48c0-a3af-76f3f9f9bf5e.png)
+
+_Google analytics, used to generate this plot, is not used anymore by the software since the end of 2022. This way, CodaLab is RGPD friendly and does not send user information to third party services._
