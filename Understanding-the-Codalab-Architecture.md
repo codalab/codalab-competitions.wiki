@@ -58,12 +58,11 @@ to store data.
 We use RabbitMQ as our task message broker. It is simple, resilient, comes with nice
 management tools to assist with debugging:
 
-[[https://github.com/codalab/codalab-competitions/blob/develop/docs/img/monitoring_tool_rabbitmgmt.png|alt=RabbitMQ Management]]
+<img width="708" alt="RabbitMQ Management" src="https://user-images.githubusercontent.com/11784999/214352964-041efc6b-9b4a-429d-8eed-1b62e533c5d1.png">
 &mdash; RabbitMQ Management
 
-[[https://github.com/codalab/codalab-competitions/blob/develop/docs/img/monitoring_tool_flower.png|alt=Flower]]
+<img width="678" alt="Flower" src="https://user-images.githubusercontent.com/11784999/214352957-35efd69a-2224-4528-95e2-6acfe65c6130.png">
 &mdash; Flower
-
 
 ### Celery
 
