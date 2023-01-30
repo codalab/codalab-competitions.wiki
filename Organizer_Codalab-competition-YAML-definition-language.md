@@ -36,26 +36,26 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 * **competition_docker_image:** Optionally specify your own docker (default is codalab/codalab-legacy:latest, see list in [docker hub](https://hub.docker.com/explore/, or [create your own docker](User_Docker)). New in v1.5.
 
 # Section 2: Phase properties
-* **phasenumber:** <Phase number>
-* **label:** <String. Label used to identify the phase.>
+* **phasenumber:** < Phase number>
+* **label:** <String. Label used to identify the phase>
 * **description:** <String. Short phase description>
 * **color:** <Tab colors, one of: white, orange, yellow, green, blue, purple>
 * **start_date:** <YYYY-MM-DD, Phase start (ends when new phase begins)>
-* **max_submissions:** <Total number of submissions per phase allowed>
-* **max_submissions_per_day:** <Maximum number of submissions per day>
+* **max_submissions:** < Total number of submissions per phase allowed>
+* **max_submissions_per_day:** < Maximum number of submissions per day>
 * **is_scoring_only:** <True/False. If true (default) no code submission> **(Results Scoring Only is the name in the editor)**
-* **public_data:** <Zip file. Data downloadable by participants (in Files page)>. New in v1.5.
+* **public_data:** <Zip file. Data downloadable by participants (in Files page)> New in v1.5.
 * **input_data:** <Zip file. Data fed to submission. No need if is_scoring_only == True>
 * **ingestion_program:** <Zip file. Ingestion program>. New in v1.5.
-* **scoring_program:** <Zip file. Scoring program>
-* **reference_data:** <Zip file. Truth values>
+* **scoring_program:** < Zip file. Scoring program>
+* **reference_data:** < Zip file. Truth values>
 * **starting_kit:** <Zip file. Sample code downloadable by participants (in Files page)>. New in v1.5.
 * **auto_migration:** <True /False. First submission = last one of previous phase.>
 * **phase_never_ends:** <True /False. If checked, the phase does not end at the beginning of the next one.> 
 * **force_best_submission_to_leaderboard:** <True /False. If True, if submission beats old score, put submission on leaderboard>
 
 Some phase properties cannot be specified in the YAML file. However, they are available from the editor:
-- **Leaderboard Mode:** <Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers ("private leaderboard").
+- **Leaderboard Mode:** < Default or Hide Results>. The mode "Hide Results" makes the leaderboard results invisible to non organizers ("private leaderboard").
 
 #### WIP Storage Features:
 
