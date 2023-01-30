@@ -14,7 +14,7 @@ To see CodaLab Competition's in action, visit [codalab.lisn.fr](https://codalab.
 ## 1. Participants
 
 * [User Settings](https://github.com/codalab/codalab-competitions/wiki/User-Profile-Settings)
-* [List of Current Competitions](https://competitions.codalab.org/competitions)
+* [List of Current Competitions](https://codalab.lisn.upsaclay.fr/competitions/)
 * [Participating in a Competition](User_Participating-in-a-Competition)
 * [Joining a Team](User_Teams)
 * [Frequently Asked Questions (FAQ)](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ)
