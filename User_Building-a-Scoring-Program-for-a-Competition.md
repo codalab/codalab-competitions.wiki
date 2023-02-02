@@ -1,4 +1,4 @@
-This section of the manual is based on an older version of the [Compute Pi](Example_compute_pi) example but is still valid. Please report any possible inconsistency.
+This section of the manual is based on an older version of the [Compute Pi](https://github.com/codalab/competition-examples/tree/master/codalab/Compute_pi) example but is still valid. Please report any possible inconsistency.
 
 # Building a Scoring Program
 
