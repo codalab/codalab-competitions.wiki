@@ -25,16 +25,16 @@ Competitions consist of a set of files collectively known as a "bundle". Althoug
 - **program files:** Files that making up the ingestion program, the scoring program, and the starting kit. With the default compute worker and docker on the public instance, we support Python (.py) files and Windows-based binary executables. Via the use of your own docker images and running your own compute workers, you have the flexibility of using any programming language and OS.
 - **data files:** Contain training data and reference data for the competition.
 
-This listing gives a general idea of the files which make up a competition, although this can vary depending on the type of competition. Beginners may want to use ChaLab, a [wizard](https://chalab.lri.fr/) that guides you step-by-step to build a competition bundle.
+This listing gives a general idea of the files which make up a competition, although this can vary depending on the type of competition. Beginners may want to start by the [Create your first competition](https://github.com/codalab/codalab-competitions/wiki/Create-your-first-competition) tutorial, a step-by-step guide to build a competition from a template.
 
 ### Types of Competition
 CodaLab competitions can be set up in several different ways. We provide several templates, which differ in the type of data and complexity of organization. These three templates are the most basic:
 
-- **[Yellow World](Example_yellow_world)**: The simplest template with RESULT submission. Competitors submit an answer which is compared with the known correct answer.
+- **[Yellow World](https://github.com/codalab/competition-examples/tree/master/codalab/Yellow_world)**: The simplest template with RESULT submission. Competitors submit an answer which is compared with the known correct answer.
 
-- **[Compute Pi](Example_compute_pi)**: The simplest template with CODE submission. Competitors submit an answer which is compared with the known correct answer.
+- **[Compute Pi](https://github.com/codalab/competition-examples/tree/master/codalab/Compute_pi)**: The simplest template with CODE submission. Competitors submit an answer which is compared with the known correct answer.
 
-- **[Iris](Example_iris)**: A two-phase competition similar to what the [ChaLab wizard](https://chalab.lri.fr/) can produce, with either result or code submission.
+- **[Iris](https://github.com/codalab/competition-examples/tree/master/codalab/Iris)**: A two-phase competition with either result or code submission.
 
 [More complex examples](https://github.com/codalab/competition-examples/tree/master/developers) are also provided for developers and advanced users.
 
@@ -82,10 +82,10 @@ The starting kit is a "free style" bundle created by the organizers, containing 
 - A sample result submission.
 - A sample code submission.
 The readme file contains instruction and/or sample code to read/display data, and prepare an sample submission.
-We provide a [template starting kit](https://github.com/codalab/competition-examples/tree/master/chalab-examples/Iris/starting_kit) -- [also downloadable as zip](https://github.com/codalab/competition-examples/blob/master/chalab-examples/Iris/iris_starting_kit.zip) -- for the [Iris challenge](Example_iris).
+We provide a [template starting kit](https://github.com/codalab/competition-examples/tree/master/codalab/Iris/iris_competition_bundle/starting_kit).
 
 ### Creating a Competition Bundle
 The next step is creating a competition bundle. For detailed instructions, see [Building a Competition Bundle](User_Building-a-Competition-Bundle).
 
 ### Running a Competition
-Once your competition is up and running, you can manage it from your [CodaLab Dashboard](https://competitions.codalab.org/my/). For more details, see [Running a Competition](https://github.com/codalab/codalab/wiki/User_Running-a-Competition).
+Once your competition is up and running, you can manage it from your [CodaLab Dashboard](https://codalab.lisn.fr/my/). For more details, see [Running a Competition](https://github.com/codalab/codalab/wiki/User_Running-a-Competition).
