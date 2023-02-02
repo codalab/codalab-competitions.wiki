@@ -14,9 +14,9 @@ CodaLab is an [open-source](https://github.com/codalab/codalab-competitions/) we
 
 To create your first machine learning challenge, all you need to do is to upload a **competition bundle**. A competition bundle is a ZIP file containing all the pieces of your competition: the data, the documentation, the scoring program and the configuration settings.
 
-Let’s start from an example; it’s the easiest way. Here is the competition bundle of the _Iris Challenge_, based on the famous Fisher’s dataset; simply click on that link: [Iris Competition Bundle](https://github.com/codalab/competition-examples/tree/master/basic-competition-bundles/Iris).
+Let’s start from an example; it’s the easiest way. Here is the competition bundle of the _Iris Challenge_, based on the famous Fisher’s dataset; simply click on that link: [Iris Competition Bundle](https://github.com/codalab/competition-examples/tree/master/codalab/Iris).
 
-Now just upload the file named “[iris_competition_bundle.zip](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Iris/iris_competition_bundle.zip)” into CodaLab as following:
+Now just upload the file named “[iris_competition_bundle.zip](https://github.com/codalab/competition-examples/blob/master/codalab/Iris/iris_competition_bundle.zip)” into CodaLab as following:
 
 ![tuto2](https://user-images.githubusercontent.com/11784999/198038415-4909cad2-48d8-4982-a40c-7fd7c3960187.png)
 
@@ -72,7 +72,7 @@ _Users can download the Starting Kit from the web page “Participate > Files”
 
 ### The competition.yaml file
 
-Last but not least, the [competition.yaml](https://github.com/codalab/competition-examples/blob/master/basic-competition-bundles/Iris/iris_competition_bundle/competition.yaml) file defines the **settings** of your challenge. The title, description, Docker image (_simply put a DockerHub name and the submissions will run inside it_), dates, prizes and so on.
+Last but not least, the [competition.yaml](https://github.com/codalab/competition-examples/blob/master/codalab/Iris/iris_competition_bundle/competition.yaml) file defines the **settings** of your challenge. The title, description, Docker image (_simply put a DockerHub name and the submissions will run inside it_), dates, prizes and so on.
 
 
 
