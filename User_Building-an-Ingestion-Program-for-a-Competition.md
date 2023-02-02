@@ -7,7 +7,7 @@
 - [Arguments](#arguments)
 
 [[images/ingestion.png]]
-On the left (blue) is the organizer. They supply an ingestion program and a scoring program. On the right (red) is the participant. They supply result or code (or even data). For a simple use case, see the [Iris competition](Example_iris).
+On the left (blue) is the organizer. They supply an ingestion program and a scoring program. On the right (red) is the participant. They supply result or code (or even data). For a simple use case, see the [Iris competition](https://github.com/codalab/competition-examples/tree/master/codalab/Iris).
 
 ## What is an ingestion program?
 
@@ -30,7 +30,7 @@ command: python $program/run.py $input $output
 ```
 
 ### Submission of libraries or source code
-You must supply a so-called "Ingestion Program" that reads data and participants' submissions if you ask the participants for instance to supply a python class `model.py` that is NOT executable. Your ingestion program will then read the data and call that class to train and test the predictive model. We provide an example of [ingestion program](https://github.com/codalab/competition-examples/blob/master/chalab-examples/Iris/iris_ingestion_program.zip) for the [Iris challenge](Example_iris).
+You must supply a so-called "Ingestion Program" that reads data and participants' submissions if you ask the participants for instance to supply a python class `model.py` that is NOT executable. Your ingestion program will then read the data and call that class to train and test the predictive model. We provide an example of [ingestion program](https://github.com/codalab/competition-examples/tree/master/codalab/Iris/iris_competition_bundle/ingestion_program) for the [Iris challenge](https://github.com/codalab/competition-examples/tree/master/codalab/Iris).
 
 ## Execution priority
 The following logic is implemented:
@@ -89,7 +89,7 @@ command: python $program/score.py $input $output
 - `$output` output directory (where scores are written).
 - `$hidden` hidden reference data directory, only available if ingestion is ran during scoring program
 
-A simple test example is provided in the [Hello World competition](Example_yellow_world).
+A simple test example is provided in the [Yello World competition](https://github.com/codalab/competition-examples/tree/master/codalab/Yellow_world).
 
 
 
