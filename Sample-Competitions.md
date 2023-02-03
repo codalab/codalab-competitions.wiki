@@ -10,4 +10,4 @@ In the [codalab](https://github.com/codalab/competition-examples/tree/master/cod
 
 ### GPU template
 
-If you wish to create a competition that uses **GPU**, you can use the following template: [Sample Insect Competition](https://github.com/ihsaan-ullah/create_a_challenge)
+If you wish to test a **GPU workers** queue, you can use the following template: [GPU Test Bundle](https://github.com/codalab/competition-examples/tree/master/codalab/GPU_test)
