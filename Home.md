@@ -53,7 +53,7 @@ Developers should first go through section 2.3.
 * [Code checker](Dev_Code-checkers)
 * [Developer reference manual](http://codalab-competitions.readthedocs.io/en/1871-add-debug-to-docs/1.%20Setup%20Guide%20-%20Docker/) (work in progress)
 * [Production Server Settings (disable default worker, backup database)](Production-Server-Settings)
-* [Disaster recovery instructions](Disaster-recovery-instructions) [Production server]
+* [Disaster recovery instructions](Disaster-recovery-instructions) (production server)
 
 ## 4. How you can contribute
 
