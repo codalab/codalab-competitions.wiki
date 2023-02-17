@@ -14,6 +14,9 @@ The following plots show the growth of competitions, submissions and users betwe
 <img src="https://user-images.githubusercontent.com/11784999/213318741-aeba271b-be09-42bb-af03-133983d0a8fb.png" width="250"/>
 <img src="https://user-images.githubusercontent.com/11784999/213318744-ef7cd8be-67d8-44ce-bd57-b455ee7688ad.png" width="250"/>
 <img src="https://user-images.githubusercontent.com/11784999/213318745-271fa030-b473-479c-a6d8-689ad164ba30.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/19392699/219600216-95eab10c-2760-4ca7-9b5c-2e88751403bf.png" width="500"/>
+
+
 
 # Page views and location (all servers)
 
