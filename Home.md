@@ -59,6 +59,7 @@ Developers should first go through section 2.3.
 
 - Use [CodaLab Competitions](https://codalab.lisn.fr/) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open). Follow the [Process for Bugs and Issues](Dev_Issue-tracking).
+- [P1 issues](https://github.com/codalab/codalab-competitions/issues?q=is%3Aissue+is%3Aopen+label%3AP1) are the most important ones.
 - Submit pull requests on GitHub to implement new features or fix bugs.  Follow the [Developer Guidelines](Dev_Developer-Guidelines).
 - Improve this documentation. 
 Follow [these instructions](http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html) to add images.
