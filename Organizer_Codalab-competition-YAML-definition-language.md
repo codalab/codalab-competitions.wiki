@@ -44,6 +44,7 @@ Some properties of competitions cannot be specified in the YAML file. However, t
 * **max_submissions:** < Total number of submissions per phase allowed>
 * **max_submissions_per_day:** < Maximum number of submissions per day>
 * **is_scoring_only:** <True/False. If true (default) no code submission> **(Results Scoring Only is the name in the editor)**
+* **execution_time_limit:** < Execution time limit (in seconds)>
 * **public_data:** <Zip file. Data downloadable by participants (in Files page)> New in v1.5.
 * **input_data:** <Zip file. Data fed to submission. No need if is_scoring_only == True>
 * **ingestion_program:** <Zip file. Ingestion program>. New in v1.5.
