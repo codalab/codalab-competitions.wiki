@@ -1,5 +1,7 @@
 ## Privacy Policy and Terms of Use -- [Version Francaise](https://github.com/codalab/codalab-competitions/wiki/Termes-et-conditions)
 
+# GDPR Policy:
+
 Codalab competitions ("us", "we", or "our") operates the public instance of Codalab competitions, including  `https://codalab.lisn.fr/`, `https://competitions.codalab.org/` and `https://codabench.org` (the Codalab competition websites); this document only applies to these sites, not to other instances.
 
 **Privacy Policy:**
@@ -11,6 +13,7 @@ In accordance with the [Act n°78-17 of 6 January 1978](https://fra.europa.eu/en
 To exercise these rights or for any question about the processing of your data in this system, you can contact the service responsible for this collection (link to info@codalab.org) or our Data Protection Officer (link to dpd@universite-paris-saclay.fr): campus universitaire de Paris-Saclay, Direction des affaires juridiques et institutionnelles, Avenue Jean Perrin bâtiment 351, 91405 Orsay Cedex.
 If you feel, after contacting us, that your "Informatique et Libertés" rights are not being respected, you can fill a complaint with the CNIL. 
 
+# GCU Terms and Conditions:
 **Information Collection And Use:**
 We may use your User Information to contact you with newsletters and updates about new features of the Codalab competition website. Like many site operators, we collect information (Log Data) that your browser sends
 whenever you visit the Codalab competition website.  This Log Data may include information such as your computer's Internet Protocol address, browser type, browser version, the pages that you visit, the time and date
