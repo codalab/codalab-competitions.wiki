@@ -43,7 +43,7 @@ worksheets and competitions.
 
 <table>
   <tr>
-    <td width="200px"><img src="" alt="" style="max-width:100%;"></td>
+    <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228867647-a4c26e61-68b4-4fc1-a643-24aa07a11d75.jpg" alt="" style="max-width:100%;"></td>
     <td><p>Anne-Catherine Letournel is research engineer at the Laboratoire Interdisciplinaire des Sciences du Numérique (LISN).</p></td>
   </tr>
 
