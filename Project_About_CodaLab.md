@@ -3,9 +3,9 @@
 CodaLab is an open-source platform that provides an ecosystem for conducting computational research in a more efficient, reproducible, and collaborative manner.  There are two aspects of CodaLab:
 worksheets and competitions.
 
-**Worksheets** allow you to capture complex research pipelines in a reproducible way and create "executable papers". Use any data format or programming language — great for the power user! Codalab worksheets has a [public instance](https://worksheets.codalab.org/) hosted by Stanford University.
+**Worksheets** allow you to capture complex research pipelines in a reproducible way and create "executable papers". Use any data format or programming language — great for the power user! CodaLab worksheets has a [public instance](https://worksheets.codalab.org/) hosted by Stanford University.
 
-**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. Codalab competitions has a [public instance](https://codalab.lisn.fr/) hosted by Université Paris-Saclay. [Click here](https://github.com/codalab/codalab-competitions/wiki/Statistics-of-the-public-servers) for statistics about the growth and activity of the public servers.
+**Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. CodaLab competitions has a [public instance](https://codalab.lisn.fr/) hosted by Université Paris-Saclay. [Click here](https://github.com/codalab/codalab-competitions/wiki/Statistics-of-the-public-servers) for statistics about the growth and activity of the public servers.
 
 # The CodaLab Team
 
@@ -19,7 +19,7 @@ worksheets and competitions.
 
   <tr>
     <td width="200px"><img src="https://github.com/codalab/codalab-competitions/wiki/images/isabelle.png" alt="" style="max-width:100%;"></td>
-    <td><p><a href="http://www.clopinet.com/isabelle/">Isabelle Guyon</a> is full professor at UPSud University Paris-Saclay and president of ChaLearn a non-profit organization dedicated to running machine learning competitions. Her research interested include automatic machine learning, transfer learning, and causal discovery. Isabelle served as an advisor in the development of the CodaLab competition platform and pioneered the implementation of several challenges on Codalab.</p></td>
+    <td><p><a href="http://www.clopinet.com/isabelle/">Isabelle Guyon</a> is full professor at UPSud University Paris-Saclay and president of ChaLearn a non-profit organization dedicated to running machine learning competitions. Her research interested include automatic machine learning, transfer learning, and causal discovery. Isabelle served as an advisor in the development of the CodaLab competition platform and pioneered the implementation of several challenges on CodaLab.</p></td>
   </tr>
   
   <tr>
@@ -44,7 +44,7 @@ worksheets and competitions.
 <table>
   <tr>
     <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228867647-a4c26e61-68b4-4fc1-a643-24aa07a11d75.jpg" alt="" style="max-width:100%;"></td>
-    <td><p>Anne-Catherine Letournel is research engineer at the Laboratoire Interdisciplinaire des Sciences du Numérique (LISN).</p></td>
+    <td><p>Anne-Catherine Letournel is research engineer at the Laboratoire Interdisciplinaire des Sciences du Numérique (LISN), University Paris-Saclay. Her focus is leveraging the engineering software resources across all scientific teams of the lab: data science, interaction and visualization, HPC, algorithmics and combinatorics, bioinformatics. Her favorite domain has turned to be data science, mainly through CodaLab project since 2019.</p></td>
   </tr>
 
   <tr>
@@ -54,7 +54,7 @@ worksheets and competitions.
   
   <tr>
     <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228864257-b438fe62-a922-44c5-b101-219f4041515f.JPEG" alt="" style="max-width:100%;"></td>
-    <td><p>Dinh-Tuan Tran is working as a DevOps Engineer for Codalab project. "For me, it is a precious experience where I've the chance to collaborate with people from different countries and to enjoy the team spirit. I'd like to contribute some of the values that Codalab project brings to our society."</p></td>
+    <td><p>Dinh-Tuan Tran is working as a DevOps Engineer for the CodaLab project. "For me, it is a precious experience where I've the chance to collaborate with people from different countries and to enjoy the team spirit. I'd like to contribute some of the values that CodaLab project brings to our society."</p></td>
   </tr>
 
 </table>
