@@ -7,8 +7,9 @@ worksheets and competitions.
 
 **Competitions** bring together the entire community to tackle the most challenging data and computational problems today. You can win prizes and also create your own competition. Codalab competitions has a [public instance](https://codalab.lisn.fr/) hosted by Université Paris-Saclay. [Click here](https://github.com/codalab/codalab-competitions/wiki/Statistics-of-the-public-servers) for statistics about the growth and activity of the public servers.
 
-## The CodaLab Team
+# The CodaLab Team
 
+### Governance
 
 <table>
   <tr>
@@ -37,6 +38,27 @@ worksheets and competitions.
   </tr>
 
 </table>
+
+### Administrators of the public instances
+
+<table>
+  <tr>
+    <td width="200px"><img src="" alt="" style="max-width:100%;"></td>
+    <td><p>Anne-Catherine Letournel is research engineer at the Laboratoire Interdisciplinaire des Sciences du Numérique (LISN).</p></td>
+  </tr>
+
+  <tr>
+    <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228864577-dbf74c6d-8d86-49df-a168-fb0d22dbe7b6.jpg" alt="" style="max-width:100%;"></td>
+    <td><p><a href="https://adrienpavao.com/">Adrien Pavão</a> is a research engineer working on improving CodaLab Competitions platform, and on organizing ambitious machine learning challenges such as <a href="https://autodl.chalearn.org/">AutoDL</a> and <a href="https://l2rpn.chalearn.org/">L2RPN</a>. He is also a PhD student at Université Paris-Saclay, under the supervision of Isabelle Guyon. His research topics include the methodology and experimental design in machine learning, the performance comparison between models and the organization of competitions.</p></td>
+  </tr>
+  
+  <tr>
+    <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228864257-b438fe62-a922-44c5-b101-219f4041515f.JPEG" alt="" style="max-width:100%;"></td>
+    <td><p>Dinh-Tuan Tran is working as a DevOps Engineer for Codalab project. "For me, it is a precious experience where I've the chance to collaborate with people from different countries and to enjoy the team spirit. I'd like to contribute some of the values that Codalab project brings to our society."</p></td>
+  </tr>
+
+</table>
+
 
 ### Acknowledgments
 
