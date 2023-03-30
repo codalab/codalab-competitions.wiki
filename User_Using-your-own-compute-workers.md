@@ -155,6 +155,8 @@ The folder `/data` is shared between the host (the compute worker) and the conta
 
 **/!\\** If you have several workers in your queue, remember to have the data accessible for each one.
 
+<img width="635" alt="codalab-confidential-data" src="https://user-images.githubusercontent.com/11784999/228862831-839ddab6-45e9-4cf0-84ef-4d31ad23ea4e.png">
+
 
 ## GPU troubleshooting
 
