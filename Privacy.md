@@ -11,7 +11,7 @@ The legal basis for data processing is the User's consent when registering on th
 The data is kept for the duration of the web hosting instance.
 In accordance with the [Act n°78-17 of 6 January 1978](https://fra.europa.eu/en/law-reference/act-ndeg78-17-6-january-1978-data-processing-data-files-and-individual-liberties) relating to Data Processing, Data Files and Individual Liberties (articles 38, 39, 40), you can access, rectify or request the deletion of data concerning you. To be taken into account, any request for modification to a user account must be sent by email from the email account concerned by the modification.
 To exercise these rights or for any question about the processing of your data in this system, you can contact the service responsible for this collection (link to info@codalab.org) or our Data Protection Officer (link to dpd@universite-paris-saclay.fr): campus universitaire de Paris-Saclay, Direction des affaires juridiques et institutionnelles, Avenue Jean Perrin bâtiment 351, 91405 Orsay Cedex.
-If you feel, after contacting us, that your "Informatique et Libertés" rights are not being respected, you can fill a complaint with the CNIL. 
+If you feel, after contacting us, that your "Informatique et Libertés" rights are not being respected, you can fill a complaint with the [CNIL](https://www.cnil.fr/en/home). 
 
 # General Conditions of Use - GCU Terms and Conditions:
 **Information Collection And Use:**
