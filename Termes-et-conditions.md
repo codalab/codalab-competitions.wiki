@@ -1,6 +1,6 @@
 ## Confidentialité et Conditions d'Utilisation -- [English Version ](https://github.com/codalab/codalab-competitions/wiki/Privacy)
 
-# Conformité RGPD:
+# Conformité RGPD (Réglement Général sur la Protection des Données):
 Codalab Compétitions («nous», «nous» ou «notre») exploitent les instances publiques de Codalab Compétitions: `https://codalab.lisn.fr/`, `https://competitions.codalab.org/`, `https://codabench.org`. Ce document s'applique uniquement à ces sites, et non à d'autres instances.
 
 **Politique de Confidentialité:** Les informations recueillies sur le formulaire d'inscription sont enregistrées dans un fichier informatisé par l’université Paris-Saclay, laboratoire LISN, Campus Universitaire Bât 650-660 – 1 rue Raimond Castaing – 91190 Gif-sur-Yvette, FRANCE. 
