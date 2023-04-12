@@ -6,7 +6,7 @@ This is a complete guide about how to organize your own competition on CodaLab C
    * [Building an Ingestion Program](https://github.com/codalab/codalab-competitions/wiki/User_Building-an-Ingestion-Program-for-a-Competition) 
    * [Building a Scoring Program](User_Building-a-Scoring-Program-for-a-Competition)
    * [All competition features](Organizer_Codalab-competition-YAML-definition-language) in the YAML configuration file and the editor.
-   * [Running a Competition](User_Running-a-Competition)
+   * [Running a Competition](User_Running-a-Competition) (manage submissions, dumps, etc.)
    * [Configuring the leaderboard](Organizer_Leaderboard)
 * Enabling...
    * [Large datasets](User_Dataset-Management) and hot changes of data and code during competitions.
