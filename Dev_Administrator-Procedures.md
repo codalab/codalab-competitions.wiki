@@ -219,6 +219,16 @@ Then copy/paste the content of cert-codalab.csr in GoDaddy (in "renew certificat
 Then restart `docker-compose`.
 
 
+### Increase submission size limit of a competition
+
+Go to the "Admin competitions manager":
+ 
+<img width="931" alt="Capture d’écran 2023-06-06 à 13 24 27" src="https://github.com/codalab/codalab-competitions/assets/11784999/3914fc0e-5304-4ae8-9b11-57d8e0bbe3c5">
+
+Then click on the value of the limit for the competition, enter the desired value and click on the `sync` button. 
+
+
+
 ### Admins URL
 
 * Health simple status: [\<codalab-url\>/health/simple_status/]()
