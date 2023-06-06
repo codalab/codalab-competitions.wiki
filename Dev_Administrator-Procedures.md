@@ -223,7 +223,7 @@ Then restart `docker-compose`.
 
 Go to the "Admin competitions manager":
  
-<img width="931" alt="Capture d’écran 2023-06-06 à 13 24 27" src="https://github.com/codalab/codalab-competitions/assets/11784999/3914fc0e-5304-4ae8-9b11-57d8e0bbe3c5">
+<img width="412" alt="Capture d’écran 2023-06-06 à 16 31 39" src="https://github.com/codalab/codalab-competitions/assets/11784999/2a6634b1-ea16-4c85-884d-c26b7f7663e0">
 
 Then click on the value of the limit for the competition, enter the desired value and click on the `sync` button. 
 
