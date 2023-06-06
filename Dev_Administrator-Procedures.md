@@ -225,7 +225,7 @@ Go to the "Admin competitions manager":
  
 <img width="412" alt="Capture d’écran 2023-06-06 à 16 31 39" src="https://github.com/codalab/codalab-competitions/assets/11784999/2a6634b1-ea16-4c85-884d-c26b7f7663e0">
 
-Then click on the value of the limit for the competition, enter the desired value and click on the `sync` button. 
+Then click on the value of the limit for the competition, enter the desired value and click on the `Save` button. 
 
 
 
