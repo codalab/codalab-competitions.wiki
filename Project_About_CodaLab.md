@@ -34,7 +34,7 @@ worksheets and competitions.
 
   <tr>
     <td width="200px"><img src="images/XavierBaro.jpeg" alt="Xavier Baro" style="max-width:100%;"></td>
-    <td><p><a href="#">Xavier Baró Solé</a> is a professor in the Computer Science Department at the Universitat Autònoma de Barcelona (UAB), a Teacher Assistant at the Universitat de Barcelona (UB), and an Associate Professor at the Faculty of Computer Science, Multimedia and Telecommunication in the Universitat Oberta de Catalunya (UOC). His research interests are related to machine learning, evolutionary computation, and statistical pattern recognition.</p></td>
+    <td><p>Xavier Baró Solé is a professor in the Computer Science Department at the Universitat Autònoma de Barcelona (UAB), a Teacher Assistant at the Universitat de Barcelona (UB), and an Associate Professor at the Faculty of Computer Science, Multimedia and Telecommunication in the Universitat Oberta de Catalunya (UOC). His research interests are related to machine learning, evolutionary computation, and statistical pattern recognition.</p></td>
   </tr>
 
 </table>
@@ -55,6 +55,11 @@ worksheets and competitions.
   <tr>
     <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228864257-b438fe62-a922-44c5-b101-219f4041515f.JPEG" alt="" style="max-width:100%;"></td>
     <td><p>Dinh-Tuan Tran is working as a DevOps Engineer for the CodaLab project. "For me, it is a precious experience where I've the chance to collaborate with people from different countries and to enjoy the team spirit. I'd like to contribute some of the values that CodaLab project brings to our society."</p></td>
+  </tr>
+
+  <tr>
+    <td width="200px"><img src="https://github.com/codalab/codalab-competitions/assets/11784999/1fd28824-3011-453a-b99e-9eabf6c8852a" alt="" style="max-width:100%;"></td>
+    <td><p>Laurent Darré is research engineer at the Laboratoire Interdisciplinaire des Sciences du Numérique (LISN), University Paris-Saclay. He is the head of the laboratory's IT department. He joined the codalab project in 2016 to set up the first platforms at the Paris Saclay University.</p></td>
   </tr>
 
 </table>
