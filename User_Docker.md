@@ -51,7 +51,7 @@ competition_docker_image: myrepo/codalab:legacy
 
 ## Default docker image
 
-If no docker image is specified, submissions are run in `codalab/codalab-legacy` the default docker, [which can be found on Github](https://github.com/codalab/docker-codalab-legacy-worker).    
+If no docker image is specified, submissions are run in `codalab/codalab-legacy:py37` the default docker, [which can be found on Github](https://github.com/codalab/docker-codalab-legacy-worker).    
 **2022 Warning:** [the default docker has been updated, old competitions may be affected](https://groups.google.com/g/codalab-competitions/c/ePhMJKpcDFM/m/NhAXbyNwBgAJ).
 
 _CREDITS: This page is inspired by this [cheat sheet](https://support.dominodatalab.com/hc/en-us/articles/207051176-Modifying-Docker-Images-Directly)._
