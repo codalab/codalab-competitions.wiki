@@ -4,10 +4,33 @@ Go to http://<instance_ip>:<rabbitmq_admin_port>/api/definitions and save the re
 
 # Switch the instance to maintenance mode and waiting until all submissions processed
 
+https://github.com/codalab/codalab-competitions/wiki/Maintenance-mode
+
 # Stop and remove RabbitMQ's contaner and data
+
+```
+docker-compose stop rabbit && docker-compose rm rabbit
+rm -rvf .var/data/rabbitmq/*
+```
 
 # Switch to the lastest RabbitMQ version
 
+```
+git pull
+docker build rabbit
+docker-compose up -d
+```
+
 # Restore the backup settings
+Connect to the instance by ssh and upload your json file at 1st step, execute :
+
+`curl -u <login>:<password> -H "Content-Type: application/json" -X POST -T autodl_definitions.json http://localhost:<rabbit_admin_port>/api/definition`
+
+You can check if successed by doing the 1st step.
 
 # Switch off the maintenance mode
+
+Remove the maintenance file
+https://github.com/codalab/codalab-competitions/wiki/Maintenance-mode
+
+Verify if your submission can be processed.
