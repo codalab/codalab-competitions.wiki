@@ -24,7 +24,9 @@ docker-compose up -d
 # Restore the backup settings
 Connect to the instance by ssh and upload your json file at 1st step, execute :
 
-`curl -u <login>:<password> -H "Content-Type: application/json" -X POST -T autodl_definitions.json http://localhost:<rabbit_admin_port>/api/definition`
+```
+curl -u <login>:<password> -H "Content-Type: application/json" -X POST -T autodl_definitions.json http://localhost:<rabbit_admin_port>/api/definitions
+```
 
 You can check if successed by doing the 1st step.
 
