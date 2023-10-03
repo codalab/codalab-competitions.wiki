@@ -99,11 +99,16 @@ big command from the wiki
 
 Go to RabbitMQ interface: [https://\<CODALAB-URL\>/admin_monitoring_links/](https://\<CODALAB-URL\>/admin_monitoring_links/)
 
-In "Queues" tab we find the queue and restart it
+In "Queues" tab we find the queue and select it
 
 This one is the default queue (virtual host: "/"):
 
 ![default_queue](https://user-images.githubusercontent.com/11784999/122090137-bca5af80-ce07-11eb-8323-9373343abbb0.png)
+
+Then, we can flush all jobs by clicking on "**Purge Messages**"
+
+![image](https://github.com/codalab/codalab-competitions/assets/7440668/4597cb61-c8b9-4031-8e9a-114dd6351d16)
+
 
 To determine the workers linked to this queue, click on its name, then open the "Consumers" tab
 
