@@ -93,6 +93,8 @@ The ranking is then computed like this: `set1_score_rank * 0.1 + set2_score_rank
 
 /!\ With ascending sorting (lower is better, the usual ranking), small coefficients means a more important task! /!\
 
+Other possible operations: "Max" and "MRR" (mean reciprocal rank).
+
 ### 2. Leaderboard features
 
 Several features can be enabled via the [YAML file](Organizer_Codalab-competition-YAML-definition-language) or the editor. To enter the editor, go to your competition and click "Edit":
