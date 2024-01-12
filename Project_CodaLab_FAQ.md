@@ -1,3 +1,5 @@
+# Frequently Asked Questions
+
 ### What is CodaLab competitions?
 CodaLab competitions is a web-based interactive computing environment that allows researchers to share and interact with code, data, and experiments in the context of online competitions. CodaLab is free and open-source (you can get the source code on [Github](https://github.com/codalab/codalab)). We run a free public instance: [https://competitions.codalab.org/](https://competitions.codalab.org/).
 
