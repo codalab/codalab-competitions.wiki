@@ -50,7 +50,7 @@ CodaLab is an open-source platform that provides an ecosystem for conducting com
 
   <tr>
     <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228864577-dbf74c6d-8d86-49df-a168-fb0d22dbe7b6.jpg" alt="" style="max-width:100%;"></td>
-    <td><p><a href="https://adrienpavao.com/">Adrien Pavão</a> is a research engineer working on improving CodaLab Competitions platform, and on organizing ambitious machine learning challenges such as <a href="https://autodl.chalearn.org/">AutoDL</a> and <a href="https://l2rpn.chalearn.org/">L2RPN</a>. He is also a PhD student at Université Paris-Saclay, under the supervision of Isabelle Guyon. His research topics include the methodology and experimental design in machine learning, the performance comparison between models and the organization of competitions.</p></td>
+    <td><p><a href="https://adrienpavao.com/">Adrien Pavão</a> is a research engineer working on improving CodaLab Competitions and Codabench platforms, and on organizing ambitious machine learning challenges such as <a href="https://autodl.chalearn.org/">AutoDL</a> and <a href="https://l2rpn.chalearn.org/">L2RPN</a>. He realized a PhD at Université Paris-Saclay, under the supervision of Isabelle Guyon. His research topics include the methodology and experimental design in machine learning, the performance comparison between models and the organization of competitions.</p></td>
   </tr>
   
   <tr>
