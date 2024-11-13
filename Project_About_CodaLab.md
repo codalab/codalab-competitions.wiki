@@ -54,8 +54,8 @@ CodaLab is an open-source platform that provides an ecosystem for conducting com
   </tr>
   
   <tr>
-    <td width="200px"><img src="https://user-images.githubusercontent.com/11784999/228864257-b438fe62-a922-44c5-b101-219f4041515f.JPEG" alt="" style="max-width:100%;"></td>
-    <td><p>Dinh-Tuan Tran is working as a DevOps Engineer for the CodaLab project. "For me, it is a precious experience where I've the chance to collaborate with people from different countries and to enjoy the team spirit. I'd like to contribute some of the values that CodaLab project brings to our society."</p></td>
+    <td width="200px"><img src="https://github.com/user-attachments/assets/2aacb2df-1755-4df1-b8ca-113be95d257c" alt="" style="max-width:100%;"></td>
+    <td><p>Obada Haddad-Soussac is a research engineer working on maintaining the infrastructure behind Codabench and Codalab. </p></td>
   </tr>
 
   <tr>
